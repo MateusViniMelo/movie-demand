@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
+import { Suspense, ViewTransition } from "react";
+import { CarregandoVitrine } from "@/components/carregando";
 import { Fileira } from "@/components/fileira";
 import { Hero } from "@/components/hero";
 import { Recomendacoes } from "@/components/recomendacoes";
@@ -27,17 +28,14 @@ export default function Catalogo() {
       <Topo />
       <Suspense
         fallback={
-          <>
-            <h1 id="conteudo" tabIndex={-1} className="sr-only">
-              Cineverso
-            </h1>
-            <p className="page-gutter min-h-[78vh] pt-28 text-base" role="status">
-              Carregando o catálogo…
-            </p>
-          </>
+          <ViewTransition exit="cena-sai" default="none">
+            <CarregandoVitrine rotulo="Carregando o catálogo…" />
+          </ViewTransition>
         }
       >
-        <Vitrine />
+        <ViewTransition enter="cena-entra" default="none">
+          <Vitrine />
+        </ViewTransition>
       </Suspense>
     </main>
   );

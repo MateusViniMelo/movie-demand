@@ -1,7 +1,8 @@
-import { Suspense } from "react";
+import { Suspense, ViewTransition } from "react";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { Busca, LinhaBusca } from "@/components/busca";
+import { CarregandoBusca } from "@/components/carregando";
 import { Paginas } from "@/components/paginas";
 import { Topo } from "@/components/topo";
 import { Voltar } from "@/components/voltar";
@@ -17,8 +18,16 @@ export default function PaginaBusca(props: PageProps<"/busca">) {
       <Topo comBusca={false} modo="pagina" />
       <div className="page-gutter mx-auto w-full max-w-6xl pt-28 pb-[max(4rem,env(safe-area-inset-bottom))]">
         <Voltar />
-        <Suspense fallback={<p role="status">Buscando filmes…</p>}>
-          <Resultado searchParams={props.searchParams} />
+        <Suspense
+          fallback={
+            <ViewTransition exit="cena-sai" default="none">
+              <CarregandoBusca rotulo="Buscando filmes…" />
+            </ViewTransition>
+          }
+        >
+          <ViewTransition enter="cena-entra" default="none">
+            <Resultado searchParams={props.searchParams} />
+          </ViewTransition>
         </Suspense>
       </div>
     </main>

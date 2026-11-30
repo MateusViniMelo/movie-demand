@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { IndicadorLink } from "@/components/indicador-link";
 import type { FichaBusca } from "@/lib/busca-db";
 import { caminhoDoFilme } from "@/lib/filme.mjs";
 
@@ -37,6 +38,7 @@ export function LinhaBusca({ filme, faixa = false }: { filme: FichaBusca; faixa?
               sizes={faixa ? "(max-width: 640px) 136px, 224px" : "108px"}
               className="object-cover"
             />
+            <IndicadorLink />
           </div>
         ) : null}
         <div className="min-w-0">
@@ -195,7 +197,7 @@ export function Busca({
           ) : null}
           <button
             type="submit"
-            className="mt-3 inline-flex h-11 cursor-pointer items-center rounded-full bg-brand px-5 font-display text-lg tracking-wide text-white hover:bg-brand/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95"
+            className="mt-3 inline-flex h-11 cursor-pointer items-center rounded-full bg-brand px-5 font-display text-lg tracking-wide text-brand-ink hover:bg-brand/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95"
           >
             Busca completa
           </button>

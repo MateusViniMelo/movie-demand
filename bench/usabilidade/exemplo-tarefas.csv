@@ -1,0 +1,16 @@
+participante,tarefa,sucesso,tempo_s,erros,observacao
+P1,T1,S,18,0,
+P1,T2,S,9,0,
+P1,T3,S,95,1,procurou favoritar na home
+P1,T4,S,22,0,
+P1,T5,P,70,2,não achou a porcentagem de primeira
+P2,T1,S,25,0,
+P2,T2,S,12,0,
+P2,T3,S,120,2,
+P2,T4,F,120,3,desistiu; procurou em Favoritos
+P2,T5,S,40,0,
+P3,T1,S,15,0,
+P3,T2,S,8,0,
+P3,T3,S,80,0,
+P3,T4,S,18,0,
+P3,T5,S,35,0,

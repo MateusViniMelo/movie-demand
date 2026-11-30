@@ -1,0 +1,21 @@
+{
+  "_sobre": "M4 — necessidades de informação e filmes relevantes do catálogo (72 filmes do seed). Rascunho julgado por título e sinopse; revisar em grupo antes de apresentar. 'tipo' agrupa o resultado.",
+  "consultas": [
+    { "consulta": "poderoso chefão", "tipo": "item conhecido", "relevantes": [238, 240] },
+    { "consulta": "vingadores", "tipo": "item conhecido", "relevantes": [1003596, 299534] },
+    { "consulta": "batman", "tipo": "item conhecido", "relevantes": [155, 1560520] },
+    { "consulta": "natal", "tipo": "item conhecido", "relevantes": [1567605] },
+    { "consulta": "godfather", "tipo": "título em inglês", "relevantes": [238, 240] },
+    { "consulta": "vingadres", "tipo": "erro de digitação", "relevantes": [1003596, 299534] },
+    { "consulta": "sao paulo", "tipo": "sem acento", "relevantes": [1770234] },
+    { "consulta": "prisão", "tipo": "tema", "relevantes": [278, 497] },
+    { "consulta": "máfia", "tipo": "tema", "relevantes": [238, 240, 1380417] },
+    { "consulta": "guerra", "tipo": "tema", "relevantes": [424, 1381071, 1368337, 1437696, 1228834] },
+    { "consulta": "assalto a banco", "tipo": "tema", "relevantes": [1437511, 1561726] },
+    { "consulta": "demônios", "tipo": "tema", "relevantes": [1218925, 1311031] },
+    { "consulta": "gotham", "tipo": "tema", "relevantes": [155, 1560520, 1400940] },
+    { "consulta": "espaço", "tipo": "tema", "relevantes": [687163] },
+    { "consulta": "vírus", "tipo": "tema", "relevantes": [1375646, 1423191] },
+    { "consulta": "turnê", "tipo": "tema", "relevantes": [1770234, 1649403] }
+  ]
+}

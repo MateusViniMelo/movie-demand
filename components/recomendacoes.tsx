@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Fileira } from "@/components/fileira";
 import {
   eventoAtualizaRecomendacao,
+  filmesComMotivo,
   filmesDaResposta,
   lerArmazenamento,
   pedidoSeHouver,
@@ -11,6 +12,7 @@ import {
 
 export function Recomendacoes({ filmeId: origem }: { filmeId?: number }) {
   const [filmes, setFilmes] = useState<{ id: number; titulo: string; src: string }[]>([]);
+  const [motivos, setMotivos] = useState<Record<string, string>>({});
 
   useEffect(() => {
     let ativo = true;
@@ -24,6 +26,7 @@ export function Recomendacoes({ filmeId: origem }: { filmeId?: number }) {
       fetch(pedido)
         .then(async (resposta) => {
           const corpo = resposta.ok ? await resposta.json() : null;
+          if (ativo && pedidoAtual === geracao) setMotivos(corpo?.motivos ?? {});
           return filmesDaResposta(resposta.status, corpo);
         })
         .then((lista) => {
@@ -45,5 +48,5 @@ export function Recomendacoes({ filmeId: origem }: { filmeId?: number }) {
   }, [origem]);
 
   if (filmes.length === 0) return null;
-  return <Fileira titulo="Recomendações" filmes={filmes} />;
+  return <Fileira titulo="Recomendações" filmes={filmesComMotivo(filmes, { motivos })} />;
 }

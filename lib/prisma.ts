@@ -10,7 +10,10 @@ function criarCliente() {
   return new PrismaClient({ adapter });
 }
 
-export const prisma = globalForPrisma.prisma ?? criarCliente();
+// Depois de `prisma generate`, o dev recompila o client e a classe muda; o cliente antigo,
+// sem os models novos, não pode ser reaproveitado.
+const guardado = globalForPrisma.prisma;
+export const prisma = guardado instanceof PrismaClient ? guardado : criarCliente();
 
 if (process.env.NODE_ENV !== "production") {
   globalForPrisma.prisma = prisma;

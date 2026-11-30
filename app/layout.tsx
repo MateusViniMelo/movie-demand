@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, IBM_Plex_Mono, Source_Sans_3 } from "next/font/google";
+import { Archivo, Hanken_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import Script from "next/script";
 import { idiomaDoDocumento, metadadosDaHome, origemDoSite, templateDeTitulo } from "@/lib/seo.mjs";
 import "./globals.css";
@@ -7,17 +7,17 @@ import "./globals.css";
 const origem = origemDoSite(process.env);
 const home = metadadosDaHome(origem);
 
-const barlowCondensed = Barlow_Condensed({
+const archivo = Archivo({
   subsets: ["latin"],
-  weight: "600",
-  variable: "--font-barlow-condensed",
+  axes: ["wdth"],
+  variable: "--font-archivo",
   display: "swap",
 });
 
-const sourceSans = Source_Sans_3({
+const hanken = Hanken_Grotesk({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-source-sans",
+  weight: ["400", "600"],
+  variable: "--font-hanken",
   display: "swap",
 });
 
@@ -51,16 +51,16 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#141414",
+  themeColor: "#0f1e22",
 };
 
-const scriptTema = `(function(){try{var escuro=localStorage.getItem("tema")!=="claro";document.documentElement.classList.toggle("dark",escuro);var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute("content",escuro?"#141414":"#f3f3f3")}catch(e){}})()`;
+const scriptTema = `(function(){try{var escuro=localStorage.getItem("tema")!=="claro";document.documentElement.classList.toggle("dark",escuro);var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute("content",escuro?"#0f1e22":"#e7ecea")}catch(e){}})()`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang={idiomaDoDocumento}
-      className={`${barlowCondensed.variable} ${sourceSans.variable} ${ibmPlexMono.variable} dark h-full antialiased`}
+      className={`${archivo.variable} ${hanken.variable} ${ibmPlexMono.variable} dark h-full antialiased`}
       suppressHydrationWarning
     >
       <head>

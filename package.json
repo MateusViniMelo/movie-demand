@@ -12,6 +12,10 @@
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
     "db:seed": "prisma db seed",
+    "db:seed:pessoas": "node prisma/seed-pessoas.mjs",
+    "db:seed:debug": "node prisma/seed-debug.mjs",
+    "cache:limpar": "docker compose exec redis redis-cli FLUSHDB",
+    "cache:stats": "docker compose exec redis redis-cli INFO stats",
     "experimento:coleta": "node scripts/coleta-experimento.mjs"
   },
   "dependencies": {

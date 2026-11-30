@@ -1,0 +1,48 @@
+{
+  "cenario": "pg",
+  "vus": 50,
+  "duracao": "1m0s",
+  "operacoes": [
+    {
+      "operacao": "C1C2",
+      "media_ms": 265.82890259756084,
+      "mediana_ms": 247.7321065,
+      "p95_ms": 411.15815219999996,
+      "servidor_media_ms": 242.10219512195155,
+      "servidor_p95_ms": 367.68499999999995,
+      "throughput_rps": 33.70659158848486
+    },
+    {
+      "operacao": "C4",
+      "media_ms": 406.2233966687806,
+      "mediana_ms": 374.86132150000003,
+      "p95_ms": 673.5128276999999,
+      "servidor_media_ms": 390.97156097560975,
+      "servidor_p95_ms": 653.6849999999998,
+      "throughput_rps": 33.70659158848486
+    },
+    {
+      "operacao": "REC",
+      "media_ms": 438.46827156682934,
+      "mediana_ms": 432.422749,
+      "p95_ms": 601.2996756,
+      "servidor_media_ms": 388.88199999999944,
+      "servidor_p95_ms": 524.54,
+      "throughput_rps": 33.70659158848486
+    },
+    {
+      "operacao": "BUSCA",
+      "media_ms": 366.0533389668291,
+      "mediana_ms": 372.9426665,
+      "p95_ms": 544.9181568,
+      "servidor_media_ms": 326.3221951219507,
+      "servidor_p95_ms": 490,
+      "throughput_rps": 33.70659158848486
+    }
+  ],
+  "cache": {
+    "hits": 0,
+    "misses": 0,
+    "hit_rate": null
+  }
+}

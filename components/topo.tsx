@@ -4,20 +4,25 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 import { Busca } from "@/components/busca";
+import { ContaTopo, classePillTopo } from "@/components/conta-topo";
 import { SeletorGeneros } from "@/components/seletor-generos";
 
 export function Topo({
   modo = "painel",
   textoInicial = "",
   comBusca = true,
+  solidoSempre = false,
   generosSelecionados = [],
 }: {
   modo?: "painel" | "pagina";
   textoInicial?: string;
   comBusca?: boolean;
+  /** Barra sólida desde o topo, para páginas sem hero; a busca continua no modo painel. */
+  solidoSempre?: boolean;
   generosSelecionados?: number[];
 }) {
-  const [solido, setSolido] = useState(modo === "pagina");
+  const fixo = modo === "pagina" || solidoSempre;
+  const [solido, setSolido] = useState(fixo);
 
   useEffect(() => {
     let quadro = 0;
@@ -25,7 +30,7 @@ export function Topo({
       if (quadro) return;
       quadro = window.requestAnimationFrame(() => {
         quadro = 0;
-        setSolido(modo === "pagina" || window.scrollY > 24);
+        setSolido(fixo || window.scrollY > 24);
       });
     };
     aoRolar();
@@ -34,14 +39,14 @@ export function Topo({
       window.removeEventListener("scroll", aoRolar);
       if (quadro) window.cancelAnimationFrame(quadro);
     };
-  }, [modo]);
+  }, [fixo]);
 
   function alternarTema() {
     const proximoEscuro = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", proximoEscuro);
     localStorage.setItem("tema", proximoEscuro ? "escuro" : "claro");
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", proximoEscuro ? "#141414" : "#f3f3f3");
+    if (meta) meta.setAttribute("content", proximoEscuro ? "#0f1e22" : "#e7ecea");
   }
 
   const temaClasse = solido
@@ -50,46 +55,56 @@ export function Topo({
 
   return (
     <header
-      className={`page-gutter fixed inset-x-0 top-0 z-30 flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-x-3 ${
+      className={`page-gutter fixed inset-x-0 top-0 z-30 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] ${
         solido
-          ? "bg-stage/95 text-stage-ink"
+          ? "bg-stage/90 text-stage-ink shadow-[0_1px_0_color-mix(in_oklch,var(--stage-ink)_10%,transparent)] backdrop-blur-md"
           : "bg-gradient-to-b from-black/85 to-transparent text-white"
       } pt-[max(0.75rem,env(safe-area-inset-top))] pb-3`}
     >
       <Link
         href="/"
-        className="font-display text-2xl leading-none tracking-wide text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-3xl"
+        className={`legenda-larga inline-flex min-h-11 items-center gap-2 self-center justify-self-start text-sm leading-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-base ${
+          solido ? "text-stage-ink" : "text-white"
+        }`}
       >
+        <span
+          aria-hidden="true"
+          className="size-2 rounded-full bg-lampada shadow-[0_0_12px_2px_color-mix(in_oklch,var(--color-lampada)_70%,transparent)]"
+        />
         Cineverso
       </Link>
-      <div className="ml-auto flex min-w-0 flex-1 items-center justify-end gap-2 sm:max-w-xl">
-        {comBusca ? (
-          <div className="min-w-0 flex-1">
-            <Busca modo={modo} textoInicial={textoInicial} />
-          </div>
-        ) : null}
+      {comBusca ? (
+        <div className="col-span-2 min-w-0 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:w-full sm:max-w-sm sm:justify-self-end">
+          <Busca modo={modo} textoInicial={textoInicial} />
+        </div>
+      ) : null}
+      <div className="col-start-2 row-start-1 flex items-center gap-2 justify-self-end sm:col-start-3">
         <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
+        <Link href="/descobrir" className={classePillTopo(solido)}>
+          Descobrir
+        </Link>
+        <ContaTopo solido={solido} />
+        <button
+          type="button"
+          onClick={alternarTema}
+          className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${temaClasse}`}
+        >
+          <span className="grid size-5 place-items-center">
+            <Moon
+              aria-hidden="true"
+              strokeWidth={1.75}
+              className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
+            />
+            <Sun
+              aria-hidden="true"
+              strokeWidth={1.75}
+              className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
+            />
+          </span>
+          <span className="sr-only dark:hidden">Tema escuro</span>
+          <span className="sr-only hidden dark:inline">Tema claro</span>
+        </button>
       </div>
-      <button
-        type="button"
-        onClick={alternarTema}
-        className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${temaClasse}`}
-      >
-        <span className="grid size-5 place-items-center">
-          <Moon
-            aria-hidden="true"
-            strokeWidth={1.75}
-            className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
-          />
-          <Sun
-            aria-hidden="true"
-            strokeWidth={1.75}
-            className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
-          />
-        </span>
-        <span className="sr-only dark:hidden">Tema escuro</span>
-        <span className="sr-only hidden dark:inline">Tema claro</span>
-      </button>
     </header>
   );
 }

@@ -1,0 +1,48 @@
+{
+  "cenario": "pg",
+  "vus": 10,
+  "duracao": "1m0s",
+  "operacoes": [
+    {
+      "operacao": "C1C2",
+      "media_ms": 57.74276542347933,
+      "mediana_ms": 56.583339,
+      "p95_ms": 75.204001,
+      "servidor_media_ms": 43.150290585044665,
+      "servidor_p95_ms": 57.2,
+      "throughput_rps": 42.8998571902
+    },
+    {
+      "operacao": "C4",
+      "media_ms": 72.71149311080967,
+      "mediana_ms": 71.437821,
+      "p95_ms": 93.402386,
+      "servidor_media_ms": 57.20317706315378,
+      "servidor_p95_ms": 74.6,
+      "throughput_rps": 42.8998571902
+    },
+    {
+      "operacao": "REC",
+      "media_ms": 49.706878459124304,
+      "mediana_ms": 48.191442,
+      "p95_ms": 69.130795,
+      "servidor_media_ms": 34.77144517628831,
+      "servidor_p95_ms": 52.2,
+      "throughput_rps": 42.8998571902
+    },
+    {
+      "operacao": "BUSCA",
+      "media_ms": 51.578950973266174,
+      "mediana_ms": 50.74757,
+      "p95_ms": 67.038784,
+      "servidor_media_ms": 37.13184812088338,
+      "servidor_p95_ms": 49.6,
+      "throughput_rps": 42.8998571902
+    }
+  ],
+  "cache": {
+    "hits": 0,
+    "misses": 0,
+    "hit_rate": null
+  }
+}

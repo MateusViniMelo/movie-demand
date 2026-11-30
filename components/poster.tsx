@@ -18,7 +18,7 @@ export function Poster({
       className="block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
     >
       <figure>
-        <div className="relative aspect-[2/3] overflow-hidden rounded-[4px] bg-stage-elev">
+        <div className="poster-quadro relative aspect-[2/3] overflow-hidden rounded-[4px] bg-stage-elev">
           <Image
             src={filme.src}
             alt={filme.titulo}
