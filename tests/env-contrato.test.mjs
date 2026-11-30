@@ -12,6 +12,13 @@ test("DB-07 .env.example contém a DATABASE_URL local", () => {
   );
 });
 
+test("DB-07b .env.example orienta transaction pooler e DIRECT_URL na Vercel", () => {
+  assert.match(example, /6543/);
+  assert.match(example, /pgbouncer=true/);
+  assert.match(example, /DIRECT_URL=/);
+  assert.match(example, /EMAXCONNSESSION/);
+});
+
 test("DB-09 o deploy da Vercel migra e semeia antes do build", () => {
   const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
   const vercel = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
