@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 import { Busca } from "@/components/busca";
-import { ContaTopo } from "@/components/conta-topo";
+import { ContaTopo, classePillTopo } from "@/components/conta-topo";
 import { SeletorGeneros } from "@/components/seletor-generos";
 
 export function Topo({
@@ -80,14 +80,7 @@ export function Topo({
       ) : null}
       <div className="col-start-2 row-start-1 flex items-center gap-2 justify-self-end sm:col-start-3">
         <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
-        <Link
-          href="/descobrir"
-          className={`inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center rounded-full px-4 text-sm font-semibold motion-safe:transition-[transform,background-color] motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${
-            solido
-              ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
-              : "bg-black/60 text-white hover:bg-black/80"
-          }`}
-        >
+        <Link href="/descobrir" className={classePillTopo(solido)}>
           Descobrir
         </Link>
         <ContaTopo solido={solido} />

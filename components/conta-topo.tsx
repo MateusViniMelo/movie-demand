@@ -6,6 +6,13 @@ import { UserRound } from "lucide-react";
 
 type Conta = { nome: string } | null | undefined;
 
+/** Classes base do pill do topo (Descobrir, Entrar/perfil). */
+export function classePillTopo(solido: boolean) {
+  return `inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center rounded-full px-4 text-sm font-semibold motion-safe:transition-[transform,background-color] motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${
+    solido ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10" : "bg-black/60 text-white hover:bg-black/80"
+  }`;
+}
+
 export function ContaTopo({ solido }: { solido: boolean }) {
   const [conta, setConta] = useState<Conta>(undefined);
   const [caminho, setCaminho] = useState("");
@@ -22,9 +29,7 @@ export function ContaTopo({ solido }: { solido: boolean }) {
     return () => controle.abort();
   }, []);
 
-  const base = `inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center gap-2 rounded-full px-4 text-sm font-semibold motion-safe:transition-[transform,background-color] motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${
-    solido ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10" : "bg-black/60 text-white hover:bg-black/80"
-  } ${conta === undefined ? "invisible" : ""}`;
+  const base = `${classePillTopo(solido)} gap-2 ${conta === undefined ? "invisible" : ""}`;
 
   if (conta) {
     const inicial = conta.nome.trim().charAt(0).toUpperCase();
