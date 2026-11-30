@@ -8,6 +8,8 @@ export default defineConfig({
     seed: "node prisma/seed.mjs",
   },
   datasource: {
-    url: env("DATABASE_URL"),
+    // Na Vercel: DIRECT_URL = session/direct (5432) para migrate/seed;
+    // DATABASE_URL = transaction pooler (6543?pgbouncer=true) para a app.
+    url: process.env.DIRECT_URL ? env("DIRECT_URL") : env("DATABASE_URL"),
   },
 });

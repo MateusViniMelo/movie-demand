@@ -20,9 +20,11 @@ test("DB-10 o datasource é postgresql e não guarda a URL", () => {
   assert.equal(datasource.includes("url"), false);
 });
 
-test("DB-11 prisma.config.ts lê DATABASE_URL com dotenv", () => {
+test("DB-11 prisma.config.ts lê DIRECT_URL ou DATABASE_URL com dotenv", () => {
   assert.match(config, /import "dotenv\/config"/);
-  assert.match(config, /datasource:\s*\{[^}]*url:\s*env\("DATABASE_URL"\)/s);
+  assert.match(config, /env\("DIRECT_URL"\)/);
+  assert.match(config, /env\("DATABASE_URL"\)/);
+  assert.match(config, /process\.env\.DIRECT_URL/);
 });
 
 function model(name) {
