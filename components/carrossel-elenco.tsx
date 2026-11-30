@@ -10,7 +10,7 @@ import "swiper/css";
 const VELOCIDADE = 300;
 
 const seta =
-  "inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-stage-elev text-stage-ink shadow-sm ring-1 ring-black/25 motion-safe:transition motion-safe:duration-150 hover:bg-stage-ink/10 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:text-stage-muted disabled:hover:bg-stage-elev disabled:active:scale-100 dark:ring-white/25";
+  "seta-carrossel inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-stage-elev text-stage-ink shadow-sm ring-1 ring-black/25 motion-safe:transition motion-safe:duration-150 hover:bg-stage-ink/10 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:text-stage-muted disabled:hover:bg-stage-elev disabled:active:scale-100 dark:ring-white/25";
 
 export function CarrosselElenco({
   pessoas,
@@ -22,8 +22,8 @@ export function CarrosselElenco({
   const [noFim, setNoFim] = useState(false);
 
   function marcarBordas(instancia: InstanciaSwiper) {
-    setNoInicio(instancia.isBeginning);
-    setNoFim(instancia.isEnd);
+    setNoInicio(instancia.isLocked || instancia.isBeginning);
+    setNoFim(instancia.isLocked || instancia.isEnd);
   }
 
   useEffect(() => {
@@ -67,13 +67,17 @@ export function CarrosselElenco({
           marcarBordas(instancia);
         }}
         onSlideChange={marcarBordas}
+        onProgress={marcarBordas}
+        onLock={marcarBordas}
+        onUnlock={marcarBordas}
+        onUpdate={marcarBordas}
         onResize={marcarBordas}
         className="fileira-safe pb-2"
       >
         {pessoas.map((pessoa) => (
           <SwiperSlide key={pessoa.pessoaId} tag="li" className="w-[7.75rem]! sm:w-[9.5rem]!">
             <figure className="min-w-0">
-              <div className="relative aspect-[2/3] overflow-hidden rounded-[4px] bg-[#1c1816]">
+              <div className="relative aspect-[2/3] overflow-hidden rounded-[4px] bg-[#14262b]">
                 {pessoa.foto ? (
                   <Image
                     src={pessoa.foto}
@@ -97,6 +101,7 @@ export function CarrosselElenco({
       <button
         type="button"
         disabled={noInicio}
+          style={{ visibility: noInicio ? "hidden" : undefined }}
         onClick={() => swiperRef.current?.slidePrev()}
         aria-label="Pessoa anterior do elenco"
         className={`${seta} fileira-seta fileira-seta-esq`}
@@ -106,6 +111,7 @@ export function CarrosselElenco({
       <button
         type="button"
         disabled={noFim}
+          style={{ visibility: noFim ? "hidden" : undefined }}
         onClick={() => swiperRef.current?.slideNext()}
         aria-label="Próxima pessoa do elenco"
         className={`${seta} fileira-seta fileira-seta-dir`}

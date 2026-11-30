@@ -1,7 +1,8 @@
 import { buscarFilmes } from "@/lib/busca-db";
+import { medirRota } from "@/lib/medicao";
 import { cabecalhoDaApi } from "@/lib/seo.mjs";
 
-export async function GET(request: Request) {
+export const GET = medirRota("busca", async (request: Request) => {
   const url = new URL(request.url);
   const q = url.searchParams.get("q") ?? "";
   const pagina = Number(url.searchParams.get("pagina"));
@@ -12,5 +13,4 @@ export async function GET(request: Request) {
   } catch {
     return Response.json({ estado: "erro" }, { status: 500, headers: cabecalhoDaApi() });
   }
-}
-
+});

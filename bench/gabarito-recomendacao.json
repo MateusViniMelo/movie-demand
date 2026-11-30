@@ -1,0 +1,17 @@
+{
+  "_sobre": "M5 — para cada filme de origem, os filmes do catálogo que uma pessoa que gostou dele aceitaria como recomendação. Rascunho julgado por tema, sinopse e coleção; revisar em grupo antes de apresentar.",
+  "origens": [
+    { "origem": 238, "titulo": "O Poderoso Chefão", "relevantes": [240, 1380417] },
+    { "origem": 299534, "titulo": "Vingadores: Ultimato", "relevantes": [1003596, 969681] },
+    { "origem": 155, "titulo": "Batman: O Cavaleiro das Trevas", "relevantes": [1560520, 1400940] },
+    { "origem": 122, "titulo": "O Senhor dos Anéis: O Retorno do Rei", "relevantes": [1368337, 980431] },
+    { "origem": 129, "titulo": "A Viagem de Chihiro", "relevantes": [1465063, 791523, 1007757] },
+    { "origem": 278, "titulo": "Um Sonho de Liberdade", "relevantes": [497, 389, 238] },
+    { "origem": 1218925, "titulo": "Chainsaw Man – O Filme", "relevantes": [1311031] },
+    { "origem": 1423191, "titulo": "Resident Evil", "relevantes": [1375646, 1712451] },
+    { "origem": 1291595, "titulo": "Sobrenatural: Agora Entre Nós", "relevantes": [1400837, 1330421, 1232569] },
+    { "origem": 1397485, "titulo": "Girls Like Girls", "relevantes": [1232449, 1503762] },
+    { "origem": 936075, "titulo": "Michael", "relevantes": [1649403, 1770234] },
+    { "origem": 687163, "titulo": "Devoradores de Estrelas", "relevantes": [858035] }
+  ]
+}

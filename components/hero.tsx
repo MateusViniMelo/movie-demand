@@ -10,7 +10,7 @@ import { caminhoDoFilme } from "@/lib/filme.mjs";
 const INTERVALO = 7000;
 
 const botao =
-  "inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-black/70 text-white motion-safe:transition-transform motion-safe:duration-150 hover:bg-black/85 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
+  "inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-black/60 text-white ring-1 ring-white/25 backdrop-blur-sm motion-safe:transition-[transform,background-color,color] motion-safe:duration-150 hover:bg-lampada hover:text-letreiro-ink motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
 
 export function Hero({
   filmes,
@@ -147,20 +147,30 @@ export function Hero({
         )}
         <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-stage to-transparent" />
-        <div className="page-gutter relative z-10 flex min-h-[78vh] min-w-0 max-w-xl flex-col justify-end pt-28 pb-28">
-          <p className="text-sm tracking-wide text-white">{filme.genero}</p>
-          <h1
-            id="conteudo"
-            tabIndex={-1}
-            className="mt-2 min-w-0 scroll-mt-28 font-display text-5xl leading-[0.95] tracking-tight break-words text-balance text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-7xl"
-          >
-            <Link
-              href={caminhoDoFilme(filme.id)}
-              className="focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+        <div className="page-gutter relative z-10 flex min-h-[78vh] min-w-0 max-w-xl flex-col justify-end pt-36 pb-28 sm:pt-28">
+          <p className="legenda-larga flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.7rem] text-white">
+            <span className="text-lampada">Em cartaz</span>
+            {filme.genero ? (
+              <>
+                <span aria-hidden="true" className="h-px w-6 bg-white/50" />
+                <span className="text-white/85">{filme.genero}</span>
+              </>
+            ) : null}
+          </p>
+          <div key={filme.id} className="letreiro letreiro-entra mt-4 self-start">
+            <h1
+              id="conteudo"
+              tabIndex={-1}
+              className="letreiro-titulo min-w-0 scroll-mt-28 font-display text-5xl leading-[0.95] tracking-tight break-words text-balance focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-white sm:text-7xl"
             >
-              {filme.titulo}
-            </Link>
-          </h1>
+              <Link
+                href={caminhoDoFilme(filme.id)}
+                className="focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-letreiro-ink"
+              >
+                {filme.titulo}
+              </Link>
+            </h1>
+          </div>
           <SinopseExpansivel
             texto={filme.sinopse}
             id="hero-sinopse"
@@ -198,7 +208,7 @@ export function Hero({
               >
                 <ChevronRight aria-hidden="true" />
               </button>
-              <p className="self-center px-1 font-mono text-sm text-white tabular-nums">
+              <p className="self-center px-1 font-mono text-sm text-white/85 tabular-nums">
                 {indice + 1} de {filmes.length}
               </p>
             </div>

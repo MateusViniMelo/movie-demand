@@ -1,0 +1,48 @@
+{
+  "cenario": "redis-frio",
+  "vus": 10,
+  "duracao": "1m0s",
+  "operacoes": [
+    {
+      "operacao": "C1C2",
+      "media_ms": 12.47777275986549,
+      "mediana_ms": 11.0506245,
+      "p95_ms": 21.170749249999997,
+      "servidor_media_ms": 5.428284753363213,
+      "servidor_p95_ms": 10.2,
+      "throughput_rps": 147.49875719246236
+    },
+    {
+      "operacao": "C4",
+      "media_ms": 15.372821594394663,
+      "mediana_ms": 14.152158499999999,
+      "p95_ms": 24.931823649999984,
+      "servidor_media_ms": 6.337354260089684,
+      "servidor_p95_ms": 11.3,
+      "throughput_rps": 147.49875719246236
+    },
+    {
+      "operacao": "REC",
+      "media_ms": 20.98165243968616,
+      "mediana_ms": 19.6606375,
+      "p95_ms": 32.73095854999998,
+      "servidor_media_ms": 12.390751121076194,
+      "servidor_p95_ms": 22,
+      "throughput_rps": 147.49875719246236
+    },
+    {
+      "operacao": "BUSCA",
+      "media_ms": 17.60416685067261,
+      "mediana_ms": 16.560014000000002,
+      "p95_ms": 29.51033535,
+      "servidor_media_ms": 8.294260089686105,
+      "servidor_p95_ms": 18.10499999999993,
+      "throughput_rps": 147.49875719246236
+    }
+  ],
+  "cache": {
+    "hits": 35588,
+    "misses": 92,
+    "hit_rate": 99.74215246636771
+  }
+}

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
+import { Suspense, ViewTransition } from "react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Play, Star } from "lucide-react";
+import { CarregandoFicha } from "@/components/carregando";
 import { CarrosselElenco } from "@/components/carrossel-elenco";
 import { CarrosselImagens } from "@/components/carrossel-imagens";
 import { Recomendacoes } from "@/components/recomendacoes";
@@ -11,6 +12,15 @@ import { Voltar } from "@/components/voltar";
 import { carregarFilme } from "@/lib/filme-db";
 import { fichaDoFilme, idDoFilme } from "@/lib/filme.mjs";
 import { carregarImagensTmdb } from "@/lib/tmdb-imagens.mjs";
+import { BotaoFavorito } from "@/components/botao-favorito";
+import { estaNosFavoritos } from "@/lib/favoritos-db";
+import { usuarioAtual } from "@/lib/sessao";
+
+async function Favoritar({ filmeId, titulo }: { filmeId: number; titulo: string }) {
+  const usuario = await usuarioAtual();
+  const inicial = usuario ? await estaNosFavoritos(usuario.id, filmeId) : false;
+  return <BotaoFavorito filmeId={filmeId} titulo={titulo} logado={usuario !== null} inicial={inicial} />;
+}
 
 export async function generateMetadata(props: PageProps<"/filme/[id]">): Promise<Metadata> {
   const { id } = await props.params;
@@ -28,20 +38,16 @@ export default function PaginaFilme(props: PageProps<"/filme/[id]">) {
       <Topo />
       <Suspense
         fallback={
-          <>
-            <h1 id="conteudo" tabIndex={-1} className="sr-only">
-              Filme
-            </h1>
-            <div className="ficha-shell flex min-h-[78vh] flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pt-[max(11rem,calc(10rem+env(safe-area-inset-top,0px)))] pb-16 sm:pt-48">
+          <ViewTransition exit="cena-sai" default="none">
+            <CarregandoFicha rotulo="Carregando o filme…">
               <Voltar />
-              <p className="mt-8 text-base text-stage-muted" role="status">
-                Carregando o filme…
-              </p>
-            </div>
-          </>
+            </CarregandoFicha>
+          </ViewTransition>
         }
       >
-        <Ficha params={props.params} />
+        <ViewTransition enter="cena-entra" default="none">
+          <Ficha params={props.params} />
+        </ViewTransition>
       </Suspense>
     </main>
   );
@@ -59,7 +65,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
 
   return (
     <>
-      <section aria-labelledby="conteudo" className="ficha-still relative min-h-[78vh] overflow-hidden bg-[#0a0908]">
+      <section aria-labelledby="conteudo" className="ficha-still relative min-h-[78vh] overflow-hidden bg-[#0a1518]">
         <div className="ficha-still-banner relative h-[min(52vh,32rem)] w-full overflow-hidden">
           {ficha.fundo ? (
             <Image
@@ -77,17 +83,17 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
             aria-hidden="true"
           />
           <div
-            className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a0908] via-[#0a0908]/75 to-transparent"
+            className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1518] via-[#0a1518]/75 to-transparent"
             aria-hidden="true"
           />
         </div>
 
-        <div className="ficha-shell relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-[clamp(3rem,8vh,5rem)]">
+        <div className="ficha-shell dark relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-[clamp(3rem,8vh,5rem)]">
           <div className="ficha-shell-centro">
             <Voltar tom="still" />
             <div className="ficha-placa-linha mt-6 flex min-w-0 flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
               {ficha.poster ? (
-                <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-[#1c1816] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)] ring-1 ring-white/15 sm:mx-0">
+                <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-[#14262b] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)] ring-1 ring-white/15 sm:mx-0">
                   <Image
                     src={ficha.poster}
                     alt=""
@@ -108,7 +114,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
 
                 {ficha.nota ? (
                   <p className="ficha-nota mt-4 flex flex-wrap items-center gap-2 text-sm text-white/90">
-                    <Star aria-hidden="true" className="size-4 fill-brand text-brand" strokeWidth={0} />
+                    <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
                     <span className="font-mono tabular-nums">{ficha.nota}</span>
                   </p>
                 ) : null}
@@ -123,7 +129,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                   <ul className="ficha-generos mt-4 flex flex-wrap gap-2" aria-label="Gêneros">
                     {ficha.generos.map((genero) => (
                       <li key={genero}>
-                        <span className="inline-flex max-w-full items-center whitespace-nowrap rounded-full bg-brand px-3 py-1 text-xs font-medium text-white">
+                        <span className="inline-flex max-w-full items-center whitespace-nowrap rounded-full border border-lampada/45 bg-lampada/10 px-3 py-1 text-xs font-semibold text-lampada">
                           {genero}
                         </span>
                       </li>
@@ -140,15 +146,20 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                   </p>
                 ) : null}
 
-                {ficha.trailerEmbed ? (
-                  <a
-                    href="#trailer"
-                    className="ficha-cta mt-5 inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-brand px-5 text-sm font-medium text-white motion-safe:transition-[transform,background-color] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:bg-[#f40612] motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-                  >
-                    <Play aria-hidden="true" className="size-4 fill-current" strokeWidth={0} />
-                    Ver trailer
-                  </a>
-                ) : null}
+                <div className="mt-5 flex flex-wrap items-center gap-3">
+                  {ficha.trailerEmbed ? (
+                    <a
+                      href="#trailer"
+                      className="ficha-cta inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-lampada px-5 text-sm font-semibold text-letreiro-ink shadow-[0_0_28px_-6px_var(--color-lampada)] motion-safe:transition-[transform,background-color,box-shadow] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:bg-[#ffc95c] hover:shadow-[0_0_36px_-4px_var(--color-lampada)] motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                    >
+                      <Play aria-hidden="true" className="size-4 fill-current" strokeWidth={0} />
+                      Ver trailer
+                    </a>
+                  ) : null}
+                  <Suspense fallback={<span className="h-11 w-36" aria-hidden="true" />}>
+                    <Favoritar filmeId={filmeId} titulo={ficha.titulo} />
+                  </Suspense>
+                </div>
 
                 {ficha.elenco.length > 0 ? (
                   <section aria-labelledby="elenco" className="ficha-secao ficha-copy-secao mt-10">
@@ -186,7 +197,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                     >
                       Trailer
                     </h2>
-                    <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-[#1c1816] ring-1 ring-white/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.55)]">
+                    <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-[#14262b] ring-1 ring-white/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.55)]">
                       <iframe
                         src={ficha.trailerEmbed}
                         title={`Trailer de ${ficha.titulo}`}
@@ -203,7 +214,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                           href={ficha.trailerUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                          className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-lampada focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                         >
                           Abrir no YouTube
                         </a>

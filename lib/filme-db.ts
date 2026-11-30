@@ -1,7 +1,8 @@
 import { cache } from "react";
+import { emCache, TTL } from "@/lib/cache";
 import { prisma } from "@/lib/prisma";
 
-export const carregarFilme = cache(async (id: number) => {
+function lerFilmeDoBanco(id: number) {
   return prisma.filme.findUnique({
     where: { id },
     select: {
@@ -26,4 +27,16 @@ export const carregarFilme = cache(async (id: number) => {
       },
     },
   });
+}
+
+type FilmeLido = Awaited<ReturnType<typeof lerFilmeDoBanco>>;
+
+/** O JSON do cache guarda a data como texto; aqui ela volta a ser Date. */
+function reviverFilme(filme: FilmeLido): FilmeLido {
+  if (!filme) return filme;
+  return { ...filme, dataLancamento: new Date(filme.dataLancamento) };
+}
+
+export const carregarFilme = cache(async (id: number) => {
+  return emCache(`filme:${id}`, TTL.filme, () => lerFilmeDoBanco(id), reviverFilme);
 });

@@ -1,0 +1,53 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { UserRound } from "lucide-react";
+
+type Conta = { nome: string } | null | undefined;
+
+export function ContaTopo({ solido }: { solido: boolean }) {
+  const [conta, setConta] = useState<Conta>(undefined);
+  const [caminho, setCaminho] = useState("");
+
+  useEffect(() => {
+    const controle = new AbortController();
+    fetch("/api/conta", { signal: controle.signal, cache: "no-store" })
+      .then((resposta) => (resposta.ok ? resposta.json() : null))
+      .then((corpo: Conta) => {
+        setCaminho(`${window.location.pathname}${window.location.search}`);
+        setConta(corpo ?? null);
+      })
+      .catch(() => {});
+    return () => controle.abort();
+  }, []);
+
+  const base = `inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center gap-2 rounded-full px-4 text-sm font-semibold motion-safe:transition-[transform,background-color] motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${
+    solido ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10" : "bg-black/60 text-white hover:bg-black/80"
+  } ${conta === undefined ? "invisible" : ""}`;
+
+  if (conta) {
+    const inicial = conta.nome.trim().charAt(0).toUpperCase();
+    return (
+      <Link href="/perfil" className={`${base} pl-1.5`}>
+        <span
+          aria-hidden="true"
+          className="grid size-8 place-items-center rounded-full bg-brand font-display text-sm text-brand-ink"
+        >
+          {inicial}
+        </span>
+        <span className="max-w-[9rem] truncate max-sm:sr-only">{conta.nome}</span>
+        <span className="sr-only"> — meu perfil</span>
+      </Link>
+    );
+  }
+
+  const volta =
+    caminho && !caminho.startsWith("/entrar") && !caminho.startsWith("/cadastrar") ? caminho : "/perfil";
+  return (
+    <Link href={`/entrar?volta=${encodeURIComponent(volta)}`} className={base} aria-hidden={conta === undefined}>
+      <UserRound aria-hidden="true" strokeWidth={1.75} className="size-4" />
+      Entrar
+    </Link>
+  );
+}

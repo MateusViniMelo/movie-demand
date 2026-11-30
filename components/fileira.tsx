@@ -11,7 +11,7 @@ import { registrarClique } from "@/lib/recomendacoes.mjs";
 const VELOCIDADE = 300;
 
 const seta =
-  "inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-stage-elev text-stage-ink shadow-sm ring-1 ring-black/25 motion-safe:transition motion-safe:duration-150 hover:bg-stage-ink/10 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:text-stage-muted disabled:hover:bg-stage-elev disabled:active:scale-100 dark:ring-white/25";
+  "seta-carrossel inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-stage-elev text-stage-ink shadow-sm ring-1 ring-black/25 motion-safe:transition motion-safe:duration-150 hover:bg-stage-ink/10 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:text-stage-muted disabled:hover:bg-stage-elev disabled:active:scale-100 dark:ring-white/25";
 
 export function Fileira({
   titulo,
@@ -20,7 +20,7 @@ export function Fileira({
   gravaEscolha = false,
 }: {
   titulo: string;
-  filmes: { id: number; titulo: string; src: string }[];
+  filmes: { id: number; titulo: string; src: string; motivo?: string }[];
   primeiroMaior?: boolean;
   gravaEscolha?: boolean;
 }) {
@@ -29,8 +29,8 @@ export function Fileira({
   const [noFim, setNoFim] = useState(false);
 
   function marcarBordas(instancia: InstanciaSwiper) {
-    setNoInicio(instancia.isBeginning);
-    setNoFim(instancia.isEnd);
+    setNoInicio(instancia.isLocked || instancia.isBeginning);
+    setNoFim(instancia.isLocked || instancia.isEnd);
   }
 
   useEffect(() => {
@@ -54,10 +54,11 @@ export function Fileira({
 
   return (
     <section aria-labelledby={rotulo}>
-      <div className="page-gutter mb-2">
+      <div className="page-gutter mb-3 flex items-center gap-3">
+        <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-brand shadow-[0_0_10px_var(--color-brand)]" />
         <h2
           id={rotulo}
-          className="font-display text-2xl leading-tight tracking-tight text-balance sm:text-3xl"
+          className="legenda-larga text-xs leading-tight text-balance text-stage-ink sm:text-sm"
         >
           {titulo}
         </h2>
@@ -85,8 +86,12 @@ export function Fileira({
             marcarBordas(instancia);
           }}
           onSlideChange={marcarBordas}
+          onProgress={marcarBordas}
+          onLock={marcarBordas}
+          onUnlock={marcarBordas}
+          onUpdate={marcarBordas}
           onResize={marcarBordas}
-          className="fileira-safe pb-2"
+          className="fileira-safe pt-1.5 pb-4"
         >
           {filmes.map((filme, index) => (
             <SwiperSlide
@@ -103,12 +108,19 @@ export function Fileira({
                 grande={primeiroMaior && index === 0}
                 aoEscolher={gravaEscolha ? (id) => registrarClique(localStorage, id) : undefined}
               />
+              {filme.motivo ? (
+                <p className="mt-1.5 line-clamp-2 text-[0.7rem] leading-snug text-stage-muted sm:text-xs">
+                  <span className="sr-only">Recomendado por: </span>
+                  {filme.motivo}
+                </p>
+              ) : null}
             </SwiperSlide>
           ))}
         </Swiper>
         <button
           type="button"
           disabled={noInicio}
+          style={{ visibility: noInicio ? "hidden" : undefined }}
           onClick={() => swiperRef.current?.slidePrev()}
           aria-label={`Rolar ${titulo} para a esquerda`}
           className={`${seta} fileira-seta fileira-seta-esq`}
@@ -118,6 +130,7 @@ export function Fileira({
         <button
           type="button"
           disabled={noFim}
+          style={{ visibility: noFim ? "hidden" : undefined }}
           onClick={() => swiperRef.current?.slideNext()}
           aria-label={`Rolar ${titulo} para a direita`}
           className={`${seta} fileira-seta fileira-seta-dir`}

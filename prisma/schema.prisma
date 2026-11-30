@@ -116,3 +116,57 @@ model ListaFilme {
   @@unique([listaSlug, posicao])
   @@map("lista_filmes")
 }
+
+model Usuario {
+  id          String     @id @default(uuid()) @db.Uuid
+  email       String     @unique
+  nome        String
+  senhaHash   String     @map("senha_hash")
+  linkToken   String?    @unique @map("link_token")
+  /// Aparece para outras pessoas em /descobrir. Desligado até a pessoa ligar no perfil.
+  descobrivel Boolean    @default(false)
+  criadoEm    DateTime   @default(now()) @map("criado_em")
+  sessoes     Sessao[]
+  favoritos   Favorito[]
+  curtidasDadas     Curtida[] @relation("CurtidaDe")
+  curtidasRecebidas Curtida[] @relation("CurtidaPara")
+
+  @@map("usuarios")
+}
+
+/// O id é o SHA-256 do token do cookie; o token em si nunca é gravado.
+model Sessao {
+  id        String   @id
+  usuarioId String   @map("usuario_id") @db.Uuid
+  expiraEm  DateTime @map("expira_em")
+  usuario   Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@index([usuarioId])
+  @@map("sessoes")
+}
+
+/// Sem chave estrangeira para filmes: o seed apaga e regrava o catálogo a cada deploy.
+model Favorito {
+  usuarioId String   @map("usuario_id") @db.Uuid
+  filmeId   Int      @map("filme_id")
+  criadoEm  DateTime @default(now()) @map("criado_em")
+  usuario   Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@id([usuarioId, filmeId])
+  @@map("favoritos")
+}
+
+/// Decisão de uma pessoa sobre outra em /descobrir. `gostou` falso = passou.
+/// Match = as duas se curtiram (`gostou` verdadeiro nos dois sentidos).
+model Curtida {
+  deId     String   @map("de_id") @db.Uuid
+  paraId   String   @map("para_id") @db.Uuid
+  gostou   Boolean
+  criadoEm DateTime @default(now()) @map("criado_em")
+  de       Usuario  @relation("CurtidaDe", fields: [deId], references: [id], onDelete: Cascade)
+  para     Usuario  @relation("CurtidaPara", fields: [paraId], references: [id], onDelete: Cascade)
+
+  @@id([deId, paraId])
+  @@index([paraId])
+  @@map("curtidas")
+}

@@ -1,7 +1,12 @@
 import { FILEIRAS, montarVitrine } from "./cartaz.mjs";
+import { emCache, TTL } from "@/lib/cache";
 import { prisma } from "@/lib/prisma";
 
-export async function carregarVitrine() {
+export function carregarVitrine() {
+  return emCache("listas", TTL.listas, lerVitrineDoBanco);
+}
+
+async function lerVitrineDoBanco() {
   const linhas = await prisma.listaFilme.findMany({
     where: { listaSlug: { in: FILEIRAS.map((fileira) => fileira.slug) } },
     orderBy: { posicao: "asc" },
