@@ -34,6 +34,21 @@ function estadoInicial(
   };
 }
 
+function MediaDaComunidade({ media }: { media: MediaNumerica | null }) {
+  if (!media) return null;
+  const texto = formatarMedia(media.media);
+  if (!texto) return null;
+  return (
+    <p className="ficha-nota flex flex-wrap items-center gap-2 text-sm text-white/90">
+      <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
+      <span className="font-mono tabular-nums">{texto}</span>
+      <span className="text-white/60">
+        {media.quantidade === 1 ? "1 avaliação" : `${media.quantidade} avaliações`}
+      </span>
+    </p>
+  );
+}
+
 export function ControleAvaliacao({
   filmeId,
   titulo,
@@ -61,27 +76,10 @@ export function ControleAvaliacao({
   const [, iniciar] = useTransition();
   const [erro, setErro] = useState("");
 
-  function MediaDaComunidade() {
-    if (!otimista.media) return null;
-    const texto = formatarMedia(otimista.media.media);
-    if (!texto) return null;
-    return (
-      <p className="ficha-nota flex flex-wrap items-center gap-2 text-sm text-white/90">
-        <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
-        <span className="font-mono tabular-nums">{texto}</span>
-        <span className="text-white/60">
-          {otimista.media.quantidade === 1
-            ? "1 avaliação"
-            : `${otimista.media.quantidade} avaliações`}
-        </span>
-      </p>
-    );
-  }
-
   if (!logado) {
     return (
       <div className="mt-4 flex flex-col gap-3">
-        <MediaDaComunidade />
+        <MediaDaComunidade media={otimista.media} />
         <Link
           href={`/entrar?volta=${encodeURIComponent(`/filme/${filmeId}`)}`}
           className="inline-flex h-11 w-fit cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-white/10 px-5 text-sm font-semibold text-white ring-1 ring-white/30 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
@@ -113,7 +111,7 @@ export function ControleAvaliacao({
 
   return (
     <div className="mt-4 flex flex-col gap-3">
-      <MediaDaComunidade />
+      <MediaDaComunidade media={otimista.media} />
       {otimista.nota === null ? (
         <p className="text-sm text-white/75">Avalie este filme</p>
       ) : null}

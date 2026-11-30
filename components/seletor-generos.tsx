@@ -21,24 +21,14 @@ export function SeletorGeneros({
   const [aberto, setAberto] = useState(false);
   const [opcoes, setOpcoes] = useState<GeneroOpcao[]>([]);
   const [marcados, setMarcados] = useState<number[]>(selecionados);
+  const [chaveSelecionados, setChaveSelecionados] = useState(() => selecionados.join(","));
   const [carregando, setCarregando] = useState(false);
+  const chaveAtual = selecionados.join(",");
 
-  useEffect(() => {
+  if (chaveAtual !== chaveSelecionados) {
+    setChaveSelecionados(chaveAtual);
     setMarcados(selecionados);
-  }, [selecionados]);
-
-  useEffect(() => {
-    if (!aberto || opcoes.length > 0 || carregando) return;
-    setCarregando(true);
-    fetch("/api/generos")
-      .then(async (resposta) => {
-        if (!resposta.ok) throw new Error("falha");
-        const corpo = (await resposta.json()) as { generos?: GeneroOpcao[] };
-        setOpcoes(Array.isArray(corpo.generos) ? corpo.generos : []);
-      })
-      .catch(() => setOpcoes([]))
-      .finally(() => setCarregando(false));
-  }, [aberto, opcoes.length, carregando]);
+  }
 
   useEffect(() => {
     if (!aberto) return;
@@ -55,6 +45,27 @@ export function SeletorGeneros({
       document.removeEventListener("keydown", tecla);
     };
   }, [aberto]);
+
+  function carregarOpcoes() {
+    if (opcoes.length > 0 || carregando) return;
+    setCarregando(true);
+    fetch("/api/generos")
+      .then(async (resposta) => {
+        if (!resposta.ok) throw new Error("falha");
+        const corpo = (await resposta.json()) as { generos?: GeneroOpcao[] };
+        setOpcoes(Array.isArray(corpo.generos) ? corpo.generos : []);
+      })
+      .catch(() => setOpcoes([]))
+      .finally(() => setCarregando(false));
+  }
+
+  function alternarAberto() {
+    setAberto((valor) => {
+      const proximo = !valor;
+      if (proximo) carregarOpcoes();
+      return proximo;
+    });
+  }
 
   function alternar(id: number) {
     setMarcados((atual) =>
@@ -88,7 +99,7 @@ export function SeletorGeneros({
         aria-haspopup="listbox"
         aria-expanded={aberto}
         aria-controls={painelId}
-        onClick={() => setAberto((valor) => !valor)}
+        onClick={alternarAberto}
         className={`inline-flex h-11 max-w-full items-center gap-2 rounded-full px-3 text-sm font-medium motion-safe:transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${botao}`}
       >
         <span className="truncate">{resumo}</span>
