@@ -5,18 +5,21 @@ import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 import { Busca } from "@/components/busca";
 import { ContaTopo } from "@/components/conta-topo";
+import { SeletorGeneros } from "@/components/seletor-generos";
 
 export function Topo({
   modo = "painel",
   textoInicial = "",
   comBusca = true,
   solidoSempre = false,
+  generosSelecionados = [],
 }: {
   modo?: "painel" | "pagina";
   textoInicial?: string;
   comBusca?: boolean;
   /** Barra sólida desde o topo, para páginas sem hero; a busca continua no modo painel. */
   solidoSempre?: boolean;
+  generosSelecionados?: number[];
 }) {
   const fixo = modo === "pagina" || solidoSempre;
   const [solido, setSolido] = useState(fixo);
@@ -46,6 +49,10 @@ export function Topo({
     if (meta) meta.setAttribute("content", proximoEscuro ? "#0f1e22" : "#e7ecea");
   }
 
+  const temaClasse = solido
+    ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
+    : "bg-black/70 text-white hover:bg-black/85";
+
   return (
     <header
       className={`page-gutter fixed inset-x-0 top-0 z-30 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] ${
@@ -72,31 +79,28 @@ export function Topo({
         </div>
       ) : null}
       <div className="col-start-2 row-start-1 flex items-center gap-2 justify-self-end sm:col-start-3">
-      <ContaTopo solido={solido} />
-      <button
-        type="button"
-        onClick={alternarTema}
-        className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${
-          solido
-            ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
-            : "bg-black/70 text-white hover:bg-black/85"
-        }`}
-      >
-        <span className="grid size-5 place-items-center">
-          <Moon
-            aria-hidden="true"
-            strokeWidth={1.75}
-            className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
-          />
-          <Sun
-            aria-hidden="true"
-            strokeWidth={1.75}
-            className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
-          />
-        </span>
-        <span className="sr-only dark:hidden">Tema escuro</span>
-        <span className="sr-only hidden dark:inline">Tema claro</span>
-      </button>
+        <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
+        <ContaTopo solido={solido} />
+        <button
+          type="button"
+          onClick={alternarTema}
+          className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${temaClasse}`}
+        >
+          <span className="grid size-5 place-items-center">
+            <Moon
+              aria-hidden="true"
+              strokeWidth={1.75}
+              className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
+            />
+            <Sun
+              aria-hidden="true"
+              strokeWidth={1.75}
+              className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
+            />
+          </span>
+          <span className="sr-only dark:hidden">Tema escuro</span>
+          <span className="sr-only hidden dark:inline">Tema claro</span>
+        </button>
       </div>
     </header>
   );

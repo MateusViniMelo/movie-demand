@@ -6,7 +6,7 @@ A vitrine abre em tema escuro. O botão no canto troca para o tema claro e guard
 
 O destaque da home é o carrossel de Filmes Populares, com título, sinopse e troca automática. Abaixo ficam Novidades, Mais bem avaliados e Filmes em Cartaz. Um clique num pôster dessas três fileiras abre a ficha e guarda o filme neste navegador. Na volta, a fileira Recomendações aparece na frente, com até doze pôsteres parecidos. A ficha em `/filme/{id}` mostra o still, o título e a mesma fileira para aquele filme.
 
-A busca por metadados, o player e a página do experimento ainda não estão nesta entrega.
+No topo, o select de gêneros permite marcar um ou mais; a listagem em `/genero?g=` mostra filmes com pelo menos um dos escolhidos. Os chips da ficha abrem o mesmo fluxo (um gênero). O player e a página do experimento ainda não estão nesta entrega.
 
 ## Ambiente de desenvolvimento
 
@@ -26,7 +26,7 @@ REDIS_URL=redis://localhost:6379
 
 A origem pública é `NEXT_PUBLIC_SITE_URL`. Sem uma URL absoluta `http` ou `https`, a canônica, o Open Graph e o sitemap usam `http://localhost:3000`. No desenvolvimento local essa variável pode ficar comentada.
 
-2. Instale as dependências e suba o PostgreSQL 17 e o Redis 8. O Redis 8 sobe no mesmo comando, sem senha. Nenhuma tela lê o Redis.
+2. Instale as dependências e suba o PostgreSQL 17 e o Redis 8. O Redis 8 sobe no mesmo comando, sem senha. A ficha em `/filme/{id}` e a vitrine da home podem ler metadados do Redis (cache-aside em `lib/`).
 
 ```bash
 npm install
