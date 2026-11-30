@@ -45,8 +45,9 @@ test("CAT-02 o model Filme mapeia as colunas do TMDB", () => {
   assert.match(filme, /dataLancamento\s+DateTime(?!\?)\s+@map\("data_lancamento"\)\s+@db\.Date/);
   assert.match(filme, /duracaoMin\s+Int(?!\?)\s+@map\("duracao_min"\)/);
   assert.match(filme, /popularidade\s+Float(?!\?)/);
-  assert.match(filme, /notaMedia\s+Float(?!\?)\s+@map\("nota_media"\)/);
-  assert.match(filme, /votos\s+Int(?!\?)/);
+  assert.equal(/notaMedia\b/.test(filme), false);
+  assert.equal(/\bvotos\b/.test(filme), false);
+  assert.equal(filme.includes("nota_media"), false);
   assert.match(filme, /adulto\s+Boolean(?!\?)/);
   assert.match(filme, /video\s+Boolean(?!\?)/);
   assert.match(filme, /softcore\s+Boolean(?!\?)/);

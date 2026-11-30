@@ -28,7 +28,8 @@ Com isso, cada métrica do enunciado ganha um número medido no próprio app.
 | --- | --- | --- |
 | Catálogo | Filmes do TMDB gravados no PostgreSQL pelo seed (gêneros, coleção, elenco, trailer, imagens, listas) | `data/tmdb`, `prisma/schema.prisma`, `prisma/seed.mjs` |
 | Vitrine (home) | Carrossel de Populares e fileiras Novidades, Mais bem avaliados e Em Cartaz | `app/page.tsx`, `lib/vitrine.ts` |
-| Ficha do filme | Still, meta, sinopse, elenco, trailer embutido, carrossel de imagens, recomendações | `app/filme/[id]/page.tsx` |
+| Ficha do filme | Still, meta, sinopse, elenco, trailer embutido, carrossel de imagens, recomendações; nota da comunidade (1–5), não média TMDB | `app/filme/[id]/page.tsx`, `lib/avaliacoes.mjs` |
+| Avaliações | Pessoa autenticada grava/altera/remove nota inteira 1–5; média só com pelo menos uma avaliação | `lib/avaliacoes.mjs`, `lib/avaliacoes-db.ts` |
 | Busca textual | Full-text do PostgreSQL (`to_tsvector('portuguese', …)`) em título, título original e sinopse; prefixo no último termo; 5 no topo, 10 por página | `lib/busca.mjs`, `lib/busca-db.ts`, `app/api/busca/route.ts`, `app/busca/page.tsx` |
 | Recomendação por item | Para um filme, até 12 parecidos por gênero, coleção e elenco | `lib/recomendacoes.mjs` (`recomendar`), `app/api/recomendacoes/route.ts` |
 | Contexto implícito | O último clique numa fileira fica no `localStorage` e a home mostra "Recomendações" para ele | `CHAVE_RECOMENDACAO`, `components/recomendacoes.tsx` |
@@ -53,7 +54,7 @@ coleção = 0,30 se os dois são da mesma coleção
 elenco  = 0,15 se dividem alguém dos 5 primeiros do elenco
 ```
 
-O candidato só entra se `gênero > 0` ou se for da mesma coleção. O desempate segue votos, nota média e `id`. No perfil, o peso de cada gênero é a fração dele entre os favoritos (os pesos somam 1).
+O candidato só entra se `gênero > 0` ou se for da mesma coleção. O desempate segue a nota de similaridade e o `id`. No perfil, o peso de cada gênero é a fração dele entre os favoritos (os pesos somam 1).
 
 É uma **filtragem baseada em conteúdo**, sobre metadados. Ela é explicável e não sofre de *cold start* de item. Os limites estão na seção 6.
 
@@ -64,7 +65,7 @@ O candidato só entra se `gênero > 0` ou se for da mesma coleção. O desempate
 | Conceito | Como aparece no Cineverso |
 | --- | --- |
 | **VoD (vídeo sob demanda)** | O usuário escolhe o que ver e quando. A ficha entrega o trailer sob pedido (embed do YouTube vindo de `trailerUrl`). Não há streaming próprio; o vídeo vem de CDN de terceiros. |
-| **Metadados** | Título, sinopse, gêneros, coleção, elenco, datas, nota, votos, idiomas, países, imagens. Normalizados em tabelas (`filme_generos`, `elenco`, `colecoes`). |
+| **Metadados** | Título, sinopse, gêneros, coleção, elenco, datas, idiomas, países, imagens. Normalizados em tabelas (`filme_generos`, `elenco`, `colecoes`). A nota na ficha é avaliação da comunidade (1–5), não média importada do TMDB. |
 | **Indexação** | Vetor `tsvector` com dicionário `portuguese` (stemming e stopwords). Chaves primárias e únicas nas junções. |
 | **Busca / recuperação** | Consulta `tsquery` com prefixo, ordenada por relevância e paginada. |
 | **Recomendação** | Por item (ficha), por contexto (último clique) e por perfil (favoritos). |
@@ -216,7 +217,7 @@ Métricas por filme de origem, depois a média:
 | nDCG@k | ganho descontado pela posição | Ordem |
 | Cobertura de catálogo | filmes distintos recomendados / total | Evita sempre os mesmos |
 | Diversidade intra-lista | 1 − média da similaridade de gêneros entre pares da lista | Evita lista monótona |
-| Popularidade média | média de `votos` dos recomendados | Viés de popularidade |
+| Popularidade média | média de `popularidade` dos recomendados | Viés de popularidade |
 
 **Linha de base:** comparar com "os 12 mais populares do mesmo primeiro gênero". Se o algoritmo atual não ganhar dessa base, vale ajustar os pesos.
 

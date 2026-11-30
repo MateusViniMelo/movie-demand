@@ -61,8 +61,6 @@ test("CAT-11 a tabela filmes tem as colunas do TMDB", async () => {
     ["data_lancamento", "NO", "date"],
     ["duracao_min", "NO", "integer"],
     ["popularidade", "NO", "double precision"],
-    ["nota_media", "NO", "double precision"],
-    ["votos", "NO", "integer"],
     ["adulto", "NO", "boolean"],
     ["video", "NO", "boolean"],
     ["softcore", "NO", "boolean"],
