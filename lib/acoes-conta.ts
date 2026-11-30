@@ -2,6 +2,12 @@
 
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
+import {
+  gravarAvaliacaoNoBanco,
+  mediaDoFilmeNoBanco,
+  notaDoUsuarioNoBanco,
+  removerAvaliacaoDoBanco,
+} from "@/lib/avaliacoes-db";
 import { prisma } from "@/lib/prisma";
 import { abrirSessao, fecharSessao, usuarioAtual } from "@/lib/sessao";
 import {
@@ -80,6 +86,29 @@ export async function alternarFavorito(filmeId: number, favoritar: boolean) {
   }
   refresh();
   return { favorito: favoritar };
+}
+
+export async function avaliarFilme(filmeId: number, nota: number | null) {
+  const usuario = await usuarioAtual();
+  if (!usuario) return { erro: "Entre na sua conta para avaliar." };
+  if (!Number.isSafeInteger(filmeId) || filmeId <= 0) return { erro: "Filme inválido." };
+
+  if (nota === null) {
+    const remocao = await removerAvaliacaoDoBanco({ usuarioId: usuario.id, filmeId });
+    if (!remocao.ok) return { erro: remocao.erro };
+  } else {
+    const existe = await prisma.filme.findUnique({ where: { id: filmeId }, select: { id: true } });
+    if (!existe) return { erro: "Filme inválido." };
+    const gravacao = await gravarAvaliacaoNoBanco({ usuarioId: usuario.id, filmeId, nota });
+    if (!gravacao.ok) return { erro: gravacao.erro };
+  }
+
+  const [notaAtual, mediaComunidade] = await Promise.all([
+    notaDoUsuarioNoBanco({ usuarioId: usuario.id, filmeId }),
+    mediaDoFilmeNoBanco({ filmeId }),
+  ]);
+  refresh();
+  return { nota: notaAtual, mediaComunidade };
 }
 
 export async function criarLinkDeCompartilhamento() {
