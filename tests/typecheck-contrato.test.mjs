@@ -1,3 +1,5 @@
+// US26 — verificação manual/agente: typecheck com árvore limpa sai 0;
+// erro TS deliberado sai ≠0 (depois revertido).
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
