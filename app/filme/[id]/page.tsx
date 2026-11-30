@@ -27,17 +27,21 @@ async function Favoritar({ filmeId, titulo }: { filmeId: number; titulo: string 
 
 async function Avaliar({ filmeId, titulo }: { filmeId: number; titulo: string }) {
   const usuario = await usuarioAtual();
-  const [mediaInicial, notaInicial] = await Promise.all([
+  const [mediaBruta, notaBruta] = await Promise.all([
     mediaDoFilmeNoBanco({ filmeId }),
     usuario ? notaDoUsuarioNoBanco({ usuarioId: usuario.id, filmeId }) : Promise.resolve(null),
   ]);
+  const { mediaComunidade, notaDoUsuario } = fichaDoFilme(
+    { titulo },
+    { mediaComunidade: mediaBruta, notaDoUsuario: notaBruta },
+  );
   return (
     <ControleAvaliacao
       filmeId={filmeId}
       titulo={titulo}
       logado={usuario !== null}
-      notaInicial={notaInicial}
-      mediaInicial={mediaInicial}
+      mediaComunidade={mediaComunidade}
+      notaDoUsuario={notaDoUsuario}
     />
   );
 }

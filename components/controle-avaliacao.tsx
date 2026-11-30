@@ -5,53 +5,70 @@ import Link from "next/link";
 import { Star } from "lucide-react";
 import { avaliarFilme } from "@/lib/acoes-conta";
 import { mediaAposAvaliacao } from "@/lib/avaliacoes.mjs";
+import { formatarMedia } from "@/lib/filme.mjs";
 
-type MediaComunidade = { media: number; quantidade: number };
+type MediaComunidadeFicha = {
+  media: string;
+  quantidade: number;
+  valor: number;
+};
+
+type MediaNumerica = { media: number; quantidade: number };
 
 type Estado = {
   nota: number | null;
-  media: MediaComunidade | null;
+  media: MediaNumerica | null;
 };
 
-function formatarMedia(media: number) {
-  return new Intl.NumberFormat("pt-BR", {
-    minimumFractionDigits: 1,
-    maximumFractionDigits: 1,
-  }).format(media);
-}
-
 const notas = [1, 2, 3, 4, 5] as const;
+
+function estadoInicial(
+  notaDoUsuario: number | null,
+  mediaComunidade: MediaComunidadeFicha | null,
+): Estado {
+  return {
+    nota: notaDoUsuario,
+    media: mediaComunidade
+      ? { media: mediaComunidade.valor, quantidade: mediaComunidade.quantidade }
+      : null,
+  };
+}
 
 export function ControleAvaliacao({
   filmeId,
   titulo,
   logado,
-  notaInicial,
-  mediaInicial,
+  notaDoUsuario,
+  mediaComunidade,
 }: {
   filmeId: number;
   titulo: string;
   logado: boolean;
-  notaInicial: number | null;
-  mediaInicial: MediaComunidade | null;
+  notaDoUsuario: number | null;
+  mediaComunidade: MediaComunidadeFicha | null;
 }) {
-  const [estado, setEstado] = useState<Estado>({
-    nota: notaInicial,
-    media: mediaInicial,
-  });
+  const [estado, setEstado] = useState(() => estadoInicial(notaDoUsuario, mediaComunidade));
   const [otimista, aplicarOtimista] = useOptimistic(
     estado,
-    (_atual, proximo: Estado) => proximo,
+    (atual, notaNova: number | null): Estado => ({
+      nota: notaNova,
+      media: mediaAposAvaliacao(atual.media, {
+        notaAnterior: atual.nota,
+        notaNova,
+      }),
+    }),
   );
   const [, iniciar] = useTransition();
   const [erro, setErro] = useState("");
 
-  function Media() {
+  function MediaDaComunidade() {
     if (!otimista.media) return null;
+    const texto = formatarMedia(otimista.media.media);
+    if (!texto) return null;
     return (
       <p className="ficha-nota flex flex-wrap items-center gap-2 text-sm text-white/90">
         <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
-        <span className="font-mono tabular-nums">{formatarMedia(otimista.media.media)}</span>
+        <span className="font-mono tabular-nums">{texto}</span>
         <span className="text-white/60">
           {otimista.media.quantidade === 1
             ? "1 avaliação"
@@ -64,7 +81,7 @@ export function ControleAvaliacao({
   if (!logado) {
     return (
       <div className="mt-4 flex flex-col gap-3">
-        <Media />
+        <MediaDaComunidade />
         <Link
           href={`/entrar?volta=${encodeURIComponent(`/filme/${filmeId}`)}`}
           className="inline-flex h-11 w-fit cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-white/10 px-5 text-sm font-semibold text-white ring-1 ring-white/30 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
@@ -77,16 +94,9 @@ export function ControleAvaliacao({
   }
 
   function escolher(nota: number | null) {
-    const proximo: Estado = {
-      nota,
-      media: mediaAposAvaliacao(estado.media, {
-        notaAnterior: estado.nota,
-        notaNova: nota,
-      }),
-    };
     setErro("");
     iniciar(async () => {
-      aplicarOtimista(proximo);
+      aplicarOtimista(nota);
       const resposta = await avaliarFilme(filmeId, nota);
       if ("erro" in resposta && resposta.erro) {
         setErro(resposta.erro);
@@ -103,14 +113,19 @@ export function ControleAvaliacao({
 
   return (
     <div className="mt-4 flex flex-col gap-3">
-      <Media />
+      <MediaDaComunidade />
+      {otimista.nota === null ? (
+        <p className="text-sm text-white/75">Avalie este filme</p>
+      ) : null}
       <div className="flex flex-wrap items-center gap-2" role="group" aria-label={`Avaliar ${titulo}`}>
         {notas.map((nota) => {
           const marcada = otimista.nota !== null && nota <= otimista.nota;
           const rotulo =
-            otimista.nota === nota
-              ? `Sua nota: ${nota} de 5. Clique para manter`
-              : `Dar nota ${nota} a ${titulo}`;
+            otimista.nota === null
+              ? `Dar nota ${nota} a ${titulo}`
+              : otimista.nota === nota
+                ? `Sua nota: ${nota} de 5. Clique para manter`
+                : `Alterar nota de ${titulo} para ${nota}`;
           return (
             <button
               key={nota}

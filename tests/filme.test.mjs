@@ -296,7 +296,7 @@ test("PAG-24 a ficha recebe média da comunidade e nota do usuário", () => {
     { titulo: "O Farol", dataLancamento: new Date("2019-10-18T00:00:00.000Z"), duracaoMin: 109 },
     { mediaComunidade: { media: 4, quantidade: 2 }, notaDoUsuario: 5 },
   );
-  assert.deepEqual(comAvaliacoes.mediaComunidade, { media: "4,0", quantidade: 2 });
+  assert.deepEqual(comAvaliacoes.mediaComunidade, { media: "4,0", quantidade: 2, valor: 4 });
   assert.equal(comAvaliacoes.notaDoUsuario, 5);
   assert.equal(comAvaliacoes.meta.includes("4,0"), false);
   assert.equal(comAvaliacoes.meta.includes("7,5"), false);
@@ -312,7 +312,7 @@ test("PAG-24 a ficha recebe média da comunidade e nota do usuário", () => {
     { titulo: "Y" },
     { mediaComunidade: { media: 3.5, quantidade: 1 } },
   );
-  assert.deepEqual(mediaSozinha.mediaComunidade, { media: "3,5", quantidade: 1 });
+  assert.deepEqual(mediaSozinha.mediaComunidade, { media: "3,5", quantidade: 1, valor: 3.5 });
   assert.equal(mediaSozinha.notaDoUsuario, null);
 
   const zeroAvaliacoes = fichaDoFilme(
