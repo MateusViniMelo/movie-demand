@@ -8,7 +8,7 @@ test("DB-14 exporta um único prisma com PrismaPg e DATABASE_URL", () => {
   const exports = [...source.matchAll(/export const (\w+)/g)].map((match) => match[1]);
   assert.deepEqual(exports, ["prisma"]);
   assert.match(source, /new PrismaPg\(\{/);
-  assert.match(source, /connectionString:\s*process\.env\.DATABASE_URL/);
+  assert.match(source, /urlDoPoolerTransacao\(process\.env\.DATABASE_URL/);
   assert.match(source, /new PrismaClient\(\{\s*adapter\s*,?\s*\}\)/);
 });
 
