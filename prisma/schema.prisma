@@ -34,8 +34,6 @@ model Filme {
   dataLancamento DateTime      @map("data_lancamento") @db.Date
   duracaoMin     Int           @map("duracao_min")
   popularidade   Float
-  notaMedia      Float         @map("nota_media")
-  votos          Int
   adulto         Boolean
   video          Boolean
   softcore       Boolean

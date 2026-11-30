@@ -27,8 +27,6 @@ async function lerCatalogoDoBanco() {
       sinopse: true,
       posterPath: true,
       colecaoId: true,
-      votos: true,
-      notaMedia: true,
       generos: { select: { generoId: true } },
       elencos: { select: { pessoaId: true, ordem: true } },
     },

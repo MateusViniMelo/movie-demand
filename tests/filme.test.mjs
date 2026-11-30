@@ -91,8 +91,8 @@ test("a leitura pede still, meta, sinopse, trailerUrl e elencos (sem player/dump
   assert.match(select, /backdropPath:\s*true/);
   assert.match(select, /dataLancamento:\s*true/);
   assert.match(select, /duracaoMin:\s*true/);
-  assert.match(select, /notaMedia:\s*true/);
-  assert.match(select, /votos:\s*true/);
+  assert.equal(/notaMedia:\s*true/.test(select), false);
+  assert.equal(/votos:\s*true/.test(select), false);
   assert.match(select, /sinopse:\s*true/);
   assert.match(select, /trailerUrl:\s*true/);
   assert.match(
@@ -229,8 +229,6 @@ test("PAG-14 a meta junta ano, duração e gêneros sem a nota da seed", () => {
     backdropPath: "/fundo.jpg",
     dataLancamento: new Date("2019-10-18T00:00:00.000Z"),
     duracaoMin: 109,
-    notaMedia: 7.5,
-    votos: 1200,
     generos: [
       { genero: { id: 27, nome: "Terror" } },
       { genero: { id: 18, nome: "Drama" } },
@@ -255,8 +253,6 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     titulo: "X",
     dataLancamento: new Date("2024-01-01T00:00:00.000Z"),
     duracaoMin: 90,
-    notaMedia: 8,
-    votos: 10,
     generos: [],
   });
   assert.equal(semGeneros.meta, "2024 · 1 h e 30 min");
@@ -266,8 +262,6 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     titulo: "Vazio",
     dataLancamento: null,
     duracaoMin: 0,
-    notaMedia: 0,
-    votos: 0,
     generos: [
       { genero: { id: 1, nome: "" } },
       { genero: { id: 2, nome: "   " } },
@@ -280,11 +274,9 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
   assert.deepEqual(soTitulo.generos, []);
 
   const comGenero = fichaDoFilme({
-    titulo: "Sem votos",
+    titulo: "Só gênero",
     dataLancamento: new Date("2020-05-01T00:00:00.000Z"),
     duracaoMin: 100,
-    notaMedia: 9.1,
-    votos: 0,
     generos: [{ genero: { id: 28, nome: "Ação" } }],
   });
   assert.equal(comGenero.meta, "2020 · 1 h e 40 min · Ação");
@@ -294,8 +286,6 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     titulo: "Sem ano",
     dataLancamento: new Date("invalid"),
     duracaoMin: 45,
-    notaMedia: 6,
-    votos: 1,
     generos: [{ genero: { id: 53, nome: "Suspense" } }],
   });
   assert.equal(anoInvalido.meta, "45 min · Suspense");
@@ -312,7 +302,7 @@ test("PAG-24 a ficha recebe média da comunidade e nota do usuário", () => {
   assert.equal(comAvaliacoes.meta.includes("7,5"), false);
 
   const semAvaliacoes = fichaDoFilme(
-    { titulo: "X", notaMedia: 8.5, votos: 999 },
+    { titulo: "X" },
     { mediaComunidade: null, notaDoUsuario: null },
   );
   assert.equal(semAvaliacoes.mediaComunidade, null);

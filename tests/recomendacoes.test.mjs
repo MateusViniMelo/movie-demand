@@ -36,8 +36,6 @@ function filme(parcial) {
     titulo: "Filme",
     posterPath: "/p.jpg",
     colecaoId: null,
-    votos: 0,
-    notaMedia: 0,
     generos: [],
     elenco: [],
     ...parcial,
@@ -283,14 +281,12 @@ test("REC-22 pôster nulo ou vazio fica de fora", () => {
   );
 });
 
-test("REC-23 no máximo 12, por nota, votos, notaMedia e id", () => {
+test("REC-23 no máximo 12, por nota de similaridade e id", () => {
   const origem = filme({ id: 100, generos: [1], colecaoId: 4 });
   const empatados = Array.from({ length: 13 }, (_, indice) =>
     filme({
       id: indice + 1,
       generos: [1],
-      votos: 1,
-      notaMedia: 1,
     }),
   );
   assert.deepEqual(
@@ -298,11 +294,13 @@ test("REC-23 no máximo 12, por nota, votos, notaMedia e id", () => {
     [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   );
 
+  // Mesma nota de gênero: id crescente. Coleção sobe a nota — 5 fica na frente.
+  // Ordem antiga por votos/notaMedia colocaria 20 antes de 10; o desempate é só o id.
   const porChave = [
-    filme({ id: 30, generos: [1], votos: 1, notaMedia: 9 }),
-    filme({ id: 20, generos: [1], votos: 5, notaMedia: 1 }),
-    filme({ id: 10, generos: [1], votos: 5, notaMedia: 9 }),
-    filme({ id: 5, generos: [1], colecaoId: 4, votos: 0, notaMedia: 0 }),
+    filme({ id: 30, generos: [1] }),
+    filme({ id: 20, generos: [1] }),
+    filme({ id: 10, generos: [1] }),
+    filme({ id: 5, generos: [1], colecaoId: 4 }),
   ];
   assert.deepEqual(
     recomendar(origem, porChave).map((item) => item.id),
@@ -342,20 +340,19 @@ test("REC-27 o cartaz traz id, titulo e src w500, no máximo 12", () => {
     titulo: "Vizinho",
     posterPath: "/vizinho.jpg",
     generos: [1],
-    votos: 3,
   });
   const mapeado = filmeDaLinha({
     id: 2,
     titulo: "Vizinho",
     posterPath: "/vizinho.jpg",
     colecaoId: null,
-    votos: 3,
-    notaMedia: 0,
     generos: [{ generoId: 1 }],
     elencos: [],
   });
   assert.equal(mapeado.posterPath, "/vizinho.jpg");
   assert.deepEqual(mapeado.generos, [1]);
+  assert.equal("votos" in mapeado, false);
+  assert.equal("notaMedia" in mapeado, false);
   const resposta = decidirRecomendacao("1", [origem, candidato]);
   assert.equal(resposta.status, 200);
   assert.deepEqual(resposta.corpo.filmes, [
@@ -379,14 +376,14 @@ test("REC-27 o cartaz traz id, titulo e src w500, no máximo 12", () => {
     "titulo: true",
     "posterPath: true",
     "colecaoId: true",
-    "votos: true",
-    "notaMedia: true",
     "generoId: true",
     "pessoaId: true",
     "ordem: true",
   ]) {
     assert.equal(banco.includes(campo), true, campo);
   }
+  assert.equal(banco.includes("votos: true"), false);
+  assert.equal(banco.includes("notaMedia: true"), false);
   assert.match(banco, /linhas\.map\(\(linha\) => filmeDaLinha\(linha\)\)/);
   assert.match(banco, /atenderRecomendacao\(consulta/);
 });

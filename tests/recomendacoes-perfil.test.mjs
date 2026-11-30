@@ -13,8 +13,6 @@ function filme(dados) {
   return {
     posterPath: "/p.jpg",
     colecaoId: null,
-    votos: 0,
-    notaMedia: 0,
     generos: [],
     elenco: [],
     ...dados,
@@ -24,7 +22,7 @@ function filme(dados) {
 const catalogo = [
   filme({ id: 1, generos: [10, 20] }),
   filme({ id: 2, generos: [10] }),
-  filme({ id: 3, generos: [20, 30], votos: 50 }),
+  filme({ id: 3, generos: [20, 30] }),
   filme({ id: 4, generos: [30] }),
   filme({ id: 5, generos: [10, 30], colecaoId: 7 }),
   filme({ id: 6, generos: [40], colecaoId: 7 }),

@@ -14,8 +14,6 @@ const filme = (dados) => ({
   titulo: "F",
   posterPath: "/f.jpg",
   colecaoId: null,
-  votos: 0,
-  notaMedia: 0,
   generos: [],
   elenco: [],
   ...dados,
