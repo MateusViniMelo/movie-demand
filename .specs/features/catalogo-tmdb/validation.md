@@ -62,7 +62,7 @@ Os 38 critérios (CAT-01 a CAT-38) e os 5 edge cases têm citação `file:line` 
 | --------- | -------------------- | ----------------------- | ------ |
 | CAT-21 contagens | 72 / 19 / 16 / 2563 / 2680 / 4 / 80 | `tests/catalogo-seed.test.mjs:61` - `assert.deepEqual(await contagens(client), ESPERADO)` com `ESPERADO` em `:18-25` (`filmes: 72, generos: 19, colecoes: 16, pessoas: 2563, elenco: 2680, listas: 4, lista_filmes: 80`) | ✅ PASS |
 | CAT-22 filme `969681` | título, duração `143`, orçamento `225000000`, receita `2517281128`, data `2026-07-29`, coleção `531241`, `Marvel Studios` | `:71-77` - `assert.equal(filme.titulo, "Homem-Aranha: Um Novo Dia")`, `:72` `duracao_min, 143`, `:73` `orcamento, 225000000`, `:74` `receita, "2517281128"` (`receita::text`), `:75` `data_lancamento, "2026-07-29"`, `:76` `colecao_id, 531241`, `:77` `empresas.some(… "Marvel Studios") === true` | ✅ PASS |
-| CAT-23 nota | `abs(nota_media − 8.473) < 0.000001` | `:82` - `assert.equal(Math.abs(rows.rows[0].nota_media - 8.473) < 0.000001, true)` | ✅ PASS |
+| CAT-23 sem nota seed | `filmes` sem `nota_media`/`votos` | `information_schema` sem essas colunas | ✅ PASS |
 | CAT-24 sinopse vazia (`1712451`) | `""` | `:87` - `assert.equal(rows.rows[0].sinopse, "")` | ✅ PASS |
 | CAT-25 gênero `28` | `Ação` | `:92` - `assert.equal(rows.rows[0].nome, "Ação")` | ✅ PASS |
 | CAT-26 crédito `52fe4220c3a36847f8005d17` | filme `155`, pessoa `3894` `Christian Bale`, `Bruce Wayne`, ordem `0` | `:103-107` - `assert.equal(credito.filme_id, 155)`, `pessoa_id, 3894`, `nome, "Christian Bale"`, `personagem, "Bruce Wayne"`, `ordem, 0` | ✅ PASS |

@@ -114,9 +114,14 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       assert.equal(filme.empresas.some((empresa) => empresa.name === "Marvel Studios"), true);
     });
 
-    await t.test("CAT-23 a nota do filme 969681 fica a menos de 0.000001 de 8.473", async () => {
-      const rows = await client.query("SELECT nota_media FROM filmes WHERE id = 969681");
-      assert.equal(Math.abs(rows.rows[0].nota_media - 8.473) < 0.000001, true);
+    await t.test("CAT-23 filmes não guarda nota_media nem votos da seed", async () => {
+      const cols = await client.query(
+        `SELECT column_name FROM information_schema.columns
+         WHERE table_schema = 'public' AND table_name = 'filmes'
+           AND column_name IN ('nota_media', 'votos')
+         ORDER BY column_name`,
+      );
+      assert.deepEqual(cols.rows, []);
     });
 
     await t.test("CAT-24 o filme 1712451 tem sinopse vazia", async () => {

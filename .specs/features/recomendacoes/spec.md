@@ -30,7 +30,7 @@ A home mostra as fileiras do catálogo e não guarda o filme que a pessoa acabou
 | --- | --- | --- | --- |
 | Chave | `cineverso.recomendacao` com o texto `{"versao":1,"filmeId":id}` | O plano aprovado | y |
 | Título da fileira | `Recomendações` | O plano nomeia essa fileira | y |
-| Teto e desempate | 12 filmes; nota, `votos`, `notaMedia`, `id` crescente | O plano aprovado | y |
+| Teto e desempate | 12 filmes; nota de similaridade, `id` crescente | O plano aprovado | y |
 | Gênero | Conjunto de `generoId`; cada gênero da origem pesa `1/quantidade` | Ids repetidos não aumentam o peso | y |
 | Coleção | `0.3` só quando os dois `colecaoId` são não nulos e iguais | Nulo não é coleção, nem nulo com nulo | y |
 | Elenco | `0.15` se cruzar algum dos 5 `pessoaId` de menor `ordem` | Empate de ordem desempata por `pessoaId` crescente; a menor ordem da pessoa prevalece | y |
@@ -76,7 +76,7 @@ A home mostra as fileiras do catálogo e não guarda o filme que a pessoa acabou
 20. IF a soma das três partes é `0` ou os filmes não compartilham gênero nem coleção THEN the system SHALL excluir o candidato.
 21. The system SHALL excluir da lista o id do filme de origem.
 22. IF `posterPath` é nulo ou `""` THEN the system SHALL excluir o candidato.
-23. WHEN mais de 12 candidatos passam THEN the system SHALL devolver 12, ordenados pela nota decrescente, `votos` decrescente, `notaMedia` decrescente e `id` crescente.
+23. WHEN mais de 12 candidatos passam THEN the system SHALL devolver 12, ordenados pela nota de similaridade decrescente e `id` crescente.
 24. IF o parâmetro `filme` não passa em `idDoFilme` THEN `GET /api/recomendacoes` SHALL responder 404.
 25. IF nenhum filme do catálogo tem esse id THEN `GET /api/recomendacoes` SHALL responder 404.
 26. WHEN o filme existe e nenhum candidato passa THEN `GET /api/recomendacoes` SHALL responder 200 com corpo `{ "filmes": [] }`.

@@ -86,8 +86,6 @@ interface Filme {
   dataLancamento: Date
   duracaoMin: number
   popularidade: number
-  notaMedia: number
-  votos: number
   adulto: boolean
   video: boolean
   softcore: boolean

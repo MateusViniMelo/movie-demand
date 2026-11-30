@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { deuMatch, idDePessoa, ordenarCandidatos, rotuloDaAfinidade } from "../lib/match.mjs";
 
-const filme = (id, generos) => ({ id, titulo: `F${id}`, posterPath: "/p.jpg", colecaoId: null, votos: 0, notaMedia: 0, generos, elenco: [] });
+const filme = (id, generos) => ({ id, titulo: `F${id}`, posterPath: "/p.jpg", colecaoId: null, generos, elenco: [] });
 
 const A = "aaaaaaaa-0000-4000-8000-000000000001";
 const B = "bbbbbbbb-0000-4000-8000-000000000002";

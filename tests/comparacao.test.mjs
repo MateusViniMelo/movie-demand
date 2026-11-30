@@ -3,7 +3,7 @@ import test from "node:test";
 import { compararGostos, recomendarParaDois, recomendarPeloPerfil } from "../lib/recomendacoes.mjs";
 
 function filme(dados) {
-  return { posterPath: "/p.jpg", colecaoId: null, votos: 0, notaMedia: 0, generos: [], elenco: [], ...dados };
+  return { posterPath: "/p.jpg", colecaoId: null, generos: [], elenco: [], ...dados };
 }
 
 const catalogo = [
@@ -12,7 +12,7 @@ const catalogo = [
   filme({ id: 3, generos: [20] }),
   filme({ id: 4, generos: [30] }),
   filme({ id: 5, generos: [10, 30] }),
-  filme({ id: 6, generos: [10, 20], votos: 9 }),
+  filme({ id: 6, generos: [10, 20] }),
   filme({ id: 7, generos: [20, 30] }),
   filme({ id: 8, generos: [40] }),
 ];
@@ -54,11 +54,11 @@ test("AFI-06 os gêneros em comum vêm pelo menor peso entre os dois", () => {
 });
 
 test("JUN-01 juntos só entra o que agrada aos dois", () => {
-  // A = {10: 1}, B = {20: 1}. 2 e 6 valem √(0.5 · 0.5) = 0.5 (6 tem mais votos);
+  // A = {10: 1}, B = {20: 1}. 2 e 6 valem √(0.5 · 0.5) = 0.5; empate pelo id.
   // 5 e 7 só agradam a um lado e ficam de fora.
   assert.deepEqual(
     recomendarParaDois([f1], [f3], catalogo).map((item) => item.id),
-    [6, 2],
+    [2, 6],
   );
 });
 

@@ -114,8 +114,6 @@ export async function semear(client, raiz) {
         "data_lancamento",
         "duracao_min",
         "popularidade",
-        "nota_media",
-        "votos",
         "adulto",
         "video",
         "softcore",
@@ -143,8 +141,6 @@ export async function semear(client, raiz) {
         filme.release_date,
         filme.runtime,
         filme.popularity,
-        filme.vote_average,
-        filme.vote_count,
         filme.adult,
         filme.video,
         filme.softcore,
@@ -165,8 +161,8 @@ export async function semear(client, raiz) {
       ]),
       [
         null, null, null, null, null, null, null, null, null, null,
-        null, null, null, null, null, null, null, null, null, null,
-        null, "jsonb", "jsonb", "jsonb", "jsonb", null, null,
+        null, null, null, null, null, null, null, null, null,
+        "jsonb", "jsonb", "jsonb", "jsonb", null, null,
       ],
     );
     const vinculos = [];

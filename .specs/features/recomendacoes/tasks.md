@@ -25,7 +25,7 @@ Commits suspensos: o plano desta feature proíbe `git commit`.
 | Code Layer | Required Test Type | Coverage Expectation | Location Pattern | Run Command |
 | --- | --- | --- | --- | --- |
 | Nota, guarda e resposta | unit | 1:1 com REC-01 a REC-03, REC-05, REC-07, REC-08, REC-11 a REC-29 | `tests/recomendacoes.test.mjs` | `node --test tests/recomendacoes.test.mjs` |
-| Consulta | unit | O `findMany` pede id, título, pôster, coleção, votos, nota, gêneros e elenco | `tests/recomendacoes.test.mjs` | `node --test tests/recomendacoes.test.mjs` |
+| Consulta | unit | O `findMany` pede id, título, pôster, coleção, gêneros e elenco | `tests/recomendacoes.test.mjs` | `node --test tests/recomendacoes.test.mjs` |
 | Home e clique | unit | REC-04, REC-06, REC-09 e REC-10 no texto-fonte e no predicado dos títulos | `tests/recomendacoes-ui.test.mjs` | `node --test tests/recomendacoes-ui.test.mjs` |
 
 ## Gate Check Commands
@@ -92,7 +92,7 @@ T6 -> T7
 - [x] Elenco cruzado nos 5 primeiros soma `0.15`; o sexto e a interseção vazia somam `0`
 - [x] O conjunto de elenco guarda a menor ordem, ordena por ordem e `pessoaId`, e fica com 5
 - [x] Elenco sozinho, o filme de origem e `posterPath` nulo ou `""` ficam de fora
-- [x] Mais de 12 candidatos devolvem 12, na ordem nota, `votos`, `notaMedia`, `id`
+- [x] Mais de 12 candidatos devolvem 12, na ordem nota de similaridade e `id`
 - [x] Id inválido ou filme ausente devolve 404; filme sem candidato devolve 200 e `filmes` vazio
 - [x] O cartaz usa `id`, `titulo` e `src` em `w500`
 - [x] Leitura que lança devolve 500
@@ -115,7 +115,7 @@ T6 -> T7
 
 **Done when**:
 
-- [x] O `select` pede `id`, `titulo`, `posterPath`, `colecaoId`, `votos`, `notaMedia`, `generos.generoId` e `elencos.pessoaId` com `ordem`
+- [x] O `select` pede `id`, `titulo`, `posterPath`, `colecaoId`, `generos.generoId` e `elencos.pessoaId` com `ordem`
 - [x] A leitura passa por `filmeDaLinha` e `atenderRecomendacao`
 - [x] `node --test tests/recomendacoes.test.mjs` passa
 
@@ -296,7 +296,7 @@ Proof: `node --test --test-name-pattern "REC-21" tests/recomendacoes.test.mjs`
 **C22** - `posterPath` nulo ou `""` fica de fora (REC-22, AC 22)
 Proof: `node --test --test-name-pattern "REC-22" tests/recomendacoes.test.mjs`
 
-**C23** - No máximo 12, na ordem nota, `votos`, `notaMedia`, `id` (REC-23, AC 23)
+**C23** - No máximo 12, na ordem nota de similaridade e `id` (REC-23, AC 23)
 Proof: `node --test --test-name-pattern "REC-23" tests/recomendacoes.test.mjs`
 
 **C24** - `filme` que não passa em `idDoFilme` responde 404 (REC-24, AC 24)

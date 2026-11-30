@@ -61,8 +61,6 @@ test("CAT-11 a tabela filmes tem as colunas do TMDB", async () => {
     ["data_lancamento", "NO", "date"],
     ["duracao_min", "NO", "integer"],
     ["popularidade", "NO", "double precision"],
-    ["nota_media", "NO", "double precision"],
-    ["votos", "NO", "integer"],
     ["adulto", "NO", "boolean"],
     ["video", "NO", "boolean"],
     ["softcore", "NO", "boolean"],
@@ -182,6 +180,36 @@ test("CAT-20 a migração do catálogo derruba filmes e não insere", () => {
   const sql = readFileSync(join(migrationsDir.pathname, dir, "migration.sql"), "utf8");
   assert.match(sql, /DROP TABLE "filmes"/);
   assert.equal(sql.includes("INSERT"), false);
+});
+
+test("AVA-11 a tabela avaliacoes existe sem FK para filmes e com cascade no usuário", async () => {
+  const cols = await withClient((client) => colunas(client, "avaliacoes"));
+  const keys = await withClient((client) => chaves(client, "avaliacoes"));
+  const fks = await withClient((client) =>
+    client.query(
+      `SELECT
+         confrelid::regclass::text AS ref,
+         pg_get_constraintdef(oid) AS def
+       FROM pg_constraint
+       WHERE conrelid = 'avaliacoes'::regclass AND contype = 'f'
+       ORDER BY confrelid::regclass::text`,
+    ),
+  );
+  assert.deepEqual(cols, [
+    ["usuario_id", "NO", "uuid"],
+    ["filme_id", "NO", "integer"],
+    ["nota", "NO", "integer"],
+    ["criado_em", "NO", "timestamp without time zone"],
+    ["atualizado_em", "NO", "timestamp without time zone"],
+  ]);
+  assert.deepEqual(keys, ["PRIMARY KEY (usuario_id, filme_id)"]);
+  assert.equal(fks.rows.length, 1);
+  assert.equal(fks.rows[0].ref, "usuarios");
+  assert.match(fks.rows[0].def, /ON DELETE CASCADE/);
+  assert.equal(
+    fks.rows.some((row) => row.ref === "filmes"),
+    false,
+  );
 });
 
 test("DB-20 não há bloqueio de daemon quando o banco aceita conexão", async () => {

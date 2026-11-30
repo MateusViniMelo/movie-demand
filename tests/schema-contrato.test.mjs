@@ -45,8 +45,9 @@ test("CAT-02 o model Filme mapeia as colunas do TMDB", () => {
   assert.match(filme, /dataLancamento\s+DateTime(?!\?)\s+@map\("data_lancamento"\)\s+@db\.Date/);
   assert.match(filme, /duracaoMin\s+Int(?!\?)\s+@map\("duracao_min"\)/);
   assert.match(filme, /popularidade\s+Float(?!\?)/);
-  assert.match(filme, /notaMedia\s+Float(?!\?)\s+@map\("nota_media"\)/);
-  assert.match(filme, /votos\s+Int(?!\?)/);
+  assert.equal(/notaMedia\b/.test(filme), false);
+  assert.equal(/\bvotos\b/.test(filme), false);
+  assert.equal(filme.includes("nota_media"), false);
   assert.match(filme, /adulto\s+Boolean(?!\?)/);
   assert.match(filme, /video\s+Boolean(?!\?)/);
   assert.match(filme, /softcore\s+Boolean(?!\?)/);
@@ -136,6 +137,22 @@ test("CAT-10 o model ListaFilme tem chave e posição única", () => {
   assert.match(posicao, /@@map\("lista_filmes"\)/);
   assert.match(posicao, /@@id\(\[listaSlug, filmeId\]\)/);
   assert.match(posicao, /@@unique\(\[listaSlug, posicao\]\)/);
+});
+
+test("AVA-10 o model Avaliacao espelha Favorito sem FK para filme", () => {
+  const avaliacao = model("Avaliacao");
+  assert.match(avaliacao, /@@map\("avaliacoes"\)/);
+  assert.match(avaliacao, /usuarioId\s+String(?!\?)\s+@map\("usuario_id"\)\s+@db\.Uuid/);
+  assert.match(avaliacao, /filmeId\s+Int(?!\?)\s+@map\("filme_id"\)/);
+  assert.match(avaliacao, /nota\s+Int(?!\?)/);
+  assert.match(avaliacao, /criadoEm\s+DateTime(?!\?)\s+@default\(now\(\)\)\s+@map\("criado_em"\)/);
+  assert.match(avaliacao, /atualizadoEm\s+DateTime(?!\?)\s+@updatedAt\s+@map\("atualizado_em"\)/);
+  assert.match(avaliacao, /usuario\s+Usuario\s+@relation\([^)]*onDelete:\s*Cascade/);
+  assert.match(avaliacao, /@@id\(\[usuarioId, filmeId\]\)/);
+  assert.match(avaliacao, /@@index\(\[filmeId\]\)/);
+  assert.equal(avaliacao.includes("Filme"), false);
+  const usuario = model("Usuario");
+  assert.match(usuario, /avaliacoes\s+Avaliacao\[\]/);
 });
 
 test("CAT-33 migrations.seed aponta para node prisma/seed.mjs", () => {

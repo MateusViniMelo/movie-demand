@@ -241,3 +241,36 @@ test("PAG-12 enquanto carrega a página mostra Carregando o filme…", () => {
   const fallback = trecho(pagina, "fallback={", "</Suspense>");
   assert.equal(fallback.includes("Carregando o filme…"), true);
 });
+
+test("PAG-25 a ficha mostra avaliação da comunidade e controle 1–5, sem a nota da seed", () => {
+  assert.equal(pagina.includes("ficha.nota"), false);
+  assert.match(pagina, /ControleAvaliacao/);
+  assert.match(pagina, /mediaDoFilmeNoBanco/);
+  assert.match(pagina, /notaDoUsuarioNoBanco/);
+  assert.match(pagina, /fichaDoFilme\([\s\S]*mediaComunidade/);
+  assert.match(pagina, /mediaComunidade=\{[^}]*mediaComunidade/);
+  assert.match(pagina, /notaDoUsuario=\{[^}]*notaDoUsuario/);
+
+  const controle = readFileSync(
+    new URL("../components/controle-avaliacao.tsx", import.meta.url),
+    "utf8",
+  );
+  assert.match(controle, /Entrar para avaliar/);
+  assert.match(controle, /\/entrar\?volta=/);
+  assert.match(controle, /Remover nota/);
+  assert.match(controle, /Avalie este filme/);
+  assert.match(controle, /Alterar nota/);
+  assert.match(controle, /Dar nota/);
+  assert.match(controle, /Remover nota de/);
+  assert.match(controle, /aria-label=\{/);
+  assert.match(controle, /avaliarFilme/);
+  assert.match(controle, /useOptimistic/);
+  assert.match(controle, /MediaDaComunidade|ResumoMediaDaComunidade/);
+  assert.equal(/function formatarMedia/.test(controle), false);
+  assert.match(controle, /formatarMedia/);
+  assert.match(controle, /from ["']@\/lib\/filme\.mjs["']/);
+  assert.equal(/\bestado\.media\b/.test(controle) && /mediaAposAvaliacao\(\s*estado/.test(controle), false);
+  for (const nota of [1, 2, 3, 4, 5]) {
+    assert.match(controle, new RegExp(String(nota)));
+  }
+});

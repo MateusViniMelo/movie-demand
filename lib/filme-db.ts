@@ -13,8 +13,6 @@ const selectFilme = {
   backdropPath: true,
   dataLancamento: true,
   duracaoMin: true,
-  notaMedia: true,
-  votos: true,
   sinopse: true,
   trailerUrl: true,
   generos: { select: { genero: { select: { id: true, nome: true } } } },
