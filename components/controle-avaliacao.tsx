@@ -104,8 +104,8 @@ export function ControleAvaliacao({
       }
       if ("nota" in resposta) {
         setEstado({
-          nota: resposta.nota,
-          media: resposta.mediaComunidade,
+          nota: resposta.nota ?? null,
+          media: resposta.mediaComunidade ?? null,
         });
       }
     });
