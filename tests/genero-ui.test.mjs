@@ -68,6 +68,9 @@ test("GEN-06 metadados SEO usam o nome do gênero e noindex", () => {
 test("GEN-07 /genero/[id] redireciona para a query g", () => {
   assert.match(redireciona, /redirect\(caminhoDaBuscaPorGenero/);
   assert.match(redireciona, /idsDeGenero/);
+  assert.match(redireciona, /<Suspense/);
+  assert.equal(redireciona.includes("await props.params"), false);
+  assert.equal(redireciona.includes("await props.searchParams"), false);
 });
 
 test("GEN-08 o topo tem select múltiplo de gêneros", () => {
