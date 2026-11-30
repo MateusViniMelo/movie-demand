@@ -3,13 +3,15 @@ import { Suspense, ViewTransition } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Play, Star } from "lucide-react";
+import { Play } from "lucide-react";
 import { CarregandoFicha } from "@/components/carregando";
 import { CarrosselElenco } from "@/components/carrossel-elenco";
 import { CarrosselImagens } from "@/components/carrossel-imagens";
+import { ControleAvaliacao } from "@/components/controle-avaliacao";
 import { Recomendacoes } from "@/components/recomendacoes";
 import { Topo } from "@/components/topo";
 import { Voltar } from "@/components/voltar";
+import { mediaDoFilmeNoBanco, notaDoUsuarioNoBanco } from "@/lib/avaliacoes-db";
 import { carregarFilme } from "@/lib/filme-db";
 import { fichaDoFilme, idDoFilme } from "@/lib/filme.mjs";
 import { carregarImagensTmdb } from "@/lib/tmdb-imagens.mjs";
@@ -21,6 +23,23 @@ async function Favoritar({ filmeId, titulo }: { filmeId: number; titulo: string 
   const usuario = await usuarioAtual();
   const inicial = usuario ? await estaNosFavoritos(usuario.id, filmeId) : false;
   return <BotaoFavorito filmeId={filmeId} titulo={titulo} logado={usuario !== null} inicial={inicial} />;
+}
+
+async function Avaliar({ filmeId, titulo }: { filmeId: number; titulo: string }) {
+  const usuario = await usuarioAtual();
+  const [mediaInicial, notaInicial] = await Promise.all([
+    mediaDoFilmeNoBanco({ filmeId }),
+    usuario ? notaDoUsuarioNoBanco({ usuarioId: usuario.id, filmeId }) : Promise.resolve(null),
+  ]);
+  return (
+    <ControleAvaliacao
+      filmeId={filmeId}
+      titulo={titulo}
+      logado={usuario !== null}
+      notaInicial={notaInicial}
+      mediaInicial={mediaInicial}
+    />
+  );
 }
 
 export async function generateMetadata(props: PageProps<"/filme/[id]">): Promise<Metadata> {
@@ -113,12 +132,9 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                   {ficha.titulo}
                 </h1>
 
-                {ficha.nota ? (
-                  <p className="ficha-nota mt-4 flex flex-wrap items-center gap-2 text-sm text-white/90">
-                    <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
-                    <span className="font-mono tabular-nums">{ficha.nota}</span>
-                  </p>
-                ) : null}
+                <Suspense fallback={<div className="mt-4 h-11" aria-hidden="true" />}>
+                  <Avaliar filmeId={filmeId} titulo={ficha.titulo} />
+                </Suspense>
 
                 {ficha.detalhe ? (
                   <p className="ficha-meta mt-3 font-mono text-sm tracking-wide text-white/80 tabular-nums">

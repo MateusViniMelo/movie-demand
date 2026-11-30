@@ -222,7 +222,7 @@ test("PAG-18 a ficha expõe URL e embed do trailer ou null", () => {
   assert.equal(invalido.trailerEmbed, null);
 });
 
-test("PAG-14 a meta junta ano, duração, gêneros e nota com ·", () => {
+test("PAG-14 a meta junta ano, duração e gêneros sem a nota da seed", () => {
   const ficha = fichaDoFilme({
     titulo: "O Farol",
     posterPath: "/poster.jpg",
@@ -236,12 +236,14 @@ test("PAG-14 a meta junta ano, duração, gêneros e nota com ·", () => {
       { genero: { id: 18, nome: "Drama" } },
     ],
   });
-  assert.equal(ficha.meta, "2019 · 1 h e 49 min · Terror · Drama · 7,5");
+  assert.equal(ficha.meta, "2019 · 1 h e 49 min · Terror · Drama");
   assert.equal(ficha.detalhe, "1 h e 49 min · 18/10/2019");
   assert.equal(ficha.ano, "2019");
   assert.equal(ficha.data, "18/10/2019");
   assert.equal(ficha.duracao, "1 h e 49 min");
-  assert.equal(ficha.nota, "7,5");
+  assert.equal(ficha.mediaComunidade, null);
+  assert.equal(ficha.notaDoUsuario, null);
+  assert.equal("nota" in ficha, false);
   assert.deepEqual(ficha.generos, [
     { id: 27, nome: "Terror" },
     { id: 18, nome: "Drama" },
@@ -257,7 +259,8 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     votos: 10,
     generos: [],
   });
-  assert.equal(semGeneros.meta, "2024 · 1 h e 30 min · 8,0");
+  assert.equal(semGeneros.meta, "2024 · 1 h e 30 min");
+  assert.equal(semGeneros.mediaComunidade, null);
 
   const soTitulo = fichaDoFilme({
     titulo: "Vazio",
@@ -276,7 +279,7 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
   assert.equal(soTitulo.detalhe, "");
   assert.deepEqual(soTitulo.generos, []);
 
-  const semNota = fichaDoFilme({
+  const comGenero = fichaDoFilme({
     titulo: "Sem votos",
     dataLancamento: new Date("2020-05-01T00:00:00.000Z"),
     duracaoMin: 100,
@@ -284,18 +287,8 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     votos: 0,
     generos: [{ genero: { id: 28, nome: "Ação" } }],
   });
-  assert.equal(semNota.meta, "2020 · 1 h e 40 min · Ação");
-  assert.deepEqual(semNota.generos, [{ id: 28, nome: "Ação" }]);
-
-  const notaInutil = fichaDoFilme({
-    titulo: "Nota inválida",
-    dataLancamento: new Date("2021-01-01T00:00:00.000Z"),
-    duracaoMin: 80,
-    notaMedia: Number.NaN,
-    votos: 5,
-    generos: [{ genero: { id: 18, nome: "Drama" } }],
-  });
-  assert.equal(notaInutil.meta, "2021 · 1 h e 20 min · Drama");
+  assert.equal(comGenero.meta, "2020 · 1 h e 40 min · Ação");
+  assert.deepEqual(comGenero.generos, [{ id: 28, nome: "Ação" }]);
 
   const anoInvalido = fichaDoFilme({
     titulo: "Sem ano",
@@ -305,9 +298,43 @@ test("PAG-15 a meta omite partes inválidas e só separa o que existe", () => {
     votos: 1,
     generos: [{ genero: { id: 53, nome: "Suspense" } }],
   });
-  assert.equal(anoInvalido.meta, "45 min · Suspense · 6,0");
+  assert.equal(anoInvalido.meta, "45 min · Suspense");
 });
 
+test("PAG-24 a ficha recebe média da comunidade e nota do usuário", () => {
+  const comAvaliacoes = fichaDoFilme(
+    { titulo: "O Farol", dataLancamento: new Date("2019-10-18T00:00:00.000Z"), duracaoMin: 109 },
+    { mediaComunidade: { media: 4, quantidade: 2 }, notaDoUsuario: 5 },
+  );
+  assert.deepEqual(comAvaliacoes.mediaComunidade, { media: "4,0", quantidade: 2 });
+  assert.equal(comAvaliacoes.notaDoUsuario, 5);
+  assert.equal(comAvaliacoes.meta.includes("4,0"), false);
+  assert.equal(comAvaliacoes.meta.includes("7,5"), false);
+
+  const semAvaliacoes = fichaDoFilme(
+    { titulo: "X", notaMedia: 8.5, votos: 999 },
+    { mediaComunidade: null, notaDoUsuario: null },
+  );
+  assert.equal(semAvaliacoes.mediaComunidade, null);
+  assert.equal(semAvaliacoes.notaDoUsuario, null);
+
+  const mediaSozinha = fichaDoFilme(
+    { titulo: "Y" },
+    { mediaComunidade: { media: 3.5, quantidade: 1 } },
+  );
+  assert.deepEqual(mediaSozinha.mediaComunidade, { media: "3,5", quantidade: 1 });
+  assert.equal(mediaSozinha.notaDoUsuario, null);
+
+  const zeroAvaliacoes = fichaDoFilme(
+    { titulo: "Z" },
+    { mediaComunidade: { media: 0, quantidade: 0 }, notaDoUsuario: 3 },
+  );
+  assert.equal(zeroAvaliacoes.mediaComunidade, null);
+  assert.equal(zeroAvaliacoes.notaDoUsuario, 3);
+
+  const notaInvalida = fichaDoFilme({ titulo: "W" }, { notaDoUsuario: 6 });
+  assert.equal(notaInvalida.notaDoUsuario, null);
+});
 test("PAG-19 o elenco principal ordena por ordem, desempata por pessoaId e corta em 8", () => {
   const ficha = fichaDoFilme({
     titulo: "O Farol",

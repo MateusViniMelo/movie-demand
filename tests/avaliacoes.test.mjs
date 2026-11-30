@@ -5,9 +5,9 @@ import {
   gravarAvaliacao,
   lerMediaDoFilme,
   lerNotaDoUsuario,
+  mediaAposAvaliacao,
   removerAvaliacao,
 } from "../lib/avaliacoes.mjs";
-
 const U1 = "aaaaaaaa-0000-4000-8000-000000000001";
 const U2 = "bbbbbbbb-0000-4000-8000-000000000002";
 const FILME = 969681;
@@ -83,4 +83,27 @@ test("AVA-09 média com N avaliações é a aritmética", async () => {
   await gravarAvaliacao(repo, { usuarioId: U1, filmeId: FILME, nota: 5 });
   await gravarAvaliacao(repo, { usuarioId: U2, filmeId: FILME, nota: 3 });
   assert.deepEqual(await lerMediaDoFilme(repo, { filmeId: FILME }), { media: 4, quantidade: 2 });
+});
+
+test("AVA-10 média otimista reflete gravar, alterar e remover", () => {
+  assert.deepEqual(mediaAposAvaliacao(null, { notaAnterior: null, notaNova: 4 }), {
+    media: 4,
+    quantidade: 1,
+  });
+  assert.deepEqual(
+    mediaAposAvaliacao({ media: 4, quantidade: 2 }, { notaAnterior: null, notaNova: 2 }),
+    { media: 10 / 3, quantidade: 3 },
+  );
+  assert.deepEqual(
+    mediaAposAvaliacao({ media: 4, quantidade: 2 }, { notaAnterior: 5, notaNova: 3 }),
+    { media: 3, quantidade: 2 },
+  );
+  assert.deepEqual(
+    mediaAposAvaliacao({ media: 4, quantidade: 2 }, { notaAnterior: 5, notaNova: null }),
+    { media: 3, quantidade: 1 },
+  );
+  assert.equal(
+    mediaAposAvaliacao({ media: 5, quantidade: 1 }, { notaAnterior: 5, notaNova: null }),
+    null,
+  );
 });
