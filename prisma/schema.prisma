@@ -128,6 +128,7 @@ model Usuario {
   criadoEm    DateTime   @default(now()) @map("criado_em")
   sessoes     Sessao[]
   favoritos   Favorito[]
+  avaliacoes  Avaliacao[]
   curtidasDadas     Curtida[] @relation("CurtidaDe")
   curtidasRecebidas Curtida[] @relation("CurtidaPara")
 
@@ -154,6 +155,20 @@ model Favorito {
 
   @@id([usuarioId, filmeId])
   @@map("favoritos")
+}
+
+/// Nota inteira 1–5 de uma pessoa autenticada. Sem FK para filmes (mesmo motivo dos favoritos).
+model Avaliacao {
+  usuarioId    String   @map("usuario_id") @db.Uuid
+  filmeId      Int      @map("filme_id")
+  nota         Int
+  criadoEm     DateTime @default(now()) @map("criado_em")
+  atualizadoEm DateTime @updatedAt @map("atualizado_em")
+  usuario      Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@id([usuarioId, filmeId])
+  @@index([filmeId])
+  @@map("avaliacoes")
 }
 
 /// Decisão de uma pessoa sobre outra em /descobrir. `gostou` falso = passou.

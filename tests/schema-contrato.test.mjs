@@ -138,6 +138,22 @@ test("CAT-10 o model ListaFilme tem chave e posição única", () => {
   assert.match(posicao, /@@unique\(\[listaSlug, posicao\]\)/);
 });
 
+test("AVA-10 o model Avaliacao espelha Favorito sem FK para filme", () => {
+  const avaliacao = model("Avaliacao");
+  assert.match(avaliacao, /@@map\("avaliacoes"\)/);
+  assert.match(avaliacao, /usuarioId\s+String(?!\?)\s+@map\("usuario_id"\)\s+@db\.Uuid/);
+  assert.match(avaliacao, /filmeId\s+Int(?!\?)\s+@map\("filme_id"\)/);
+  assert.match(avaliacao, /nota\s+Int(?!\?)/);
+  assert.match(avaliacao, /criadoEm\s+DateTime(?!\?)\s+@default\(now\(\)\)\s+@map\("criado_em"\)/);
+  assert.match(avaliacao, /atualizadoEm\s+DateTime(?!\?)\s+@updatedAt\s+@map\("atualizado_em"\)/);
+  assert.match(avaliacao, /usuario\s+Usuario\s+@relation\([^)]*onDelete:\s*Cascade/);
+  assert.match(avaliacao, /@@id\(\[usuarioId, filmeId\]\)/);
+  assert.match(avaliacao, /@@index\(\[filmeId\]\)/);
+  assert.equal(avaliacao.includes("Filme"), false);
+  const usuario = model("Usuario");
+  assert.match(usuario, /avaliacoes\s+Avaliacao\[\]/);
+});
+
 test("CAT-33 migrations.seed aponta para node prisma/seed.mjs", () => {
   assert.match(config, /seed:\s*"node prisma\/seed\.mjs"/);
 });
