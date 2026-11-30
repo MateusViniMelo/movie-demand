@@ -15,7 +15,8 @@
     "db:seed:pessoas": "node prisma/seed-pessoas.mjs",
     "db:seed:debug": "node prisma/seed-debug.mjs",
     "cache:limpar": "docker compose exec redis redis-cli FLUSHDB",
-    "cache:stats": "docker compose exec redis redis-cli INFO stats"
+    "cache:stats": "docker compose exec redis redis-cli INFO stats",
+    "experimento:coleta": "node scripts/coleta-experimento.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

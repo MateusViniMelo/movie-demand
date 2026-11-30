@@ -1,12 +1,12 @@
 import { FILEIRAS, montarVitrine } from "./cartaz.mjs";
-import { emCache, TTL } from "@/lib/cache";
+import { armazenamentoCacheRedis } from "@/lib/armazenamento-redis.mjs";
+import { recuperarVitrine, TTL_VITRINE_SEGUNDOS } from "@/lib/cache-vitrine.mjs";
 import { prisma } from "@/lib/prisma";
+import { redis } from "@/lib/redis";
 
-export function carregarVitrine() {
-  return emCache("listas", TTL.listas, lerVitrineDoBanco);
-}
+export { TTL_VITRINE_SEGUNDOS };
 
-async function lerVitrineDoBanco() {
+async function carregarVitrineDoPostgres() {
   const linhas = await prisma.listaFilme.findMany({
     where: { listaSlug: { in: FILEIRAS.map((fileira) => fileira.slug) } },
     orderBy: { posicao: "asc" },
@@ -40,4 +40,17 @@ async function lerVitrineDoBanco() {
       generos: linha.filme.generos.map((item) => item.genero.nome),
     })),
   );
+}
+
+const armazenamentoVitrine = armazenamentoCacheRedis(redis);
+
+type VitrineMontada = Awaited<ReturnType<typeof carregarVitrineDoPostgres>>;
+
+export async function carregarVitrine(): Promise<VitrineMontada> {
+  // acerto (hit/miss) disponível em recuperarVitrine para o harness de experimento.
+  const { valor } = await recuperarVitrine({
+    carregar: carregarVitrineDoPostgres,
+    armazenamento: armazenamentoVitrine,
+  });
+  return valor as VitrineMontada;
 }
