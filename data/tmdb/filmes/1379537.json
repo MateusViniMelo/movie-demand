@@ -1,0 +1,87 @@
+{
+  "adult": false,
+  "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/82004845?source=35&fromWatch=true",
+  "id": 1379537,
+  "imdb_id": "tt34382912",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Gallerist",
+  "overview": "Desesperada para salvar a carreira, a oportunista dona de uma galeria faz um cadáver passar por arte na Art Basel Miami, atraindo a atenção de influencers e da polícia.",
+  "popularity": 87.7527,
+  "poster_path": "/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
+  "production_companies": [
+    {
+      "id": 682,
+      "logo_path": null,
+      "name": "Peninsula Films",
+      "origin_country": "FR"
+    },
+    {
+      "id": 125345,
+      "logo_path": "/z3Ly3BKafB4PUkvVmkTwLQ8V8yS.png",
+      "name": "Concordia Studio",
+      "origin_country": "US"
+    },
+    {
+      "id": 157532,
+      "logo_path": "/dUCUH5Rt8Mq9oG5fucrLPs2oABT.png",
+      "name": "MountainA",
+      "origin_country": "US"
+    },
+    {
+      "id": 154740,
+      "logo_path": null,
+      "name": "Slow Pony",
+      "origin_country": "US"
+    },
+    {
+      "id": 2531,
+      "logo_path": "/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png",
+      "name": "MRC",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "2026-12-04",
+  "revenue": 0,
+  "runtime": 89,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "A Galerista",
+  "video": false,
+  "vote_average": 6.412,
+  "vote_count": 51,
+  "trailer_url": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
+}

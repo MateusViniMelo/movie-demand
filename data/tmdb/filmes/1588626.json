@@ -1,0 +1,63 @@
+{
+  "adult": false,
+  "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": null,
+  "id": 1588626,
+  "imdb_id": "tt34691287",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "In a Holidaze",
+  "overview": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+  "popularity": 56.6554,
+  "poster_path": "/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+  "production_companies": [
+    {
+      "id": 10067,
+      "logo_path": "/p1kZoVNfkVvk7xyJZEposRxcfh8.png",
+      "name": "Alloy Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 0,
+  "runtime": 107,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Um Sonho de Férias",
+  "video": false,
+  "vote_average": 6.5,
+  "vote_count": 67,
+  "trailer_url": "https://www.youtube.com/watch?v=wePmrtMCVAg"
+}

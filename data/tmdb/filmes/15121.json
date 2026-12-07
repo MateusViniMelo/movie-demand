@@ -1,0 +1,84 @@
+{
+  "adult": false,
+  "backdrop_path": "/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+  "belongs_to_collection": null,
+  "budget": 8200000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": null,
+  "id": 15121,
+  "imdb_id": "tt0059742",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Sound of Music",
+  "overview": "No final da década de 1930, na Áustria, quando o pesadelo nazista estava prestes a se instaurar no país, uma noviça que vive em um convento, mas não consegue seguir as rígidas normas de conduta das religiosas, vai trabalhar como governanta na casa do capitão Von Trapp, que é viúvo, tem sete filhos e os educa como se fizessem parte de um regimento. Sua chegada modifica drasticamente o padrão da família, trazendo alegria novamente ao lar da família Von Trapp e conquistando o carinho e o respeito das crianças. Mas ela termina se apaixonando pelo capitão, que está comprometido com uma rica baronesa.",
+  "popularity": 15.2726,
+  "poster_path": "/nF9wgSkAvjzJi6fF4oa8GcojTof.jpg",
+  "production_companies": [
+    {
+      "id": 6304,
+      "logo_path": null,
+      "name": "Robert Wise Productions",
+      "origin_country": ""
+    },
+    {
+      "id": 6305,
+      "logo_path": null,
+      "name": "Argyle Enterprises",
+      "origin_country": ""
+    },
+    {
+      "id": 25,
+      "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+      "name": "20th Century Fox",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1965-03-29",
+  "revenue": 286214286,
+  "runtime": 174,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Quanto mais você assiste, mais se torna um de seus favoritos.",
+  "title": "A Noviça Rebelde",
+  "video": false,
+  "vote_average": 7.73,
+  "vote_count": 3829,
+  "trailer_url": "https://www.youtube.com/watch?v=Q7wZClqWm_o"
+}

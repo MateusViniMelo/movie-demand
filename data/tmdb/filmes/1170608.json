@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+  "belongs_to_collection": {
+    "id": 726871,
+    "name": "Duna: Coleção",
+    "poster_path": "/wSvsy0TwSg6u47CHqEcax194AGk.jpg",
+    "backdrop_path": "/ygVSGv86R0BTOKJIb8RQ1sFxs4q.jpg"
+  },
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": "https://www.duna3filme.com.br/",
+  "id": 1170608,
+  "imdb_id": "tt31378509",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Dune: Part Three",
+  "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
+  "popularity": 99.6618,
+  "poster_path": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
+  "production_companies": [
+    {
+      "id": 923,
+      "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name": "Legendary Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 6736,
+      "logo_path": "/cD0sxmCrppVSInHrOJn7B1dSFlm.png",
+      "name": "Image Nation Studios",
+      "origin_country": "AE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "AE",
+      "name": "United Arab Emirates"
+    }
+  ],
+  "release_date": "2026-12-15",
+  "revenue": 0,
+  "runtime": 150,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A conclusão épica.",
+  "title": "Duna: Parte Três",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=iwNb50uScFM"
+}

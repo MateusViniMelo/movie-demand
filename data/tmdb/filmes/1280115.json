@@ -1,0 +1,79 @@
+{
+  "adult": false,
+  "backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://tv.apple.com/br/movie/umc.cmc.21vzhs44oeejdkoxenkcdmre0",
+  "id": 1280115,
+  "imdb_id": "tt32213169",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Way of the Warrior Kid",
+  "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
+  "popularity": 66.7612,
+  "poster_path": "/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
+  "production_companies": [
+    {
+      "id": 82819,
+      "logo_path": "/gXfFl9pRPaoaq14jybEn1pHeldr.png",
+      "name": "Skydance Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 150894,
+      "logo_path": null,
+      "name": "Indivisible Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 4022,
+      "logo_path": "/q6Xts6ztGkTHrY1WfHttlhL3Pfc.png",
+      "name": "Wonderland Sound and Vision",
+      "origin_country": "US"
+    },
+    {
+      "id": 194232,
+      "logo_path": "/oE7H93u8sy5vvW5EH3fpCp68vvB.png",
+      "name": "Apple Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 237442,
+      "logo_path": null,
+      "name": "Everard Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-24",
+  "revenue": 0,
+  "runtime": 107,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "É preciso um herói para treinar outro.",
+  "title": "O Pequeno Guerreiro",
+  "video": false,
+  "vote_average": 7.781,
+  "vote_count": 167,
+  "trailer_url": "https://www.youtube.com/watch?v=9zQy-Vrnk3Y"
+}

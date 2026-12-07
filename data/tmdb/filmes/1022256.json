@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "backdrop_path": "/u3MWQCdHyCK7IADtat4sVmBXd9U.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    }
+  ],
+  "homepage": "https://tv.apple.com/br/movie/umc.cmc.39yw4dp13gshxq5bt9fsl0o5y",
+  "id": 1022256,
+  "imdb_id": "tt21819250",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Selena Gomez: My Mind & Me",
+  "overview": "Selena Gomez alcançou uma fama inimaginável após anos estando sob os holofotes. Porém, ao alcançar um novo patamar, uma reviravolta inesperada a joga na escuridão. Este documentário exclusivo e íntimo cobre seis anos de sua jornada rumo à uma nova luz.",
+  "popularity": 5.8151,
+  "poster_path": "/t5nOw2JTw8DDksT6DpZbx3NVdAT.jpg",
+  "production_companies": [
+    {
+      "id": 91390,
+      "logo_path": "/asfiFPtyptv1qW7fvGPe95RtKr7.png",
+      "name": "Lighthouse Management + Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 118381,
+      "logo_path": "/jXGMxHQREYFoojxN9BaLBbdkglQ.png",
+      "name": "Interscope Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2022-11-04",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A cada respiro, uma descoberta.",
+  "title": "Selena Gomez: Minha Mente e Eu",
+  "video": false,
+  "vote_average": 8.409,
+  "vote_count": 628,
+  "trailer_url": "https://www.youtube.com/watch?v=eHCOjOTf1sE"
+}

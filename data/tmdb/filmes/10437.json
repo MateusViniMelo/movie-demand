@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "backdrop_path": "/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+  "belongs_to_collection": null,
+  "budget": 12000000,
+  "genres": [
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": null,
+  "id": 10437,
+  "imdb_id": "tt0104940",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Muppet Christmas Carol",
+  "overview": "Nesse filme de natal, os Muppets recontam a clássica história \"A Christmas Carol\". O protagonista do filme, Ebenezer Scrooge, não é interpretado por um muppet, mas sim por um ator de carne e osso: Michael Caine, mas os Muppets estão muito presentes na história. Caco, o Sapo, faz o papel de Bob Cratchit, o Urso Fozzie faz Fozziwig (que na história original é chamado de Fezziwig), Robin faz o Pequeno Tim e Gonzo faz o próprio Charles Dickens, que aparece como narrador da história.",
+  "popularity": 15.8378,
+  "poster_path": "/19cvLHClTd0lbxjt7NKPoR9N6v3.jpg",
+  "production_companies": [
+    {
+      "id": 2,
+      "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+      "name": "Walt Disney Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 2504,
+      "logo_path": "/yxP3Gnk7sm7rACmDj0InTjXZw8R.png",
+      "name": "Jim Henson Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1992-12-11",
+  "revenue": 34524312,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Os Muppets dão vida ao clássico de Dickens.",
+  "title": "O Conto de Natal dos Muppets",
+  "video": false,
+  "vote_average": 7.466,
+  "vote_count": 1252,
+  "trailer_url": "https://www.youtube.com/watch?v=JXaVI60BFJM"
+}

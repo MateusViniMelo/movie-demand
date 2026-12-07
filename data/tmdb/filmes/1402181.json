@@ -1,0 +1,73 @@
+{
+  "adult": false,
+  "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    }
+  ],
+  "homepage": null,
+  "id": 1402181,
+  "imdb_id": "tt38192494",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "சீன்",
+  "overview": "Inbaraj, um agente da polícia, é obrigado a regressar da reforma quando um novo caso se assemelha a um que encerrou há vários anos. Desta vez, tem de o resolver com uma equipa caótica e problemática. Enquanto lutam para trabalhar em conjunto e lidar com as reviravoltas do caso, a investigação leva-os numa viagem caótica e imprevisível.",
+  "popularity": 179.1479,
+  "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+  "production_companies": [
+    {
+      "id": 275846,
+      "logo_path": null,
+      "name": "Zhagaram Studios",
+      "origin_country": "IN"
+    },
+    {
+      "id": 55821,
+      "logo_path": "/8zeHsSzfREBGABJbrLpLXcEOvLO.png",
+      "name": "2D Entertainment",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2026-11-05",
+  "revenue": 0,
+  "runtime": 149,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Scene",
+  "video": false,
+  "vote_average": 7.688,
+  "vote_count": 32,
+  "trailer_url": "https://www.youtube.com/watch?v=1Zydh3CSMYA"
+}

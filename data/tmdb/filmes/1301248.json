@@ -1,0 +1,60 @@
+{
+  "adult": false,
+  "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+  "belongs_to_collection": {
+    "id": 1301249,
+    "name": "Confusão em Família: Coleção",
+    "poster_path": "/7tZaEIIcoDzKdZKRFo0jZBlqvgX.jpg",
+    "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 1301248,
+  "imdb_id": "tt43350807",
+  "origin_country": [
+    "TR"
+  ],
+  "original_language": "tr",
+  "original_title": "2 Aile Arasında",
+  "overview": "Duas famílias cujos caminhos se cruzaram pela primeira vez em meio ao caos de um casamento anos atrás se veem envolvidas no caos mais uma vez.",
+  "popularity": 239.9785,
+  "poster_path": "/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+  "production_companies": [
+    {
+      "id": 25350,
+      "logo_path": "/cVSmWXOANMlHpDObhi2nOJ83PDf.png",
+      "name": "BKM",
+      "origin_country": "TR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "TR",
+      "name": "Turkey"
+    }
+  ],
+  "release_date": "2026-12-03",
+  "revenue": 0,
+  "runtime": 137,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Turkish",
+      "iso_639_1": "tr",
+      "name": "Türkçe"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Confusão em Família 2",
+  "video": false,
+  "vote_average": 7.8,
+  "vote_count": 4,
+  "trailer_url": null
+}

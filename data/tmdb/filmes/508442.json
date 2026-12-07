@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "backdrop_path": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+  "belongs_to_collection": null,
+  "budget": 150000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.pixar.com/soul",
+  "id": 508442,
+  "imdb_id": "tt2948372",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Soul",
+  "overview": "Joe Gardner é um professor de música de ensino fundamental desanimado por não conseguir alcançar seu sonho de tocar no lendário clube de jazz The Blue Note, em Nova York. Quando um acidente o transporta para fora do seu corpo, fazendo com que ele exista em outra realidade na forma de sua alma, ele se vê forçado a embarcar em uma aventura ao lado da alma de uma criança que ainda está aprendendo sobre si, para aprender o que é necessário para retomar sua vida.",
+  "popularity": 17.2486,
+  "poster_path": "/1G7QNn1sUShae0Rf9k9D99wVFg5.jpg",
+  "production_companies": [
+    {
+      "id": 3,
+      "logo_path": "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name": "Pixar",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2020-12-25",
+  "revenue": 121977511,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Todos temos uma alma. Joe Gardner está prestes a descobrir a sua.",
+  "title": "Soul",
+  "video": false,
+  "vote_average": 8.083,
+  "vote_count": 11986,
+  "trailer_url": "https://www.youtube.com/watch?v=hWBxoH4-4yw"
+}

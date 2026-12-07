@@ -1,0 +1,97 @@
+{
+  "adult": false,
+  "backdrop_path": "/95ckrV6wQgbffurAVmETQ5YKASL.jpg",
+  "belongs_to_collection": null,
+  "budget": 68000000,
+  "genres": [
+    {
+      "id": 10752,
+      "name": "Guerra"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    }
+  ],
+  "homepage": null,
+  "id": 228150,
+  "imdb_id": "tt2713180",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Fury",
+  "overview": "Durante o final da Segunda Guerra Mundial, um grupo de cinco soldados americanos é encarregado de atacar os nazistas dentro da própria Alemanha. Apesar de estarem em quantidade inferior e terem poucas armas, eles são liderados pelo enfurecido Wardaddy, sargento que pretende levá-los à vitória, enquanto ensina o novato Norman a lutar.",
+  "popularity": 24.5669,
+  "poster_path": "/tVZXsjBC9HIoKv6WnAv0nWObbrT.jpg",
+  "production_companies": [
+    {
+      "id": 5,
+      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name": "Columbia Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 11029,
+      "logo_path": "/qfpOdWtOiI28OGPlyNrTscT6I6J.png",
+      "name": "QED International",
+      "origin_country": "US"
+    },
+    {
+      "id": 34034,
+      "logo_path": null,
+      "name": "LStar Capital",
+      "origin_country": "US"
+    },
+    {
+      "id": 47169,
+      "logo_path": null,
+      "name": "Le Grisbi Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 16312,
+      "logo_path": null,
+      "name": "Crave Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2014-10-15",
+  "revenue": 211817906,
+  "runtime": 135,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Uma guerra nunca termina serenamente.",
+  "title": "Corações de Ferro",
+  "video": false,
+  "vote_average": 7.547,
+  "vote_count": 13507,
+  "trailer_url": "https://www.youtube.com/watch?v=OoKSKzqpPy4"
+}

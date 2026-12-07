@@ -1,0 +1,91 @@
+{
+  "adult": false,
+  "backdrop_path": "/7VSh4KRB38gs4t4Dlub8GwXNUub.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    }
+  ],
+  "homepage": null,
+  "id": 115290,
+  "imdb_id": "tt2287663",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Blue Lagoon: The Awakening",
+  "overview": "Dois adolescentes se conhecem durante uma festa num barco, em uma viagem de férias pelo litoral caribenho. Depois de um pequeno acidente, os dois ficam presos numa ilha deserta. Dean é um garoto solitário e Emma um menina popular e perfeita. Enquanto esperam por resgate, eles aprendem mais sobre si mesmos e as dificuldades do outro, e acabam se apaixonando.",
+  "popularity": 7.8419,
+  "poster_path": "/3lEWhh95w3x1J2XYn869sine6kc.jpg",
+  "production_companies": [
+    {
+      "id": 8899,
+      "logo_path": null,
+      "name": "Peace Out Productions",
+      "origin_country": ""
+    },
+    {
+      "id": 12799,
+      "logo_path": "/mRkrTKpJswgIRmMVX8pYt0t6FGU.png",
+      "name": "SilverScreen Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 11073,
+      "logo_path": "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name": "Sony Pictures Television",
+      "origin_country": "US"
+    },
+    {
+      "id": 8797,
+      "logo_path": "/4mrkWRV6JWYQbP6qV8pyP7ji6tO.png",
+      "name": "Storyline Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 3431,
+      "logo_path": "/bVTF0p5xlPfQhQIuBLr9BFtrKip.png",
+      "name": "Lifetime",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2012-06-16",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Lagoa Azul: O Despertar",
+  "video": false,
+  "vote_average": 6.4,
+  "vote_count": 1527,
+  "trailer_url": "https://www.youtube.com/watch?v=pZCMn4BLBNo"
+}

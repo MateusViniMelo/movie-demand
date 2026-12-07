@@ -1,0 +1,113 @@
+{
+  "adult": false,
+  "backdrop_path": "/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": null,
+  "id": 396194,
+  "imdb_id": "tt3031654",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Ennio",
+  "overview": "Ennio é um retrato profundo de Ennio Morricone, o compositor de cinema mais popular e prolífico do século 20, o mais amado pelo público internacional, duas vezes vencedor do Oscar e autor de mais de quinhentas partituras inesquecíveis.",
+  "popularity": 6.221,
+  "poster_path": "/v89FqPOR8jGeFOgFJQU84xW7pbz.jpg",
+  "production_companies": [
+    {
+      "id": 31279,
+      "logo_path": "/d7yloJbuNErcYY1LbcW8u9gj8Bf.png",
+      "name": "Potemkino",
+      "origin_country": "BE"
+    },
+    {
+      "id": 129312,
+      "logo_path": null,
+      "name": "Piano B",
+      "origin_country": "IT"
+    },
+    {
+      "id": 779,
+      "logo_path": "/KFFOFoztyjV5epvnW5GerPbcvx.png",
+      "name": "Lucky Red",
+      "origin_country": "IT"
+    },
+    {
+      "id": 185785,
+      "logo_path": null,
+      "name": "Blossoms Island",
+      "origin_country": ""
+    },
+    {
+      "id": 539,
+      "logo_path": "/iPLtePguIzOPNtAWfTxWLXb2O11.png",
+      "name": "Block 2 Pictures",
+      "origin_country": "HK"
+    },
+    {
+      "id": 84048,
+      "logo_path": "/mkxZQuPpZ0cBDfjr4PAxltGSsoH.png",
+      "name": "GAGA Corporation",
+      "origin_country": "JP"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "BE",
+      "name": "Belgium"
+    },
+    {
+      "iso_3166_1": "CN",
+      "name": "China"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "JP",
+      "name": "Japan"
+    },
+    {
+      "iso_3166_1": "NL",
+      "name": "Netherlands"
+    }
+  ],
+  "release_date": "2022-02-17",
+  "revenue": 4332386,
+  "runtime": 156,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Ennio, o Maestro",
+  "video": false,
+  "vote_average": 8.304,
+  "vote_count": 397,
+  "trailer_url": "https://www.youtube.com/watch?v=kBpdAqMBJng"
+}

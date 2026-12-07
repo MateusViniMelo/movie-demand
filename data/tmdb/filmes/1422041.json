@@ -1,0 +1,97 @@
+{
+  "adult": false,
+  "backdrop_path": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+  "belongs_to_collection": null,
+  "budget": 17000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10752,
+      "name": "Guerra"
+    }
+  ],
+  "homepage": null,
+  "id": 1422041,
+  "imdb_id": "tt35511966",
+  "origin_country": [
+    "ES"
+  ],
+  "original_language": "es",
+  "original_title": "La bola negra",
+  "overview": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017.",
+  "popularity": 42.7407,
+  "poster_path": "/kTI5tOaiirNjusWIagVhIeiXuw3.jpg",
+  "production_companies": [
+    {
+      "id": 67412,
+      "logo_path": "/vgVqq5hunVs8GN5Je9d9rG7Q2NU.png",
+      "name": "Movistar Plus",
+      "origin_country": "ES"
+    },
+    {
+      "id": 5125,
+      "logo_path": "/t3oWTsVukmEzrZzvfr37XRBibo5.png",
+      "name": "Le Pacte",
+      "origin_country": "FR"
+    },
+    {
+      "id": 49,
+      "logo_path": "/tlzPjqJjba2WjBaNGN1SZuJmbYj.png",
+      "name": "El Deseo",
+      "origin_country": "ES"
+    },
+    {
+      "id": 274901,
+      "logo_path": null,
+      "name": "Telefónica Audiovisual Digital",
+      "origin_country": "ES"
+    },
+    {
+      "id": 309309,
+      "logo_path": null,
+      "name": "Los Esquiadores",
+      "origin_country": "ES"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "2026-09-25",
+  "revenue": 51669258,
+  "runtime": 155,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Uma história de resistência e afeto.",
+  "title": "A Bola Preta",
+  "video": false,
+  "vote_average": 7.791,
+  "vote_count": 296,
+  "trailer_url": "https://www.youtube.com/watch?v=Ndjfzw6Q_bk"
+}

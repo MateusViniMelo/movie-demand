@@ -1,0 +1,80 @@
+{
+  "adult": false,
+  "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+  "belongs_to_collection": {
+    "id": 1241,
+    "name": "Harry Potter: Coleção",
+    "poster_path": "/5m8RGRYDhnR6TQANkePx9lrv8fG.jpg",
+    "backdrop_path": "/kmEsQL2vOTA0jnM28fXS45Ky8kX.jpg"
+  },
+  "budget": 125000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.warnerbros.com.br/filmes/harry-potter-e-pedra-filosofal",
+  "id": 671,
+  "imdb_id": "tt0241527",
+  "origin_country": [
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Harry Potter and the Philosopher's Stone",
+  "overview": "Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursley. Em seu aniversário de 11 anos ele recebe uma carta que mudará sua vida: um convite para ingressar em Hogwarts, uma Escola de Magia e Bruxaria.",
+  "popularity": 45.6198,
+  "poster_path": "/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg",
+  "production_companies": [
+    {
+      "id": 174,
+      "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name": "Warner Bros. Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 437,
+      "logo_path": "/nu20mtwbEIhUNnQ5NXVhHsNknZj.png",
+      "name": "Heyday Films",
+      "origin_country": "GB"
+    },
+    {
+      "id": 436,
+      "logo_path": null,
+      "name": "1492 Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2001-11-16",
+  "revenue": 1029374615,
+  "runtime": 152,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Que comece a magia.",
+  "title": "Harry Potter e a Pedra Filosofal",
+  "video": false,
+  "vote_average": 7.904,
+  "vote_count": 30770,
+  "trailer_url": "https://www.youtube.com/watch?v=hVxqXGujQ4w"
+}

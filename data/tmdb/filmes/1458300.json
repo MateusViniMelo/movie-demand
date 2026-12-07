@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+  "belongs_to_collection": null,
+  "budget": 30000000,
+  "genres": [
+    {
+      "id": 10752,
+      "name": "Guerra"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/81661161",
+  "id": 1458300,
+  "imdb_id": "tt36413910",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Mosquito Bowl",
+  "overview": "Depois de Pearl Harbor, quatro astros do futebol americano universitário se alistam nos fuzileiros navais e descobrem o poder da amizade e o preço da guerra.",
+  "popularity": 53.4903,
+  "poster_path": "/zTCY09GmAd3ZtIIiOTs2sqfVoLG.jpg",
+  "production_companies": [
+    {
+      "id": 23,
+      "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+      "name": "Imagine Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 20153,
+      "logo_path": "/ixRHWYw7SRWHGs0TtnSxj2eVSuV.png",
+      "name": "Film 44",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-10-29",
+  "revenue": 455000,
+  "runtime": 129,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "The Mosquito Bowl",
+  "video": false,
+  "vote_average": 7.472,
+  "vote_count": 198,
+  "trailer_url": "https://www.youtube.com/watch?v=rFMyHeRy3i4"
+}

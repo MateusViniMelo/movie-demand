@@ -1,0 +1,79 @@
+{
+  "adult": false,
+  "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+  "belongs_to_collection": {
+    "id": 9888,
+    "name": "Esqueceram de Mim: Coleção",
+    "poster_path": "/oOR7BNzyYdkl3ugSAkcFYJXOID5.jpg",
+    "backdrop_path": "/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+  },
+  "budget": 18000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": null,
+  "id": 772,
+  "imdb_id": "tt0104431",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Home Alone 2: Lost in New York",
+  "overview": "Garoto se vê novamente sozinho, quando em virtude de uma confusão no aeroporto que fez com que ele ao invés de embarcar com a família para a Flórida partisse sozinho para Nova York. Mas como tinha o cartão de crédito do pai, ele se hospeda no melhor hotel da cidade, mas também encontra os dois ladrões que tinha enfrentado no passado e que agora planejam se vingar dele.",
+  "popularity": 40.1542,
+  "poster_path": "/qffLHZU9mU0zqmOISnjir2oDEsR.jpg",
+  "production_companies": [
+    {
+      "id": 25,
+      "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+      "name": "20th Century Fox",
+      "origin_country": "US"
+    },
+    {
+      "id": 477,
+      "logo_path": "/4wfCdggcE3ZG26uJpnAvyI0vEeL.png",
+      "name": "Hughes Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1992-11-15",
+  "revenue": 358994850,
+  "runtime": 120,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Ele já passou da hora de dormir na cidade que nunca dorme.",
+  "title": "Esqueceram de Mim 2: Perdido em Nova York",
+  "video": false,
+  "vote_average": 6.802,
+  "vote_count": 11137,
+  "trailer_url": "https://www.youtube.com/watch?v=k0kJieJ1k6k"
+}

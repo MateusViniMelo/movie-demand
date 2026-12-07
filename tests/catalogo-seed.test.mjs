@@ -16,11 +16,11 @@ const databaseUrl = env
 
 const raiz = new URL("../data/tmdb/", import.meta.url).pathname;
 const ESPERADO = {
-  filmes: 83,
+  filmes: 173,
   generos: 19,
-  colecoes: 20,
-  pessoas: 3089,
-  elenco: 3250,
+  colecoes: 40,
+  pessoas: 6885,
+  elenco: 7477,
   listas: 4,
   lista_filmes: 80,
 };
@@ -259,11 +259,11 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       assert.equal(repetidos.rows[0].total, 11);
     });
 
-    await t.test("CAT-29 a segunda execução mantém 83, 3250 e 80", async () => {
+    await t.test("CAT-29 a segunda execução mantém filmes, elenco e 80 lista_filmes", async () => {
       await semear(client, raiz);
       const totais = await contagens(client);
-      assert.equal(totais.filmes, 83);
-      assert.equal(totais.elenco, 3250);
+      assert.equal(totais.filmes, ESPERADO.filmes);
+      assert.equal(totais.elenco, ESPERADO.elenco);
       assert.equal(totais.lista_filmes, 80);
     });
 
@@ -281,8 +281,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
             return true;
           });
           const totais = await contagens(client);
-          assert.equal(totais.filmes, 83);
-          assert.equal(totais.elenco, 3250);
+          assert.equal(totais.filmes, ESPERADO.filmes);
+          assert.equal(totais.elenco, ESPERADO.elenco);
           assert.equal(totais.lista_filmes, 80);
         } finally {
           await rm(dir, { recursive: true, force: true });
@@ -307,8 +307,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
           return true;
         });
         const totais = await contagens(client);
-        assert.equal(totais.filmes, 83);
-        assert.equal(totais.elenco, 3250);
+        assert.equal(totais.filmes, ESPERADO.filmes);
+        assert.equal(totais.elenco, ESPERADO.elenco);
         assert.equal(totais.lista_filmes, 80);
       } finally {
         await rm(dir, { recursive: true, force: true });
@@ -332,8 +332,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
           return true;
         });
         const totais = await contagens(client);
-        assert.equal(totais.filmes, 83);
-        assert.equal(totais.elenco, 3250);
+        assert.equal(totais.filmes, ESPERADO.filmes);
+        assert.equal(totais.elenco, ESPERADO.elenco);
         assert.equal(totais.lista_filmes, 80);
       } finally {
         await rm(dir, { recursive: true, force: true });
@@ -516,16 +516,19 @@ test("TRL-06 o segundo seed mantém a URL do filme 969681", async () => {
   });
 });
 
-test("TRL-07 oitenta e dois filmes têm URL do YouTube", async () => {
+test("TRL-07 trailers YouTube batem com o pool", async () => {
   await comCliente(async (client) => {
     await limparCatalogo(client);
     await semear(client, raiz);
+    const esperado = urlsDoRecorte(raiz);
+    const youtubeEsperado = [...esperado.values()].filter((url) =>
+      typeof url === "string" && url.startsWith("https://www.youtube.com/watch?v="),
+    ).length;
     const rows = await client.query(
       "SELECT COUNT(*)::int AS total FROM filmes WHERE starts_with(trailer_url, 'https://www.youtube.com/watch?v=')",
     );
-    assert.equal(rows.rows[0].total, 82);
+    assert.equal(rows.rows[0].total, youtubeEsperado);
     const gravados = await client.query("SELECT id, trailer_url FROM filmes");
-    const esperado = urlsDoRecorte(raiz);
     assert.equal(gravados.rows.length, esperado.size);
     for (const row of gravados.rows) {
       assert.equal(row.trailer_url, esperado.get(row.id));
@@ -533,12 +536,51 @@ test("TRL-07 oitenta e dois filmes têm URL do YouTube", async () => {
   });
 });
 
-test("TRL-08 um filme tem trailer nulo", async () => {
+test("TRL-08 trailers nulos batem com o pool", async () => {
   await comCliente(async (client) => {
     await limparCatalogo(client);
     await semear(client, raiz);
+    const esperado = urlsDoRecorte(raiz);
+    const nulosEsperados = [...esperado.values()].filter((url) => url == null).length;
     const rows = await client.query("SELECT COUNT(*)::int AS total FROM filmes WHERE trailer_url IS NULL");
-    assert.equal(rows.rows[0].total, 1);
+    assert.equal(rows.rows[0].total, nulosEsperados);
+  });
+});
+
+test("CAT-36 cada gênero tem seus 10 mais populares no pool e no banco", async () => {
+  const generos = JSON.parse(readFileSync(path.join(raiz, "generos.json"), "utf8")).genres;
+  assert.equal(generos.length, 19);
+
+  const top10 = JSON.parse(readFileSync(path.join(raiz, "generos-top10.json"), "utf8"));
+  assert.equal(Object.keys(top10).length, 19);
+
+  const idsEsperados = new Set();
+  for (const genero of generos) {
+    const ids = top10[String(genero.id)];
+    assert.ok(Array.isArray(ids), `gênero ${genero.id} ausente de generos-top10.json`);
+    assert.equal(ids.length, 10, `gênero ${genero.id} deve ter 10 ids`);
+    for (const id of ids) {
+      assert.equal(typeof id, "number");
+      idsEsperados.add(id);
+      assert.ok(
+        existsSync(path.join(raiz, "filmes", `${id}.json`)),
+        `filmes/${id}.json ausente (gênero ${genero.id})`,
+      );
+      assert.ok(
+        existsSync(path.join(raiz, "elenco", `${id}.json`)),
+        `elenco/${id}.json ausente (gênero ${genero.id})`,
+      );
+    }
+  }
+
+  await comCliente(async (client) => {
+    await limparCatalogo(client);
+    await semear(client, raiz);
+    const rows = await client.query("SELECT id FROM filmes");
+    const noBanco = new Set(rows.rows.map((row) => row.id));
+    for (const id of idsEsperados) {
+      assert.equal(noBanco.has(id), true, `filme ${id} do top-10 por gênero ausente do banco`);
+    }
   });
 });
 

@@ -1,0 +1,96 @@
+{
+  "adult": false,
+  "backdrop_path": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+  "belongs_to_collection": null,
+  "budget": 70000000,
+  "genres": [
+    {
+      "id": 10752,
+      "name": "Guerra"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": null,
+  "id": 857,
+  "imdb_id": "tt0120815",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Saving Private Ryan",
+  "overview": "Ao desembarcar na Normandia, no dia 6 de junho de 1944, o capitão Miller recebe a missão de comandar um grupo do segundo batalhão para o resgate do soldado James Ryan, caçula de quatro irmãos, dentre os quais três morreram em combate. Por ordens do chefe George C. Marshall, eles precisam procurar o soldado e garantir o seu retorno, com vida, para casa.",
+  "popularity": 24.571,
+  "poster_path": "/hMLxNLCXRDd62acfCBn6mIyW1HU.jpg",
+  "production_companies": [
+    {
+      "id": 7,
+      "logo_path": "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name": "DreamWorks Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 56,
+      "logo_path": "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name": "Amblin Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 762,
+      "logo_path": "/3T7EpKcS13viHu3WzRtQGvi9sTY.png",
+      "name": "Mutual Film Company",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1998-07-24",
+  "revenue": 481840909,
+  "runtime": 170,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Czech",
+      "iso_639_1": "cs",
+      "name": "čeština"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A missão é um homem.",
+  "title": "O Resgate do Soldado Ryan",
+  "video": false,
+  "vote_average": 8.237,
+  "vote_count": 18200,
+  "trailer_url": "https://www.youtube.com/watch?v=RYExstiQlLc"
+}

@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "backdrop_path": "/rSuqSerMzqMtgX7fX50Hl55ficF.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    }
+  ],
+  "homepage": "https://www.primevideo.com/dp/0KGBRKW6YFKEBVMG14ZNL9UXOC",
+  "id": 1492608,
+  "imdb_id": "tt26683420",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "John Candy: I Like Me",
+  "overview": "Sob a direção de Colin Hanks e a produção de Ryan Reynolds, John Candy: Eu Me Amo traz aqueles que mais conheciam John para contar sua história com emoção, por meio de imagens raras, entrevistas e registros inéditos. Um tributo comovente à vida, à carreira e ao legado de um dos atores mais amados de todos os tempos.",
+  "popularity": 5.8086,
+  "poster_path": "/byA093FCWhZAjEw711lyOjHIjHh.jpg",
+  "production_companies": [
+    {
+      "id": 48269,
+      "logo_path": "/jJ65cifQK0zEG6RRTtYZL1kUxxI.png",
+      "name": "Company Name",
+      "origin_country": "US"
+    },
+    {
+      "id": 104228,
+      "logo_path": "/hx0C1XcSxGgat8N62GpxoJGTkCk.png",
+      "name": "Maximum Effort",
+      "origin_country": "US"
+    },
+    {
+      "id": 55571,
+      "logo_path": "/uGUxE09pqg0SRDv41hRAKw2jDLI.png",
+      "name": "Zipper Bros Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2025-09-04",
+  "revenue": 0,
+  "runtime": 113,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "John Candy: Eu Me Amo",
+  "video": false,
+  "vote_average": 7.877,
+  "vote_count": 130,
+  "trailer_url": "https://www.youtube.com/watch?v=hatkPBCcYUI"
+}
