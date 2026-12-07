@@ -318,7 +318,7 @@
     );
   }
 
-  .ficha-corpo .fileira-trilho {
+  .ficha-copy .fileira-trilho {
     margin-left: 0;
     margin-right: 0;
   }
@@ -338,11 +338,6 @@
     border-radius: 999px;
     background: var(--color-brand);
     box-shadow: 0 0 10px color-mix(in oklch, var(--color-brand) 45%, transparent);
-  }
-
-  .ficha-still-zona .ficha-secao-titulo::before {
-    background: var(--color-lampada);
-    box-shadow: 0 0 10px color-mix(in oklch, var(--color-lampada) 60%, transparent);
   }
 
   @media (prefers-reduced-motion: no-preference) {

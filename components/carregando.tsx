@@ -73,7 +73,7 @@ export function CarregandoFicha({ rotulo, children }: { rotulo: string; children
           <Contagem />
           <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-36" aria-hidden="true" />
         </div>
-        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10">
+        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-16">
           <div className="ficha-shell-centro w-full">
             {children}
             <div className="mt-5 flex flex-col gap-6 sm:mt-7 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
@@ -89,6 +89,9 @@ export function CarregandoFicha({ rotulo, children }: { rotulo: string; children
                   <span className="cena-bloco block h-6 w-20 rounded-full" />
                   <span className="cena-bloco block h-6 w-24 rounded-full" />
                 </div>
+                <span className="cena-bloco mt-2 block h-4 w-full rounded-[3px]" />
+                <span className="cena-bloco block h-4 w-[92%] rounded-[3px]" />
+                <span className="cena-bloco block h-4 w-[70%] rounded-[3px]" />
                 <div className="flex gap-2 pt-2">
                   <span className="cena-bloco block h-11 w-32 rounded-full" />
                   <span className="cena-bloco block h-11 w-40 rounded-full" />
@@ -96,11 +99,6 @@ export function CarregandoFicha({ rotulo, children }: { rotulo: string; children
               </div>
             </div>
           </div>
-        </div>
-        <div className="ficha-corpo relative z-10 mx-auto w-full max-w-6xl space-y-3 pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pt-8 pb-16">
-          <span className="cena-bloco block h-4 w-full max-w-3xl rounded-[3px]" />
-          <span className="cena-bloco block h-4 w-[92%] max-w-3xl rounded-[3px]" />
-          <span className="cena-bloco block h-4 w-[70%] max-w-3xl rounded-[3px]" />
         </div>
       </section>
     </div>

@@ -87,9 +87,6 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
   const imagensTmdb = await carregarImagensTmdb(filmeId, ficha.titulo);
   const imagens = imagensTmdb.length > 0 ? imagensTmdb : ficha.imagens;
 
-  const temCorpo =
-    Boolean(ficha.sinopse) || ficha.elenco.length > 0 || imagens.length > 0 || Boolean(ficha.trailerEmbed);
-
   return (
     <>
       <section aria-labelledby="conteudo" className="ficha-still relative overflow-hidden bg-stage text-stage-ink">
@@ -112,7 +109,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
           <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-36" aria-hidden="true" />
         </div>
 
-        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10 sm:pb-12">
+        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-[clamp(3rem,8vh,5rem)]">
           <div className="ficha-shell-centro">
             <Voltar tom="ficha" />
             <div className="ficha-placa-linha mt-5 flex min-w-0 flex-col gap-6 sm:mt-7 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
@@ -162,6 +159,15 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                   </ul>
                 ) : null}
 
+                {ficha.sinopse ? (
+                  <p
+                    id="ficha-sinopse"
+                    className="mt-4 max-w-3xl text-base leading-relaxed break-words text-stage-ink"
+                  >
+                    {ficha.sinopse}
+                  </p>
+                ) : null}
+
                 <div className="mt-5 flex flex-wrap items-center gap-3">
                   {ficha.trailerEmbed ? (
                     <a
@@ -176,96 +182,72 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                     <Favoritar filmeId={filmeId} titulo={ficha.titulo} />
                   </Suspense>
                 </div>
+
+                {ficha.elenco.length > 0 ? (
+                  <section aria-labelledby="elenco" className="ficha-secao mt-10">
+                    <h2
+                      id="elenco"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
+                    >
+                      Elenco
+                    </h2>
+                    <div className="mt-5">
+                      <CarrosselElenco pessoas={ficha.elenco} />
+                    </div>
+                  </section>
+                ) : null}
+
+                {imagens.length > 0 ? (
+                  <section aria-labelledby="imagens" className="ficha-secao mt-10">
+                    <h2
+                      id="imagens"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
+                    >
+                      Imagens
+                    </h2>
+                    <div className="mt-5">
+                      <CarrosselImagens imagens={imagens} />
+                    </div>
+                  </section>
+                ) : null}
+
+                {ficha.trailerEmbed ? (
+                  <section aria-labelledby="trailer" className="ficha-secao mt-10 pb-2">
+                    <h2
+                      id="trailer"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
+                    >
+                      Trailer
+                    </h2>
+                    <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-stage-elev ring-1 ring-stage-ink/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.35)]">
+                      <iframe
+                        src={ficha.trailerEmbed}
+                        title={`Trailer de ${ficha.titulo}`}
+                        className="size-full border-0"
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        allowFullScreen
+                      />
+                    </div>
+                    {ficha.trailerUrl ? (
+                      <p className="mt-3 text-sm text-stage-muted">
+                        <a
+                          href={ficha.trailerUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+                        >
+                          Abrir no YouTube
+                        </a>
+                      </p>
+                    ) : null}
+                  </section>
+                ) : null}
               </div>
             </div>
           </div>
         </div>
-
-        {temCorpo ? (
-          <div className="ficha-corpo relative z-10 mx-auto w-full max-w-6xl pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pt-8 pb-[clamp(3rem,8vh,5rem)]">
-            <div className="ficha-corpo-centro mx-auto w-full max-w-3xl sm:max-w-none">
-              {ficha.sinopse ? (
-                <p
-                  id="ficha-sinopse"
-                  className="max-w-3xl text-base leading-relaxed break-words text-stage-ink"
-                >
-                  {ficha.sinopse}
-                </p>
-              ) : null}
-
-              {ficha.elenco.length > 0 ? (
-                <section
-                  aria-labelledby="elenco"
-                  className={`ficha-secao ${ficha.sinopse ? "mt-10" : ""}`}
-                >
-                  <h2
-                    id="elenco"
-                    className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
-                  >
-                    Elenco
-                  </h2>
-                  <div className="mt-5">
-                    <CarrosselElenco pessoas={ficha.elenco} />
-                  </div>
-                </section>
-              ) : null}
-
-              {imagens.length > 0 ? (
-                <section
-                  aria-labelledby="imagens"
-                  className={`ficha-secao ${ficha.sinopse || ficha.elenco.length > 0 ? "mt-10" : ""}`}
-                >
-                  <h2
-                    id="imagens"
-                    className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
-                  >
-                    Imagens
-                  </h2>
-                  <div className="mt-5">
-                    <CarrosselImagens imagens={imagens} />
-                  </div>
-                </section>
-              ) : null}
-
-              {ficha.trailerEmbed ? (
-                <section
-                  aria-labelledby="trailer"
-                  className={`ficha-secao pb-2 ${ficha.sinopse || ficha.elenco.length > 0 || imagens.length > 0 ? "mt-10" : ""}`}
-                >
-                  <h2
-                    id="trailer"
-                    className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
-                  >
-                    Trailer
-                  </h2>
-                  <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-stage-elev ring-1 ring-stage-ink/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.35)]">
-                    <iframe
-                      src={ficha.trailerEmbed}
-                      title={`Trailer de ${ficha.titulo}`}
-                      className="size-full border-0"
-                      loading="lazy"
-                      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerPolicy="strict-origin-when-cross-origin"
-                      allowFullScreen
-                    />
-                  </div>
-                  {ficha.trailerUrl ? (
-                    <p className="mt-3 text-sm text-stage-muted">
-                      <a
-                        href={ficha.trailerUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
-                      >
-                        Abrir no YouTube
-                      </a>
-                    </p>
-                  ) : null}
-                </section>
-              ) : null}
-            </div>
-          </div>
-        ) : null}
       </section>
 
       <div className="faixa-ficha relative z-10 mx-auto w-full max-w-6xl">
