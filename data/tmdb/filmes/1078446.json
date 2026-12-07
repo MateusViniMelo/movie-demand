@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+  "belongs_to_collection": {
+    "id": 1078456,
+    "name": "Noite Infeliz: Coleção",
+    "poster_path": "/brHbJjIaKB5ND0GKZTgHfT2rd2K.jpg",
+    "backdrop_path": "/qIao2fOpPt7gBjBC3Ojy8KwWZv0.jpg"
+  },
+  "budget": 25000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "http://www.noiteinfelizfilme.com.br/",
+  "id": 1078446,
+  "imdb_id": "tt32432428",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Violent Night 2",
+  "overview": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+  "popularity": 55.2659,
+  "poster_path": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+  "production_companies": [
+    {
+      "id": 121470,
+      "logo_path": "/zvJFu1C6gB80A98n6IGXBvMtgVl.png",
+      "name": "87North Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 4234,
+      "logo_path": null,
+      "name": "Original Pictures",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 11652000,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Você não vai querer estar na lista dele.",
+  "title": "Noite Ainda Mais Infeliz",
+  "video": false,
+  "vote_average": 6.904,
+  "vote_count": 47,
+  "trailer_url": "https://www.youtube.com/watch?v=JysxgGOqUgw"
+}

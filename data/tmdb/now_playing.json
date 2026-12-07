@@ -1,327 +1,64 @@
 {
-  "dates": {
-    "maximum": "2026-10-28",
-    "minimum": "2026-09-16"
-  },
-  "page": 1,
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "belongs_to_collection": null,
-      "budget": 46000000,
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "belongs_to_collection": {
+        "id": 1701563,
+        "name": "Jogos Vorazes: Coleção da Nova Trilogia",
+        "poster_path": "/iHFrXG6nmZk04Gl96IWpRi8iME8.jpg",
+        "backdrop_path": null
+      },
+      "budget": 200000000,
       "genres": [
         {
           "id": 878,
           "name": "Ficção científica"
-        },
-        {
-          "id": 9648,
-          "name": "Mistério"
         },
         {
           "id": 28,
           "name": "Ação"
-        }
-      ],
-      "homepage": "https://imagemfilmes.com.br/filme/hope--o-primeiro-impacto",
-      "id": 1058424,
-      "imdb_id": "tt27369017",
-      "origin_country": [
-        "KR"
-      ],
-      "original_language": "ko",
-      "original_title": "호프",
-      "overview": "A polícia investiga a presença de uma criatura misteriosa que vem causando tumulto na remota vila de Hope Harbor. Ao seguir os rastros do animal, um grupo de caçadores acaba se tornando sua presa involuntária, dando início a um conflito que se transforma em uma tragédia de proporções cósmicas.",
-      "popularity": 541.9762,
-      "poster_path": "/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg",
-      "production_companies": [
-        {
-          "id": 196800,
-          "logo_path": "/gmh5oiXNSKI2WoEnyz8dqV9ikwr.png",
-          "name": "Forged Films",
-          "origin_country": "KR"
-        },
-        {
-          "id": 91505,
-          "logo_path": "/c6ggS6OO4tyEcgBQ7sHs67LDfES.png",
-          "name": "Plus M Entertainment",
-          "origin_country": "KR"
-        },
-        {
-          "id": 168283,
-          "logo_path": "/tkoix7ykf4WORjI3PNo5P4an67B.png",
-          "name": "Westworld Story",
-          "origin_country": "KR"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "KR",
-          "name": "South Korea"
-        }
-      ],
-      "release_date": "2026-07-15",
-      "revenue": 49456866,
-      "runtime": 156,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "Korean",
-          "iso_639_1": "ko",
-          "name": "한국어/조선말"
-        }
-      ],
-      "status": "Released",
-      "tagline": "A esperança pode ser nosso último recurso.",
-      "title": "Hope: O Primeiro Impacto",
-      "video": false,
-      "vote_average": 6.743,
-      "vote_count": 360,
-      "trailer_url": "https://www.youtube.com/watch?v=XviRPeub6A8"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
-      "belongs_to_collection": {
-        "id": 1102372,
-        "name": "A Queda: Coleção",
-        "poster_path": "/jgccDcJCq963VhKUbzoV2Oxhirk.jpg",
-        "backdrop_path": "/irpXNMKEdYZLQAZDmKeicXdUHMG.jpg"
-      },
-      "budget": 3000000,
-      "genres": [
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://www.parisfilmes.com.br/a-queda-2-no-limite/",
-      "id": 1101412,
-      "imdb_id": "tt31192372",
-      "origin_country": [
-        "US",
-        "GB"
-      ],
-      "original_language": "en",
-      "original_title": "Fall 2: Deadpoint",
-      "overview": "De luto pela morte de sua irmã Shiloh, Jax Hunter cria um laço com Luce, a amiga corajosa de Shiloh. Juntas, elas enfrentam a perigosa passarela suspensa do Monte Kwan, na Tailândia. Quando um deslizamento de rochas as deixa presas em uma estreita prancha a mais de 3.000 metros de altitude, Jax precisa enfrentar seus medos para sobreviver.",
-      "popularity": 286.5341,
-      "poster_path": "/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg",
-      "production_companies": [
-        {
-          "id": 155758,
-          "logo_path": "/iZi0zd9ijrcWR9zlEUUthG8d600.png",
-          "name": "Tea Shop Productions",
-          "origin_country": "GB"
-        },
-        {
-          "id": 154063,
-          "logo_path": "/r4anaxYa8OL5KaUbU35VkrIe88L.png",
-          "name": "Capstone Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 61975,
-          "logo_path": null,
-          "name": "Flawless Production",
-          "origin_country": "GB"
-        },
-        {
-          "id": 303075,
-          "logo_path": null,
-          "name": "Cousin Jones",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
-        },
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-09-01",
-      "revenue": 9256541,
-      "runtime": 100,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Não olhe para baixo.",
-      "title": "A Queda 2: No Limite",
-      "video": false,
-      "vote_average": 7.301,
-      "vote_count": 679,
-      "trailer_url": "https://www.youtube.com/watch?v=x_q2-lmkTio"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
-      "belongs_to_collection": null,
-      "budget": 44000000,
-      "genres": [
-        {
-          "id": 27,
-          "name": "Terror"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        },
-        {
-          "id": 878,
-          "name": "Ficção científica"
-        }
-      ],
-      "homepage": "https://www.caradebarrofilme.com.br/",
-      "id": 1400940,
-      "imdb_id": "tt34890576",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Clayface",
-      "overview": "A ascensão meteórica de Matt Hagen de garoto das ruas de Gotham a astro de Hollywood é tragicamente interrompida quando as ações de um chefão do crime local o deixam terrivelmente desfigurado. Abandonado por sua equipe e sem nada, Matt busca um tratamento de ponta que, milagrosamente, o devolve à sua antiga forma... mas que também afeta, de maneira inesperada, sua percepção da realidade, lançando-o em uma espiral destrutiva de obsessão e vingança.",
-      "popularity": 237.9795,
-      "poster_path": "/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "production_companies": [
-        {
-          "id": 184898,
-          "logo_path": "/uVpjHYq5AbiG2qj82ZRBM4VFL3o.png",
-          "name": "DC Studios",
-          "origin_country": "US"
-        },
-        {
-          "id": 216687,
-          "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
-          "name": "Domain Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 101405,
-          "logo_path": "/iusVPF9AJD1DiHEWbZEXgn1hpOf.png",
-          "name": "6th & Idaho Motion Picture Company",
-          "origin_country": "US"
-        },
-        {
-          "id": 94218,
-          "logo_path": "/kxuhS8wyKtVprOn5nckdHyNuSg1.png",
-          "name": "Troll Court Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 11565,
-          "logo_path": "/odU3l6csuBmXUrzFm6araUgEUHQ.png",
-          "name": "The Safran Company",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-10-19",
-      "revenue": 43002731,
-      "runtime": 106,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Enfrente o medo cara a cara.",
-      "title": "Cara-de-Barro",
-      "video": false,
-      "vote_average": 7.489,
-      "vote_count": 225,
-      "trailer_url": "https://www.youtube.com/watch?v=Qn17zXheL6Q"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "belongs_to_collection": null,
-      "budget": 75000000,
-      "genres": [
-        {
-          "id": 27,
-          "name": "Terror"
-        },
-        {
-          "id": 878,
-          "name": "Ficção científica"
         },
         {
           "id": 12,
           "name": "Aventura"
         }
       ],
-      "homepage": "https://residentevilfilme.com.br/",
-      "id": 1423191,
-      "imdb_id": "tt35538033",
+      "homepage": "https://www.parisfilmes.com.br/jogos-vorazes-amanhecer-na-colheita/",
+      "id": 1300968,
+      "imdb_id": "tt32558705",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "Resident Evil",
-      "overview": "Bryan, um tranquilo entregador de órgãos, é enviado para uma entrega noturna no Hospital Geral de Raccoon City. No caminho por uma estrada montanhosa coberta de neve, ele acidentalmente atropela uma mulher desconhecida. Ela sobrevive, mas algo está muito errado. Ao tentar ajudar, Bryan se depara com um surto em larga escala envolvendo mutações horríveis com tentáculos e monstruosidades bioengenheiradas.",
-      "popularity": 165.0494,
-      "poster_path": "/gQ76UL64RQe3oHwiwHwODTC23g4.jpg",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+      "popularity": 20.5202,
+      "poster_path": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
       "production_companies": [
         {
-          "id": 47,
-          "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
-          "name": "Constantin Film",
+          "id": 1632,
+          "logo_path": "/cisLn1YAUuptXVBa0xjq7ST9cH0.png",
+          "name": "Lionsgate",
+          "origin_country": "US"
+        },
+        {
+          "id": 5420,
+          "logo_path": "/dlW4Kh5dNieKNURnymsu57y6fMf.png",
+          "name": "Color Force",
+          "origin_country": "US"
+        },
+        {
+          "id": 161357,
+          "logo_path": "/kQlxsHQKQsDOXmKPZVqEyL827NJ.png",
+          "name": "about:blank",
+          "origin_country": "US"
+        },
+        {
+          "id": 264,
+          "logo_path": "/fA90qwUKgPhMONqtwY60GaHRyrW.png",
+          "name": "Studio Babelsberg",
           "origin_country": "DE"
-        },
-        {
-          "id": 240675,
-          "logo_path": "/qBN0r3EbLfDwANllIHmQtSRTBaP.png",
-          "name": "Subconscious",
-          "origin_country": "US"
-        },
-        {
-          "id": 829,
-          "logo_path": "/iJo9zP5QCKyBsmKSOcvXd6UDNih.png",
-          "name": "Vertigo Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 342,
-          "logo_path": "/kZ99mxyNvNgyAFjm7rcl9vfYmU8.png",
-          "name": "Davis Films",
-          "origin_country": "FR"
-        },
-        {
-          "id": 5,
-          "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
-          "name": "Columbia Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 125281,
-          "logo_path": "/3hV8pyxzAJgEjiSYVv1WZ0ZYayp.png",
-          "name": "PlayStation Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 559,
-          "logo_path": "/eC0bWHVjnjUducyA6YFoEFqnPMC.png",
-          "name": "TriStar Pictures",
-          "origin_country": "US"
         }
       ],
       "production_countries": [
@@ -332,312 +69,11 @@
         {
           "iso_3166_1": "DE",
           "name": "Germany"
-        },
-        {
-          "iso_3166_1": "FR",
-          "name": "France"
         }
       ],
-      "release_date": "2026-09-16",
-      "revenue": 384481000,
-      "runtime": 90,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Uma nova era do mal.",
-      "title": "Resident Evil",
-      "video": false,
-      "vote_average": 7.318,
-      "vote_count": 1082,
-      "trailer_url": "https://www.youtube.com/watch?v=M-WFfF2ETgk"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/qRN8eqYwG6HPSy0i3fKzuLrUOhp.jpg",
-      "belongs_to_collection": null,
-      "budget": 82000000,
-      "genres": [
-        {
-          "id": 28,
-          "name": "Ação"
-        },
-        {
-          "id": 14,
-          "name": "Fantasia"
-        }
-      ],
-      "homepage": "https://www.paramountpictures.com.br/filmes/street-fighter",
-      "id": 1153576,
-      "imdb_id": "tt27419420",
-      "origin_country": [
-        "US",
-        "JP"
-      ],
-      "original_language": "en",
-      "original_title": "Street Fighter",
-      "overview": "Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!",
-      "popularity": 151.1143,
-      "poster_path": "/6gWmrC2GyDbUM1ET5EBg9lxBi7S.jpg",
-      "production_companies": [
-        {
-          "id": 7220,
-          "logo_path": "/dD0x5awPmtx4sAr2pNvkmxkCODh.png",
-          "name": "Capcom",
-          "origin_country": "JP"
-        },
-        {
-          "id": 923,
-          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
-          "name": "Legendary Pictures",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "JP",
-          "name": "Japan"
-        },
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-10-13",
-      "revenue": 79625821,
-      "runtime": 119,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Preparar. Apontar. Lutar.",
-      "title": "Street Fighter",
-      "video": false,
-      "vote_average": 6.416,
-      "vote_count": 185,
-      "trailer_url": "https://www.youtube.com/watch?v=kcjEOsxg1FY"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg",
-      "belongs_to_collection": null,
-      "budget": 18000000,
-      "genres": [
-        {
-          "id": 27,
-          "name": "Terror"
-        }
-      ],
-      "homepage": "https://www.universalpics.com.br/micro/other-mommy",
-      "id": 1400837,
-      "imdb_id": "tt36586020",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Other Mommy",
-      "overview": "Uma menina de 8 anos, filha de um casal que enfrenta problemas conjugais, encara uma entidade sinistra que sai do seu armário e torna-se cada vez mais ameaçadora para a família.",
-      "popularity": 112.1858,
-      "poster_path": "/j6eXMsykSZnXJT20YTdsdS9PXPj.jpg",
-      "production_companies": [
-        {
-          "id": 144586,
-          "logo_path": "/zJpOzVCUgmlNJJJe8PzS5lsurgW.png",
-          "name": "Spin a Black Yarn",
-          "origin_country": "US"
-        },
-        {
-          "id": 314016,
-          "logo_path": "/m9hpJbTXQIJfGSqYqaYDboUyjac.png",
-          "name": "Blumhouse Atomic Monster",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-10-07",
-      "revenue": 95481817,
-      "runtime": 93,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Sua mamãe não vai te salvar.",
-      "title": "Outra Mamãe",
-      "video": false,
-      "vote_average": 5.8,
-      "vote_count": 166,
-      "trailer_url": "https://www.youtube.com/watch?v=a74ZT4Ncess"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
-      "genres": [
-        {
-          "id": 16,
-          "name": "Animação"
-        },
-        {
-          "id": 35,
-          "name": "Comédia"
-        },
-        {
-          "id": 10751,
-          "name": "Família"
-        }
-      ],
-      "homepage": "https://www.paramountpictures.com.br/filmes/as-aventuras-de-tadeo-4",
-      "id": 1187326,
-      "imdb_id": "tt36164852",
-      "origin_country": [
-        "ES"
-      ],
-      "original_language": "es",
-      "original_title": "Tadeo Jones y La Lámpara Maravillosa",
-      "overview": "Tadeo, sua namorada Sara e seus amigos Múmia, Jeff e Belzoni embarcam em uma aventura depois que ele acidentalmente desencadeia um feitiço antigo.",
-      "popularity": 95.3924,
-      "poster_path": "/sczKkd1Sw7kXU7ZvEUA3C3nFuhE.jpg",
-      "production_companies": [
-        {
-          "id": 21632,
-          "logo_path": "/gEto1Q487D4JPriz2qVfkkvyqjy.png",
-          "name": "Mediaset España",
-          "origin_country": "ES"
-        },
-        {
-          "id": 2875,
-          "logo_path": "/3fNapBvM3EHlyL9TxdP5qEOUNeN.png",
-          "name": "Ikiru Films",
-          "origin_country": "ES"
-        },
-        {
-          "id": 152417,
-          "logo_path": null,
-          "name": "Anangu Grup",
-          "origin_country": "ES"
-        },
-        {
-          "id": 104632,
-          "logo_path": "/gxKYWKH1s5fYJogAorKdG1DZTvr.png",
-          "name": "Lightbox Animation Studios",
-          "origin_country": "ES"
-        },
-        {
-          "id": 2674,
-          "logo_path": "/bkgwJWvqqLuzsXV2Qv3Mg3wfcNZ.png",
-          "name": "Telecinco Cinema",
-          "origin_country": "ES"
-        },
-        {
-          "id": 302458,
-          "logo_path": null,
-          "name": "Tadeo Films",
-          "origin_country": "ES"
-        },
-        {
-          "id": 67412,
-          "logo_path": "/vgVqq5hunVs8GN5Je9d9rG7Q2NU.png",
-          "name": "Movistar Plus",
-          "origin_country": "ES"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "ES",
-          "name": "Spain"
-        }
-      ],
-      "release_date": "2026-08-26",
+      "release_date": "2026-11-18",
       "revenue": 0,
-      "runtime": 94,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "Spanish",
-          "iso_639_1": "es",
-          "name": "Español"
-        }
-      ],
-      "status": "Released",
-      "tagline": "",
-      "title": "As Aventuras de Tadeo e a Lâmpada Mágica",
-      "video": false,
-      "vote_average": 8.1,
-      "vote_count": 70,
-      "trailer_url": "https://www.youtube.com/watch?v=X87R3e54M9w"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
-      "belongs_to_collection": null,
-      "budget": 60000000,
-      "genres": [
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://tickets.disney.com.br/dentro-da-baleia",
-      "id": 1255833,
-      "imdb_id": "tt28535715",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Whalefall",
-      "overview": "Um jovem mergulhador resolveu buscar os restos mortais do seu pai em alto mar, mas no meio dessa triste aventura é capturado por uma baleia cachalote de 25 metros e 60 toneladas. Restando apenas uma hora de oxigênio, ele terá que fazer de tudo para encontrar uma forma de ir embora e seguir a sua vida, mas para isso terá que enfrentar uma grande jornada física e emocional para que ele consiga redescobrir a sua vontade de viver após a vivência do luto.",
-      "popularity": 94.2277,
-      "poster_path": "/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg",
-      "production_companies": [
-        {
-          "id": 23,
-          "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
-          "name": "Imagine Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 127928,
-          "logo_path": "/h0rjX5vjW5r8yEnUBStFarjcLT4.png",
-          "name": "20th Century Studios",
-          "origin_country": "US"
-        },
-        {
-          "id": 118800,
-          "logo_path": null,
-          "name": "Jurassic Party",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-10-14",
-      "revenue": 31216415,
-      "runtime": 106,
+      "runtime": 158,
       "softcore": false,
       "spoken_languages": [
         {
@@ -646,447 +82,25 @@
           "name": "English"
         }
       ],
-      "status": "Released",
-      "tagline": "Prenda a respiração",
-      "title": "Dentro da Baleia",
+      "status": "Post Production",
+      "tagline": "Os jogos serão diferentes.",
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
       "video": false,
-      "vote_average": 6.635,
-      "vote_count": 122,
-      "trailer_url": "https://www.youtube.com/watch?v=wMXc-OYZ_FA"
+      "vote_average": 0,
+      "vote_count": 0,
+      "trailer_url": "https://www.youtube.com/watch?v=JQOMS5YXg0Y"
     },
     {
       "adult": false,
-      "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
-      "belongs_to_collection": null,
-      "budget": 12000000,
-      "genres": [
-        {
-          "id": 27,
-          "name": "Terror"
-        },
-        {
-          "id": 28,
-          "name": "Ação"
-        },
-        {
-          "id": 878,
-          "name": "Ficção científica"
-        }
-      ],
-      "homepage": "https://www.parisfilmes.com.br/zona-zero/",
-      "id": 1375646,
-      "imdb_id": "tt34385135",
-      "origin_country": [
-        "KR"
-      ],
-      "original_language": "ko",
-      "original_title": "군체",
-      "overview": "De repente, um vírus que sofre mutações rápidas é liberado em uma conferência de biologia, forçando o isolamento imediato do local. A contaminação se espalha rapidamente, e os infectados não apenas atacam, eles evoluem de formas imprevisíveis e cada vez mais perigosas. Presos nesse confinamento, um grupo de sobreviventes precisa lutar pela própria vida enquanto, a cada minuto, as regras do jogo mudam.",
-      "popularity": 89.3123,
-      "poster_path": "/5tQ8kDNk00HPuVb43pZH1BmcNWQ.jpg",
-      "production_companies": [
-        {
-          "id": 218768,
-          "logo_path": "/elTqEtADDWEXpvwvpK6n0d3GiXo.png",
-          "name": "Wow Point",
-          "origin_country": "KR"
-        },
-        {
-          "id": 246330,
-          "logo_path": "/qpCXngTuN5OQmYV4JaWLmJA6sfA.png",
-          "name": "Smilegate Entertainment",
-          "origin_country": "KR"
-        },
-        {
-          "id": 243139,
-          "logo_path": null,
-          "name": "Midnight Studio",
-          "origin_country": "KR"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "KR",
-          "name": "South Korea"
-        }
-      ],
-      "release_date": "2026-05-21",
-      "revenue": 53128238,
-      "runtime": 122,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "Korean",
-          "iso_639_1": "ko",
-          "name": "한국어/조선말"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Testemunhe o nascimento de uma nova espécie.",
-      "title": "Zona Zero",
-      "video": false,
-      "vote_average": 8.201,
-      "vote_count": 1401,
-      "trailer_url": "https://www.youtube.com/watch?v=uL42Iro_7oc"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
-      "belongs_to_collection": null,
-      "budget": 180000000,
-      "genres": [
-        {
-          "id": 35,
-          "name": "Comédia"
-        },
-        {
-          "id": 18,
-          "name": "Drama"
-        }
-      ],
-      "homepage": "https://www.diggerfilme.com.br/",
-      "id": 1248832,
-      "imdb_id": "tt31450459",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Digger",
-      "overview": "O homem mais poderoso do mundo embarca em uma missão frenética para provar que é o salvador da humanidade, antes que o desastre desencadeado por ele destrua tudo.",
-      "popularity": 88.9653,
-      "poster_path": "/2qelG58fO3tOSPrDVzOW8hfxY3V.jpg",
-      "production_companies": [
-        {
-          "id": 174,
-          "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
-          "name": "Warner Bros. Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 923,
-          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
-          "name": "Legendary Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 216687,
-          "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
-          "name": "Domain Entertainment",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-09-28",
-      "revenue": 46682416,
-      "runtime": 129,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        },
-        {
-          "english_name": "Spanish",
-          "iso_639_1": "es",
-          "name": "Español"
-        },
-        {
-          "english_name": "French",
-          "iso_639_1": "fr",
-          "name": "Français"
-        },
-        {
-          "english_name": "Mandarin",
-          "iso_639_1": "zh",
-          "name": "普通话"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Cave, ou morra.",
-      "title": "Digger",
-      "video": false,
-      "vote_average": 7.5,
-      "vote_count": 475,
-      "trailer_url": "https://www.youtube.com/watch?v=pMq9k_N7cko"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "belongs_to_collection": null,
-      "budget": 15000000,
-      "genres": [
-        {
-          "id": 28,
-          "name": "Ação"
-        },
-        {
-          "id": 27,
-          "name": "Terror"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://diamondfilms.com.br/filmes/protocolo-de-exterminio",
-      "id": 1284046,
-      "imdb_id": "tt32268691",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Onslaught",
-      "overview": "Uma sniper precisa lutar sozinha contra um esquadrão de soldados geneticamente modificados no meio do deserto para salvar sua filha pequena.",
-      "popularity": 87.4191,
-      "poster_path": "/S8yJg9VlcDRB55CFIBAF7V2lZ3.jpg",
-      "production_companies": [
-        {
-          "id": 41077,
-          "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
-          "name": "A24",
-          "origin_country": "US"
-        },
-        {
-          "id": 172841,
-          "logo_path": "/MKTZVUIIWMjwpF58tGtAx8UXFs.png",
-          "name": "Ryder Picture Company",
-          "origin_country": "US"
-        },
-        {
-          "id": 180839,
-          "logo_path": "/v2A9SsZdaWpmZdXPf3I7Ajxn1Pc.png",
-          "name": "Lyrical Media",
-          "origin_country": "US"
-        },
-        {
-          "id": 227881,
-          "logo_path": null,
-          "name": "Breakaway Civilization",
-          "origin_country": "US"
-        },
-        {
-          "id": 178359,
-          "logo_path": "/8Vir3jz2OMrcLFdcpRAg6LQixJp.png",
-          "name": "828 Productions",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-09-02",
-      "revenue": 3426239,
-      "runtime": 92,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Lenda do UFC e supersoldado nas telonas!",
-      "title": "Protocolo de Extermínio",
-      "video": false,
-      "vote_average": 5.588,
-      "vote_count": 131,
-      "trailer_url": "https://www.youtube.com/watch?v=yCrHVd7B4PA"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7GOW6jod9lLurW5utokAatxg7ql.jpg",
-      "belongs_to_collection": null,
-      "budget": 72000000,
-      "genres": [
-        {
-          "id": 35,
-          "name": "Comédia"
-        },
-        {
-          "id": 12,
-          "name": "Aventura"
-        },
-        {
-          "id": 10751,
-          "name": "Família"
-        }
-      ],
-      "homepage": "https://www.parisfilmes.com.br/coyote-vs-acme/",
-      "id": 1204680,
-      "imdb_id": "tt1756855",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Coyote vs. Acme",
-      "overview": "Após décadas de falhas catastróficas com os produtos ACME em sua caçada ao Papa-Léguas, Wile E. Coyote decide que é hora de buscar justiça e processar a corporação. Ao lado de um advogado azarado, Coyote trava uma batalha jurídica épica contra o impiedoso CEO da companhia. Enquanto enfrentam o sistema, a dupla desenvolve uma amizade improvável e luta para provar que a culpa de tantos desastres nunca foi do instinto, mas sim de defeitos de fabricação.",
-      "popularity": 83.919,
-      "poster_path": "/lHeOVToC56gaTsWUrlGXGP26NHi.jpg",
-      "production_companies": [
-        {
-          "id": 94218,
-          "logo_path": "/kxuhS8wyKtVprOn5nckdHyNuSg1.png",
-          "name": "Troll Court Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 296158,
-          "logo_path": null,
-          "name": "Keylight Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 25120,
-          "logo_path": "/lqUpBvDLQYG3QaKNpe2lxfpgh36.png",
-          "name": "Warner Animation Group",
-          "origin_country": "US"
-        },
-        {
-          "id": 174,
-          "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
-          "name": "Warner Bros. Pictures",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-08-20",
-      "revenue": 101528842,
-      "runtime": 100,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "A vida toda ele achou que era azar... mas sempre foi culpa da ACME.",
-      "title": "Coyote vs. Acme",
-      "video": false,
-      "vote_average": 7.471,
-      "vote_count": 797,
-      "trailer_url": "https://www.youtube.com/watch?v=LbWn84vBMMs"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
-      "belongs_to_collection": null,
-      "budget": 82000000,
-      "genres": [
-        {
-          "id": 12,
-          "name": "Aventura"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://www.paramountpictures.com.br/filmes/coracao-selvagem",
-      "id": 1263337,
-      "imdb_id": "tt7526136",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "Heart of the Beast",
-      "overview": "Um ex-soldado ferido e seu cão de guerra aposentado lutam para sobreviver na região do Alasca e encontrar o caminho de volta para casa após um acidente aéreo na mata.",
-      "popularity": 80.4941,
-      "poster_path": "/n4PJa4xVo4SjIsBvTA0yGMKjTBh.jpg",
-      "production_companies": [
-        {
-          "id": 4,
-          "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
-          "name": "Paramount Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 224269,
-          "logo_path": "/lyL2Lzk3A4l8pdCruqV5injP6iO.png",
-          "name": "Wild Chickens Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 12292,
-          "logo_path": "/5J93SHsuvIV32AE9oSbMi02pqw9.png",
-          "name": "Temple Hill Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 216687,
-          "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
-          "name": "Domain Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 20788,
-          "logo_path": "/7hBlD2RPUo6LHgSDSSnyYuXdigU.png",
-          "name": "GulfStream Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 301387,
-          "logo_path": null,
-          "name": "Kino World",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-09-19",
-      "revenue": 131361661,
-      "runtime": 101,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Para sobreviver eles precisam um do outro.",
-      "title": "Coração Selvagem",
-      "video": false,
-      "vote_average": 7.333,
-      "vote_count": 353,
-      "trailer_url": "https://www.youtube.com/watch?v=F0jWGqOyQ8g"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "backdrop_path": "/4tjxYg2AbOzzG9G1YuiT2NzYhlH.jpg",
       "belongs_to_collection": {
-        "id": 86311,
-        "name": "Vingadores: Coleção",
-        "poster_path": "/e0b4aKia9WnnUmPwH1vxseuDFXW.jpg",
-        "backdrop_path": "/2UNUv4NJdC36E5myDHACBJ99EwL.jpg"
+        "id": 531241,
+        "name": "Homem-Aranha (Vingadores) Coleção",
+        "poster_path": "/dRedUPyBaPxPBNKJTsSr3qkdA9j.jpg",
+        "backdrop_path": "/AvnqpRwlEaYNVL6wzC4RN94EdSd.jpg"
       },
-      "budget": 356000000,
+      "budget": 225000000,
       "genres": [
-        {
-          "id": 12,
-          "name": "Aventura"
-        },
         {
           "id": 878,
           "name": "Ficção científica"
@@ -1094,94 +108,30 @@
         {
           "id": 28,
           "name": "Ação"
+        },
+        {
+          "id": 12,
+          "name": "Aventura"
         }
       ],
-      "homepage": "https://tickets.disney.com.br/vingadores-ultimato-encore",
-      "id": 299534,
-      "imdb_id": "tt4154796",
+      "homepage": "https://homemaranhaumnovodia.com.br/",
+      "id": 969681,
+      "imdb_id": "tt22084616",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "Avengers: Endgame",
-      "overview": "Após os eventos devastadores de \"Vingadores: Guerra Infinita\", o universo está em ruínas devido aos esforços do Titã Louco, Thanos. Com a ajuda de aliados remanescentes, os Vingadores devem se reunir mais uma vez a fim de desfazer as ações de Thanos e restaurar a ordem no universo de uma vez por todas, não importando as consequências.",
-      "popularity": 79.1125,
-      "poster_path": "/9fRX8UKlIW7Lb9GqNsJVakWWFCi.jpg",
+      "original_title": "Spider-Man: Brand New Day",
+      "overview": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
+      "popularity": 556.9527,
+      "poster_path": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
       "production_companies": [
         {
           "id": 420,
           "logo_path": "/hUzeosd33nzE5MCNsZxCGEKTXaQ.png",
           "name": "Marvel Studios",
           "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2019-04-24",
-      "revenue": 2942177764,
-      "runtime": 181,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
         },
-        {
-          "english_name": "Japanese",
-          "iso_639_1": "ja",
-          "name": "日本語"
-        },
-        {
-          "english_name": "Xhosa",
-          "iso_639_1": "xh",
-          "name": ""
-        }
-      ],
-      "status": "Released",
-      "tagline": "O fim de uma era!",
-      "title": "Vingadores: Ultimato",
-      "video": false,
-      "vote_average": 8.247,
-      "vote_count": 29137,
-      "trailer_url": "https://www.youtube.com/watch?v=HiAzj9HZQnE"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "belongs_to_collection": {
-        "id": 1504252,
-        "name": "The Social Network Collection",
-        "poster_path": "/lXC6IHqYrLSTFb4Qbe3Q0rbT4Oi.jpg",
-        "backdrop_path": "/g9e2jiYtwUoyQuF0bxsLJYu8Rww.jpg"
-      },
-      "budget": 30000000,
-      "genres": [
-        {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://thesocialreckoning.movie",
-      "id": 1281331,
-      "imdb_id": "tt37510326",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "The Social Reckoning",
-      "overview": "Frances Haugen, uma jovem engenheira do Facebook, conta com a ajuda de Jeff Horwitz, repórter do Wall Street Journal, para revelar os segredos mais bem guardados da rede social.",
-      "popularity": 70.9077,
-      "poster_path": "/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg",
-      "production_companies": [
         {
           "id": 5,
           "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
@@ -1189,9 +139,9 @@
           "origin_country": "US"
         },
         {
-          "id": 1088,
-          "logo_path": "/9WOE5AQUXbOtLU6GTwfjS8OMF0v.png",
-          "name": "Alcon Entertainment",
+          "id": 84041,
+          "logo_path": "/nw4kyc29QRpNtFbdsBHkRSFavvt.png",
+          "name": "Pascal Pictures",
           "origin_country": "US"
         },
         {
@@ -1207,9 +157,9 @@
           "name": "United States of America"
         }
       ],
-      "release_date": "2026-10-07",
-      "revenue": 16871831,
-      "runtime": 113,
+      "release_date": "2026-07-29",
+      "revenue": 2517281128,
+      "runtime": 143,
       "softcore": false,
       "spoken_languages": [
         {
@@ -1219,173 +169,64 @@
         }
       ],
       "status": "Released",
-      "tagline": "A fase de fazer amigos já passou.",
-      "title": "O Outro Lado das Redes",
+      "tagline": "Um novo dia começa agora.",
+      "title": "Homem-Aranha: Um Novo Dia",
       "video": false,
-      "vote_average": 7,
-      "vote_count": 130,
-      "trailer_url": "https://www.youtube.com/watch?v=ndgIT_-shpg"
+      "vote_average": 8.473,
+      "vote_count": 6238,
+      "trailer_url": "https://www.youtube.com/watch?v=bwt2-nyEP0A"
     },
     {
       "adult": false,
-      "backdrop_path": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "belongs_to_collection": null,
-      "budget": 25000000,
+      "budget": 7000000,
       "genres": [
         {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 10749,
-          "name": "Romance"
+          "id": 99,
+          "name": "Documentário"
         }
       ],
-      "homepage": "https://www.universalpics.com.br/micro/sense-and-sensibility",
-      "id": 1503762,
-      "imdb_id": "tt13609648",
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "original_title": "Sense and Sensibility",
-      "overview": "Uma nova e irresistível releitura do icônico romance “Razão e Sensibilidade”, de Jane Austen: uma história encantadora, espirituosa e com a qual é fácil se identificar, sobre amor e irmandade.",
-      "popularity": 70.8132,
-      "poster_path": "/kuSSXcjitZy1LLGGoB9XqLBPCYl.jpg",
-      "production_companies": [
-        {
-          "id": 10146,
-          "logo_path": "/xnFIOeq5cKw09kCWqV7foWDe4AA.png",
-          "name": "Focus Features",
-          "origin_country": "US"
-        },
-        {
-          "id": 10163,
-          "logo_path": "/16KWBMmfPX0aJzDExDrPxSLj0Pg.png",
-          "name": "Working Title",
-          "origin_country": "GB"
-        },
-        {
-          "id": 266297,
-          "logo_path": null,
-          "name": "November Pictures",
-          "origin_country": "GB"
-        },
-        {
-          "id": 280768,
-          "logo_path": null,
-          "name": "Kiddo Films",
-          "origin_country": "GB"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
-        },
-        {
-          "iso_3166_1": "US",
-          "name": "United States of America"
-        }
-      ],
-      "release_date": "2026-09-23",
-      "revenue": 29385453,
-      "runtime": 125,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "Ser agradável nunca fez bem a nenhuma mulher.",
-      "title": "Razão e Sensibilidade",
-      "video": false,
-      "vote_average": 7.3,
-      "vote_count": 76,
-      "trailer_url": "https://www.youtube.com/watch?v=GRk4QPveYBY"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/zrGI2Lm89fgR5ntysKLmEPgNrdV.jpg",
-      "belongs_to_collection": null,
-      "budget": 40000000,
-      "genres": [
-        {
-          "id": 9648,
-          "name": "Mistério"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://verityfilme.com.br/home/",
-      "id": 1283515,
-      "imdb_id": "tt32261958",
+      "homepage": null,
+      "id": 1765072,
+      "imdb_id": "tt45368240",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "Verity",
-      "overview": "A escritora Lowen Ashleigh está à beira da falência quando aceita a oportunidade de sua vida: completar os livros restantes de uma série de sucesso que Verity Crawford, autora de thrillers best-sellers, não consegue terminar após um acidente misterioso. Ao chegar à luxuosa propriedade dos Crawford, Ashleigh percebe gradualmente que as coisas não são exatamente o que parecem.",
-      "popularity": 67.0629,
-      "poster_path": "/qVPzpR4cwO3SNvB4IF4MJRhDXZB.jpg",
+      "original_title": "You Can See Everything",
+      "overview": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada passo seu. O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada alucinante de três anos rumo ao abismo.",
+      "popularity": 100.4547,
+      "poster_path": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
       "production_companies": [
         {
-          "id": 121708,
-          "logo_path": "/vcryivUnATVk0rpr1TMYSulGt26.png",
-          "name": "Eat the Cat",
+          "id": 64265,
+          "logo_path": "/vB1WQzZTnaxG4zHb1svrkfumOma.png",
+          "name": "Blow Out Productions",
           "origin_country": "US"
         },
         {
-          "id": 112037,
-          "logo_path": "/tEjXfABMQ01K1T6YQienJMe0QRH.png",
-          "name": "Semi-Formal Productions",
+          "id": 215699,
+          "logo_path": "/7Qqs6Jw4Z9e3uwtOh9QF9ydpVy9.png",
+          "name": "To Be Formed",
           "origin_country": "US"
         },
         {
-          "id": 176196,
-          "logo_path": null,
-          "name": "Somewhere Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 168415,
-          "logo_path": "/e4qwqDDcRj93DdglUK1MbdEofqy.png",
-          "name": "Shiny Penny Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 241073,
-          "logo_path": null,
-          "name": "Heartbones Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 210099,
-          "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
-          "name": "Amazon MGM Studios",
-          "origin_country": "US"
-        },
-        {
-          "id": 6831,
-          "logo_path": "/fWSI4EjIDEEzCNJC8OTPX9Pdbxv.png",
-          "name": "Big Indie Pictures",
+          "id": 41077,
+          "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+          "name": "A24",
           "origin_country": "US"
         }
       ],
       "production_countries": [
         {
           "iso_3166_1": "US",
-          "name": "United States of America"
+          "name": "United States"
         }
       ],
-      "release_date": "2026-09-30",
-      "revenue": 161987040,
-      "runtime": 117,
+      "release_date": "2026-10-16",
+      "revenue": 118944786,
+      "runtime": 175,
       "softcore": false,
       "spoken_languages": [
         {
@@ -1395,18 +236,18 @@
         }
       ],
       "status": "Released",
-      "tagline": "Não há luz para onde estamos indo.",
-      "title": "Verity",
+      "tagline": "Ver para crer.",
+      "title": "Tudo Pode Ser Visto",
       "video": false,
-      "vote_average": 6.4,
-      "vote_count": 263,
-      "trailer_url": "https://www.youtube.com/watch?v=NTiqVJ8vVQM"
+      "vote_average": 8.355,
+      "vote_count": 425,
+      "trailer_url": "https://www.youtube.com/watch?v=SRIfMnMrzsg"
     },
     {
       "adult": false,
-      "backdrop_path": "/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
+      "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "belongs_to_collection": null,
-      "budget": 80000000,
+      "budget": 200000000,
       "genres": [
         {
           "id": 16,
@@ -1421,30 +262,742 @@
           "name": "Fantasia"
         },
         {
-          "id": 35,
-          "name": "Comédia"
-        },
-        {
           "id": 10751,
           "name": "Família"
+        },
+        {
+          "id": 35,
+          "name": "Comédia"
         }
       ],
-      "homepage": "https://www.universalpics.com.br/micro/forgotten-island",
-      "id": 1465063,
-      "imdb_id": "tt36583977",
+      "homepage": "https://movies.disney.com/hexed",
+      "id": 1538497,
+      "imdb_id": "tt38077943",
+      "origin_country": [
+        "US",
+        "CA"
+      ],
+      "original_language": "en",
+      "original_title": "Hexed",
+      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+      "popularity": 77.7183,
+      "poster_path": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+      "production_companies": [
+        {
+          "id": 6125,
+          "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+          "name": "Walt Disney Animation Studios",
+          "origin_country": "US"
+        },
+        {
+          "id": 158526,
+          "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+          "name": "Walt Disney Animation Studios",
+          "origin_country": "CA"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        },
+        {
+          "iso_3166_1": "CA",
+          "name": "Canada"
+        }
+      ],
+      "release_date": "2026-11-25",
+      "revenue": 85080579,
+      "runtime": 103,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Algo está acontecendo com Billie...",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "video": false,
+      "vote_average": 6.5,
+      "vote_count": 96,
+      "trailer_url": "https://www.youtube.com/watch?v=sAF5_P0PmoU"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "belongs_to_collection": {
+        "id": 726871,
+        "name": "Duna: Coleção",
+        "poster_path": "/wSvsy0TwSg6u47CHqEcax194AGk.jpg",
+        "backdrop_path": "/ygVSGv86R0BTOKJIb8RQ1sFxs4q.jpg"
+      },
+      "budget": 190000000,
+      "genres": [
+        {
+          "id": 878,
+          "name": "Ficção científica"
+        },
+        {
+          "id": 12,
+          "name": "Aventura"
+        }
+      ],
+      "homepage": "https://www.warnerbros.com.br/filmes/duna-parte-dois",
+      "id": 693134,
+      "imdb_id": "tt15239678",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "Forgotten Island",
-      "overview": "Jo e Raissa se veem presas no fantástico mundo da ilha esquecida de Nakali. Elas descobrem que seu único caminho para casa pode custar uma vida inteira de memórias e emoções.",
-      "popularity": 66.1511,
-      "poster_path": "/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg",
+      "original_title": "Dune: Part Two",
+      "overview": "A jornada de Paul Atreides continua. Ele está determinado a buscar vingança contra aqueles que destruíram sua família e seu lar. Com a ajuda de Chani e dos Fremen, ele embarca em uma jornada espiritual, mística e marcial. Se torna Muad'Dib, o líder messiânico dos Fremen, enquanto luta para evitar um futuro sombrio que ele testemunhou em visões. No entanto, suas ações inadvertidamente desencadeiam uma Guerra Santa em seu nome, que se espalha pelo universo conhecido. Enquanto enfrenta escolhas difíceis entre o amor por Chani e o destino de seu povo, Paul precisa usar suas habilidades e conhecimentos para evitar o terrível futuro que previu.",
+      "popularity": 76.3926,
+      "poster_path": "/VMy4UGsI2u3f4fALGeCqCdsQBb.jpg",
       "production_companies": [
         {
-          "id": 521,
-          "logo_path": "/3BPX5VGBov8SDqTV7wC1L1xShAS.png",
-          "name": "DreamWorks Animation",
+          "id": 923,
+          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+          "name": "Legendary Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2024-02-27",
+      "revenue": 714844358,
+      "runtime": 166,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Vida longa aos guerreiros.",
+      "title": "Duna: Parte Dois",
+      "video": false,
+      "vote_average": 8.145,
+      "vote_count": 9161,
+      "trailer_url": "https://www.youtube.com/watch?v=4upWeOF30zI"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "belongs_to_collection": {
+        "id": 726871,
+        "name": "Duna: Coleção",
+        "poster_path": "/wSvsy0TwSg6u47CHqEcax194AGk.jpg",
+        "backdrop_path": "/ygVSGv86R0BTOKJIb8RQ1sFxs4q.jpg"
+      },
+      "budget": 165000000,
+      "genres": [
+        {
+          "id": 878,
+          "name": "Ficção científica"
+        },
+        {
+          "id": 12,
+          "name": "Aventura"
+        }
+      ],
+      "homepage": null,
+      "id": 438631,
+      "imdb_id": "tt1160419",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Dune",
+      "overview": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem cuja família toma o controle do planeta deserto Arrakis, também conhecido como Duna. A única fonte da especiaria Melange, a substância mais importante do cosmos, Arrakis se mostra ser um planeta nem um pouco fácil de governar.",
+      "popularity": 61.9578,
+      "poster_path": "/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg",
+      "production_companies": [
+        {
+          "id": 923,
+          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+          "name": "Legendary Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2021-09-15",
+      "revenue": 410668500,
+      "runtime": 155,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Além do medo, o destino aguarda.",
+      "title": "Duna",
+      "video": false,
+      "vote_average": 7.789,
+      "vote_count": 16149,
+      "trailer_url": "https://www.youtube.com/watch?v=vETzL4y5n-g"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "belongs_to_collection": {
+        "id": 1078456,
+        "name": "Noite Infeliz: Coleção",
+        "poster_path": "/brHbJjIaKB5ND0GKZTgHfT2rd2K.jpg",
+        "backdrop_path": "/qIao2fOpPt7gBjBC3Ojy8KwWZv0.jpg"
+      },
+      "budget": 25000000,
+      "genres": [
+        {
+          "id": 28,
+          "name": "Ação"
+        },
+        {
+          "id": 35,
+          "name": "Comédia"
+        }
+      ],
+      "homepage": "http://www.noiteinfelizfilme.com.br/",
+      "id": 1078446,
+      "imdb_id": "tt32432428",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Violent Night 2",
+      "overview": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+      "popularity": 55.2659,
+      "poster_path": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+      "production_companies": [
+        {
+          "id": 121470,
+          "logo_path": "/zvJFu1C6gB80A98n6IGXBvMtgVl.png",
+          "name": "87North Productions",
+          "origin_country": "US"
+        },
+        {
+          "id": 33,
+          "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+          "name": "Universal Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 4234,
+          "logo_path": null,
+          "name": "Original Pictures",
+          "origin_country": "CA"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2026-12-02",
+      "revenue": 11652000,
+      "runtime": 110,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        },
+        {
+          "english_name": "German",
+          "iso_639_1": "de",
+          "name": "Deutsch"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Você não vai querer estar na lista dele.",
+      "title": "Noite Ainda Mais Infeliz",
+      "video": false,
+      "vote_average": 6.904,
+      "vote_count": 47,
+      "trailer_url": "https://www.youtube.com/watch?v=JysxgGOqUgw"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "belongs_to_collection": {
+        "id": 1389156,
+        "name": "Coleção: Ramayana",
+        "poster_path": null,
+        "backdrop_path": null
+      },
+      "budget": 260000000,
+      "genres": [
+        {
+          "id": 28,
+          "name": "Ação"
+        },
+        {
+          "id": 12,
+          "name": "Aventura"
+        },
+        {
+          "id": 18,
+          "name": "Drama"
+        }
+      ],
+      "homepage": null,
+      "id": 656908,
+      "imdb_id": "tt27988879",
+      "origin_country": [
+        "IN"
+      ],
+      "original_language": "hi",
+      "original_title": "रामायणम्",
+      "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
+      "popularity": 53.893,
+      "poster_path": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
+      "production_companies": [
+        {
+          "id": 215476,
+          "logo_path": "/3f4Z38Ub0SDhQixgdoEn8KZHQ58.png",
+          "name": "Monster Mind Creations",
+          "origin_country": "IN"
+        },
+        {
+          "id": 264230,
+          "logo_path": "/vbQOAZuhR8dpjT9BwZ89J3YfUf0.png",
+          "name": "Prime Focus Studios",
+          "origin_country": "IN"
+        },
+        {
+          "id": 31922,
+          "logo_path": "/omWPoru2LNayUOBqjMBLP9KrFrP.png",
+          "name": "DNEG",
+          "origin_country": "GB"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "IN",
+          "name": "India"
+        },
+        {
+          "iso_3166_1": "GB",
+          "name": "United Kingdom"
+        }
+      ],
+      "release_date": "2026-11-05",
+      "revenue": 184500526,
+      "runtime": 193,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "Hindi",
+          "iso_639_1": "hi",
+          "name": "हिंदी"
+        },
+        {
+          "english_name": "Sanskrit",
+          "iso_639_1": "sa",
+          "name": ""
+        }
+      ],
+      "status": "Released",
+      "tagline": "A maior história da humanidade ganha vida.",
+      "title": "Ramayana: O Nascimento de uma Lenda",
+      "video": false,
+      "vote_average": 7.365,
+      "vote_count": 85,
+      "trailer_url": "https://www.youtube.com/watch?v=vW5i_zHHSkc"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "belongs_to_collection": {
+        "id": 51509,
+        "name": "Entrando Numa Fria: Coleção",
+        "poster_path": "/mz68RB0Ca3bcqveqFkUoOfrBGLw.jpg",
+        "backdrop_path": "/9mNfoET5NlXDVqW2UhJAJp6DR7k.jpg"
+      },
+      "budget": 90000000,
+      "genres": [
+        {
+          "id": 35,
+          "name": "Comédia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "homepage": "https://www.paramountpictures.com.br/filmes/entrando-numa-grande-fria",
+      "id": 1400336,
+      "imdb_id": "tt34966140",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Focker In-Law",
+      "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+      "popularity": 51.3636,
+      "poster_path": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+      "production_companies": [
+        {
+          "id": 33,
+          "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+          "name": "Universal Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 11391,
+          "logo_path": "/t6m0uRTzaFHCsvEpikENE0PWJGb.png",
+          "name": "Tribeca Productions",
+          "origin_country": "US"
+        },
+        {
+          "id": 2932,
+          "logo_path": "/4uLKLjGivVg2YnAIhAn8k7ZuVFj.png",
+          "name": "Red Hour",
+          "origin_country": "US"
+        },
+        {
+          "id": 189290,
+          "logo_path": "/1gF9HPrh9vy3LCMOjqF2b0RrdSe.png",
+          "name": "Delirious Media",
+          "origin_country": "US"
+        },
+        {
+          "id": 160027,
+          "logo_path": null,
+          "name": "Particular Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 4,
+          "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+          "name": "Paramount Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2026-11-21",
+      "revenue": 75233000,
+      "runtime": 105,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "O círculo de confiança acaba de ficar maior.",
+      "title": "Entrando Numa Grande Fria",
+      "video": false,
+      "vote_average": 7.026,
+      "vote_count": 114,
+      "trailer_url": "https://www.youtube.com/watch?v=5AJ3rJH-3gI"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "belongs_to_collection": null,
+      "budget": 150000000,
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animação"
+        },
+        {
+          "id": 878,
+          "name": "Ficção científica"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mistério"
+        }
+      ],
+      "homepage": null,
+      "id": 940009,
+      "imdb_id": "tt18270542",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Ray Gunn",
+      "overview": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+      "popularity": 49.9612,
+      "poster_path": "/ejpJF43BAWk1js1E2S4A2acs3oV.jpg",
+      "production_companies": [
+        {
+          "id": 115416,
+          "logo_path": "/eP0uhxcvAl91Xfw5SBSGuCY6GVU.png",
+          "name": "Skydance Animation",
+          "origin_country": "US"
+        },
+        {
+          "id": 171251,
+          "logo_path": "/AqUAfMC270bGGK09Nh3mycwT1hY.png",
+          "name": "Netflix Animation Studios",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2026-12-02",
+      "revenue": 0,
+      "runtime": 120,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": null,
+      "title": "Ray Gunn",
+      "video": false,
+      "vote_average": 9.071,
+      "vote_count": 7,
+      "trailer_url": "https://www.youtube.com/watch?v=aRsxWnce4l4"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg",
+      "belongs_to_collection": null,
+      "budget": 38000000,
+      "genres": [
+        {
+          "id": 14,
+          "name": "Fantasia"
+        },
+        {
+          "id": 35,
+          "name": "Comédia"
+        }
+      ],
+      "homepage": "",
+      "id": 1567605,
+      "imdb_id": "tt38773219",
+      "origin_country": [
+        "US",
+        "GB"
+      ],
+      "original_language": "en",
+      "original_title": "Ebenezer",
+      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "popularity": 16.4825,
+      "poster_path": "/4QRXz0NWkMAoqiqVynjYJZQwa7k.jpg",
+      "production_companies": [
+        {
+          "id": 4,
+          "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+          "name": "Paramount Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 216687,
+          "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+          "name": "Domain Entertainment",
+          "origin_country": "US"
+        },
+        {
+          "id": 305807,
+          "logo_path": null,
+          "name": "Wattsco",
+          "origin_country": "US"
+        },
+        {
+          "id": 206197,
+          "logo_path": "/80yb8dKVx9sCS1n682COjvnJLmZ.png",
+          "name": "IN.2 FILM",
+          "origin_country": "GB"
+        },
+        {
+          "id": 33681,
+          "logo_path": "/dHx2nsV9AC7IBlKN2dk1FDImvOz.png",
+          "name": "Black Label Media",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        },
+        {
+          "iso_3166_1": "GB",
+          "name": "United Kingdom"
+        }
+      ],
+      "release_date": "2026-11-11",
+      "revenue": 0,
+      "runtime": 115,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Post Production",
+      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "trailer_url": "https://www.youtube.com/watch?v=jouBFFKteGY"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "belongs_to_collection": {
+        "id": 1474814,
+        "name": "Godzilla (Reiwa): Coleção",
+        "poster_path": "/3KprbJoe316Ya73TlWtE51AMHTj.jpg",
+        "backdrop_path": "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg"
+      },
+      "budget": 0,
+      "genres": [
+        {
+          "id": 878,
+          "name": "Ficção científica"
+        },
+        {
+          "id": 27,
+          "name": "Terror"
+        },
+        {
+          "id": 28,
+          "name": "Ação"
+        }
+      ],
+      "homepage": "",
+      "id": 1381071,
+      "imdb_id": "tt34384661",
+      "origin_country": [
+        "JP"
+      ],
+      "original_language": "ja",
+      "original_title": "ゴジラ-0.0",
+      "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
+      "popularity": 23.6037,
+      "poster_path": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+      "production_companies": [
+        {
+          "id": 882,
+          "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+          "name": "TOHO",
+          "origin_country": "JP"
+        },
+        {
+          "id": 12386,
+          "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
+          "name": "Robot Communications",
+          "origin_country": "JP"
+        },
+        {
+          "id": 182161,
+          "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
+          "name": "TOHO Studios",
+          "origin_country": "JP"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "JP",
+          "name": "Japan"
+        }
+      ],
+      "release_date": "2026-11-03",
+      "revenue": 0,
+      "runtime": 125,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "Japanese",
+          "iso_639_1": "ja",
+          "name": "日本語"
+        },
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "",
+      "title": "Godzilla Minus Zero",
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "trailer_url": "https://www.youtube.com/watch?v=pWJjYoqVSjQ"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "belongs_to_collection": null,
+      "budget": 100000000,
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animação"
+        },
+        {
+          "id": 12,
+          "name": "Aventura"
+        },
+        {
+          "id": 14,
+          "name": "Fantasia"
+        }
+      ],
+      "homepage": "https://www.imagemfilmes.com.br/filme/o-bosque-selvagem",
+      "id": 791523,
+      "imdb_id": "tt2056785",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Wildwood",
+      "overview": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão caçula é sequestrado por um bando de corvos. Acompanhada por seu colega de classe desajeitado, mas leal, Curtis Mehlberg, Prue navega por um mundo habitado por animais falantes, bandidos e figuras poderosas movidas pela dor e pela ambição. À medida que a dupla é arrastada para um conflito que ameaça o equilíbrio da própria floresta, Prue precisa descobrir uma força e uma crença que jamais soube que possuía.",
+      "popularity": 148.2322,
+      "poster_path": "/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+      "production_companies": [
+        {
+          "id": 11537,
+          "logo_path": "/AgCkAk8EpUG9fTmK6mWcaJA2Zwh.png",
+          "name": "LAIKA",
           "origin_country": "US"
         }
       ],
@@ -1454,167 +1007,9 @@
           "name": "United States of America"
         }
       ],
-      "release_date": "2026-09-10",
-      "revenue": 68128381,
-      "runtime": 98,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        },
-        {
-          "english_name": "Tagalog",
-          "iso_639_1": "tl",
-          "name": ""
-        }
-      ],
-      "status": "Released",
-      "tagline": "Vale a Pena Lutar Pela Sua Melhor Amizade.",
-      "title": "A Ilha Esquecida",
-      "video": false,
-      "vote_average": 7.5,
-      "vote_count": 100,
-      "trailer_url": "https://www.youtube.com/watch?v=s0PQMwOdeJc"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
-      "genres": [
-        {
-          "id": 35,
-          "name": "Comédia"
-        },
-        {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
-        }
-      ],
-      "homepage": "https://filmesdoestacao.com.br/rosebush-pruning/",
-      "id": 1130948,
-      "imdb_id": "tt27844906",
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "original_title": "Rosebush Pruning",
-      "overview": "Sob o sol da Catalunha, uma rica família branca norte-americana vive em um isolamento hedonista, buscando amor e validação uns nos outros, em suas roupas de grife e na música pop. Quando Jack, o irmão mais velho, apresenta sua noiva para a família, tensões há muito tempo reprimidas vêm à tona e os laços de sangue da matilha começam a se romper.",
-      "popularity": 54.0777,
-      "poster_path": "/uor0DM9RAc0ZwJXT4wrT8XAvsKL.jpg",
-      "production_companies": [
-        {
-          "id": 117672,
-          "logo_path": "/6Aaw6DnNC7LsgVXCk6pwG0HbUZn.png",
-          "name": "Kavac Film",
-          "origin_country": "IT"
-        },
-        {
-          "id": 7306,
-          "logo_path": "/iqCkzLmACmrws2tHO2USRLkJqXY.png",
-          "name": "The Match Factory",
-          "origin_country": "DE"
-        },
-        {
-          "id": 204957,
-          "logo_path": "/16gclYCHdh6QFQyBRNOo3DuaqDT.png",
-          "name": "MUBI",
-          "origin_country": "GB"
-        },
-        {
-          "id": 223013,
-          "logo_path": "/vhbzPCBcm6CAAdtYEmI1ejF44mY.png",
-          "name": "Sur Film",
-          "origin_country": "ES"
-        },
-        {
-          "id": 214895,
-          "logo_path": "/euhgF8yiid8zRX7bqhD8984GCk9.png",
-          "name": "Crybaby",
-          "origin_country": "GB"
-        },
-        {
-          "id": 128344,
-          "logo_path": "/zNBa6RAZ5TKWZUEhxx6sxc9tdrr.png",
-          "name": "The Apartment Pictures",
-          "origin_country": "IT"
-        },
-        {
-          "id": 251066,
-          "logo_path": null,
-          "name": "In Bloom",
-          "origin_country": "IT"
-        },
-        {
-          "id": 187321,
-          "logo_path": "/zlOjbDfaR9A11QARQAlvIFYZjCh.png",
-          "name": "Cinema Inflámavel",
-          "origin_country": "BR"
-        },
-        {
-          "id": 221028,
-          "logo_path": null,
-          "name": "Gold Rush Pictures",
-          "origin_country": "GB"
-        },
-        {
-          "id": 289340,
-          "logo_path": null,
-          "name": "Rosebushpruning",
-          "origin_country": "ES"
-        },
-        {
-          "id": 309458,
-          "logo_path": null,
-          "name": "SCoT(T)",
-          "origin_country": "FR"
-        },
-        {
-          "id": 13839,
-          "logo_path": "/125UdB9wgDkY2RNpjgCiKyk3Dll.png",
-          "name": "Metafilms",
-          "origin_country": "CA"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "DE",
-          "name": "Germany"
-        },
-        {
-          "iso_3166_1": "IT",
-          "name": "Italy"
-        },
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
-        },
-        {
-          "iso_3166_1": "ES",
-          "name": "Spain"
-        },
-        {
-          "iso_3166_1": "CA",
-          "name": "Canada"
-        },
-        {
-          "iso_3166_1": "BR",
-          "name": "Brazil"
-        },
-        {
-          "iso_3166_1": "FR",
-          "name": "France"
-        }
-      ],
-      "release_date": "2026-04-23",
-      "revenue": 85294,
-      "runtime": 97,
+      "release_date": "2026-10-19",
+      "revenue": 15173561,
+      "runtime": 130,
       "softcore": false,
       "spoken_languages": [
         {
@@ -1625,130 +1020,161 @@
       ],
       "status": "Released",
       "tagline": "",
-      "title": "Rosebush Pruning",
+      "title": "O Bosque Selvagem",
       "video": false,
-      "vote_average": 5.7,
-      "vote_count": 68,
-      "trailer_url": "https://www.youtube.com/watch?v=Be2g-gIWqYo"
+      "vote_average": 8.618,
+      "vote_count": 72,
+      "trailer_url": "https://www.youtube.com/watch?v=xD3LODkbIT4"
     },
     {
       "adult": false,
-      "backdrop_path": "/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "backdrop_path": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "belongs_to_collection": null,
-      "budget": 30000000,
+      "budget": 0,
       "genres": [
         {
-          "id": 53,
-          "name": "Thriller"
+          "id": 16,
+          "name": "Animação"
         },
         {
-          "id": 36,
-          "name": "História"
+          "id": 35,
+          "name": "Comédia"
         },
         {
-          "id": 80,
-          "name": "Crime"
+          "id": 12,
+          "name": "Aventura"
         },
         {
-          "id": 18,
-          "name": "Drama"
+          "id": 14,
+          "name": "Fantasia"
+        },
+        {
+          "id": 10751,
+          "name": "Família"
         }
       ],
-      "homepage": "https://www.diamondfilms.com.br/filmes/no-limite-da-justica",
-      "id": 1380417,
-      "imdb_id": "tt34379051",
+      "homepage": "https://www.ogatoladacartolafilme.com.br/",
+      "id": 1117898,
+      "imdb_id": "tt2321555",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "By Any Means",
-      "overview": "Um jovem agente negro do FBI é convocado para encontrar os culpados pela morte do ativista Vernon Dahmer. Para isso, ele precisa trabalhar ao lado de Gregory Scarpa, um dos assassinos mais notórios da máfia e acostumado a lidar com problemas usando violência e métodos questionáveis.",
-      "popularity": 52.7187,
-      "poster_path": "/3tQCQgJii07tbDDrd9DCEZRJEK2.jpg",
+      "original_title": "The Cat in the Hat",
+      "overview": "Um gato tenta animar dois irmãos que estão com problemas para se adaptar à sua nova cidade.",
+      "popularity": 16.7328,
+      "poster_path": "/mUUH6eXzetHFEi5KD2s0RfEB7f1.jpg",
       "production_companies": [
         {
-          "id": 106754,
-          "logo_path": "/1H4YyGx74OTzPtPIcuF3iAEjzz6.png",
-          "name": "Hammerstone Studios",
-          "origin_country": "US"
-        },
-        {
-          "id": 3528,
-          "logo_path": "/cCzCClIzIh81Fa79hpW5nXoUsHK.png",
-          "name": "Thunder Road",
-          "origin_country": "US"
-        },
-        {
-          "id": 158453,
-          "logo_path": null,
-          "name": "Freedom Principle",
-          "origin_country": "US"
-        },
-        {
-          "id": 169668,
-          "logo_path": "/iGEtQO0W5H2PAgqjL0yubcbSgr4.png",
-          "name": "Municipal Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 220749,
-          "logo_path": null,
-          "name": "North.Five.Six.",
-          "origin_country": "US"
-        },
-        {
-          "id": 274643,
-          "logo_path": null,
-          "name": "Script 2 Screen",
-          "origin_country": "US"
-        },
-        {
-          "id": 125231,
-          "logo_path": "/snGfhwT46aqKWhP8izedkL48aZY.png",
-          "name": "Wonder Street",
-          "origin_country": "US"
-        },
-        {
-          "id": 96310,
-          "logo_path": "/tBxSNuzARadiaBpIJ3qmdPG5BCz.png",
-          "name": "LB Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 52738,
-          "logo_path": null,
-          "name": "Jeff Rice Films",
-          "origin_country": "US"
-        },
-        {
-          "id": 307380,
-          "logo_path": "/5lGBronz7VwFDEZS7KPlavOOz9W.png",
-          "name": "Siena Film Foundation",
-          "origin_country": "US"
-        },
-        {
-          "id": 307381,
-          "logo_path": null,
-          "name": "Harbor Fund",
-          "origin_country": "US"
-        },
-        {
-          "id": 278364,
-          "logo_path": null,
-          "name": "Ballpoint Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 249889,
-          "logo_path": "/xnpCKW4QJnWMDEBo2c5mSoGhbjr.png",
-          "name": "Fieldhouse Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 209819,
-          "logo_path": "/lvqsgXsWHX4r5jBOuvbNCpZCnBf.png",
-          "name": "Bright White Light",
+          "id": 31922,
+          "logo_path": "/omWPoru2LNayUOBqjMBLP9KrFrP.png",
+          "name": "DNEG",
           "origin_country": "GB"
+        },
+        {
+          "id": 180651,
+          "logo_path": "/qYmXnLachOZkLaVn6UTaMDUpHey.png",
+          "name": "Dr. Seuss Enterprises",
+          "origin_country": "US"
+        },
+        {
+          "id": 257419,
+          "logo_path": "/1zFocMJY511uHdoHgIIkdA0l5JN.png",
+          "name": "Warner Bros. Pictures Animation",
+          "origin_country": "US"
+        },
+        {
+          "id": 173279,
+          "logo_path": null,
+          "name": "A Stern Talking To",
+          "origin_country": "US"
+        },
+        {
+          "id": 216687,
+          "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+          "name": "Domain Entertainment",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        }
+      ],
+      "release_date": "2026-11-04",
+      "revenue": 0,
+      "runtime": 114,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "As coisas estão saindo de controle",
+      "title": "O Gatola da Cartola",
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "trailer_url": "https://www.youtube.com/watch?v=ssLC_FSgUNA"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "belongs_to_collection": null,
+      "budget": 27000000,
+      "genres": [
+        {
+          "id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 36,
+          "name": "História"
+        }
+      ],
+      "homepage": "https://www.diamondfilms.com.br/filmes/eu-sou-o-rocky",
+      "id": 1286656,
+      "imdb_id": "tt11995650",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "I Play Rocky",
+      "overview": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
+      "popularity": 26.6496,
+      "poster_path": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
+      "production_companies": [
+        {
+          "id": 2273,
+          "logo_path": null,
+          "name": "Eden Rock Media",
+          "origin_country": "US"
+        },
+        {
+          "id": 228329,
+          "logo_path": null,
+          "name": "Baha Productions",
+          "origin_country": "US"
+        },
+        {
+          "id": 252367,
+          "logo_path": null,
+          "name": "Fireside Films",
+          "origin_country": "US"
+        },
+        {
+          "id": 7493,
+          "logo_path": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+          "name": "FilmNation Entertainment",
+          "origin_country": "US"
         },
         {
           "id": 309655,
@@ -1760,20 +1186,16 @@
       "production_countries": [
         {
           "iso_3166_1": "US",
-          "name": "United States of America"
+          "name": "United States"
         },
         {
           "iso_3166_1": "AU",
           "name": "Australia"
-        },
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
         }
       ],
-      "release_date": "2026-09-02",
-      "revenue": 16731497,
-      "runtime": 106,
+      "release_date": "2026-11-06",
+      "revenue": 38255943,
+      "runtime": 128,
       "softcore": false,
       "spoken_languages": [
         {
@@ -1783,14 +1205,430 @@
         }
       ],
       "status": "Released",
-      "tagline": "",
-      "title": "No Limite da Justiça",
+      "tagline": "Não é sobre vencer. É sobre seguir em frente.",
+      "title": "Eu Sou o Rocky",
       "video": false,
-      "vote_average": 6.538,
-      "vote_count": 78,
-      "trailer_url": "https://www.youtube.com/watch?v=CWGz1HvXnnE"
+      "vote_average": 8.2,
+      "vote_count": 124,
+      "trailer_url": "https://www.youtube.com/watch?v=t5rXdvZCGJU"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
+      "belongs_to_collection": null,
+      "budget": 0,
+      "genres": [
+        {
+          "id": 27,
+          "name": "Terror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "homepage": "https://www.parisfilmes.com.br/boiuna-terror-no-amazonas/",
+      "id": 1244523,
+      "imdb_id": "tt10377864",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Beware Boiúna",
+      "overview": "Um grupo de jovens médicos embarca em missão humanitária na Amazônia, cada um com seus próprios interesses ocultos. No entanto, nem todos recebem bem a chegada do grupo, e a visita deles desperta um predador ancestral: a Boiúna. A criatura mítica retorna para defender seu território. Em meio à selva densa, trava-se uma luta pela sobrevivência, e as fronteiras entre caçador e presa, herói e vilão, tornam-se cada vez mais tênues.",
+      "popularity": 48.2111,
+      "poster_path": "/df3C1KlcsHX6wzFk6IuRT4LNiUQ.jpg",
+      "production_companies": [
+        {
+          "id": 47,
+          "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+          "name": "Constantin Film",
+          "origin_country": "DE"
+        },
+        {
+          "id": 124233,
+          "logo_path": null,
+          "name": "JB Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 128081,
+          "logo_path": "/c7e41WNx0l9UWKwTEHmFxVwNtCd.png",
+          "name": "Jaguar Bite",
+          "origin_country": "CO"
+        },
+        {
+          "id": 220749,
+          "logo_path": null,
+          "name": "North.Five.Six.",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        },
+        {
+          "iso_3166_1": "DE",
+          "name": "Germany"
+        },
+        {
+          "iso_3166_1": "CO",
+          "name": "Colombia"
+        }
+      ],
+      "release_date": "2026-10-01",
+      "revenue": 0,
+      "runtime": 103,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        },
+        {
+          "english_name": "Portuguese",
+          "iso_639_1": "pt",
+          "name": "Português"
+        }
+      ],
+      "status": "Released",
+      "tagline": "",
+      "title": "Boiúna : Terror no Amazonas",
+      "video": false,
+      "vote_average": 6.3,
+      "vote_count": 11,
+      "trailer_url": "https://www.youtube.com/watch?v=4Wb9gDQON1w"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "belongs_to_collection": null,
+      "budget": 36000000,
+      "genres": [
+        {
+          "id": 10402,
+          "name": "Música"
+        },
+        {
+          "id": 18,
+          "name": "Drama"
+        }
+      ],
+      "homepage": null,
+      "id": 1452168,
+      "imdb_id": "tt36415529",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Behemoth!",
+      "overview": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
+      "popularity": 23.7365,
+      "poster_path": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+      "production_companies": [
+        {
+          "id": 127929,
+          "logo_path": "/7DLKyL15ETI9645XSr9JcbMV79c.png",
+          "name": "Searchlight Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2026-12-02",
+      "revenue": 0,
+      "runtime": 127,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": null,
+      "title": "Behemoth! Uma Vida Composta em Peças",
+      "video": false,
+      "vote_average": 7.15,
+      "vote_count": 20,
+      "trailer_url": "https://www.youtube.com/watch?v=dZjRk4XpPqg"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/b17UWf3LqHgKolQkXckne32qv0.jpg",
+      "belongs_to_collection": null,
+      "budget": 0,
+      "genres": [
+        {
+          "id": 35,
+          "name": "Comédia"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "homepage": "",
+      "id": 891621,
+      "imdb_id": "tt15799564",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Wild Horse Nine",
+      "overview": "Pouco antes do golpe de Estado no Chile em 1973, dois agentes da CIA são enviados de Santiago para a Ilha de Páscoa em uma missão de teste de confiança. Entre as famosas estátuas que são o marco da ilha, conhecidas como muais, eles enfrentam passados sombrios e conspirações, enquanto o envolvimento de um dos agentes com estudantes rebeldes ameaça arruinar a viagem.",
+      "popularity": 18.457,
+      "poster_path": "/mfnJ58xi3BJLDf9sSHAfNm1QJY9.jpg",
+      "production_companies": [
+        {
+          "id": 127929,
+          "logo_path": "/7DLKyL15ETI9645XSr9JcbMV79c.png",
+          "name": "Searchlight Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 2376,
+          "logo_path": "/yeNoWmSHZfvKsBYuL8uTRE4LPdQ.png",
+          "name": "Blueprint Pictures",
+          "origin_country": "GB"
+        },
+        {
+          "id": 6705,
+          "logo_path": "/iNB1FCwT4XjO6wkN3PnpPnwr9GX.png",
+          "name": "Film4 Productions",
+          "origin_country": "GB"
+        },
+        {
+          "id": 22213,
+          "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+          "name": "TSG Entertainment",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        }
+      ],
+      "release_date": "2026-10-30",
+      "revenue": 0,
+      "runtime": 120,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        },
+        {
+          "english_name": "Spanish",
+          "iso_639_1": "es",
+          "name": "Español"
+        }
+      ],
+      "status": "Released",
+      "tagline": "",
+      "title": "Cavalo Selvagem Nove",
+      "video": false,
+      "vote_average": 9.25,
+      "vote_count": 4,
+      "trailer_url": "https://www.youtube.com/watch?v=jainu1e_W9I"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+      "belongs_to_collection": null,
+      "budget": 20000000,
+      "genres": [
+        {
+          "id": 28,
+          "name": "Ação"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "homepage": null,
+      "id": 1280738,
+      "imdb_id": "tt33311069",
+      "origin_country": [
+        "CN",
+        "HK"
+      ],
+      "original_language": "zh",
+      "original_title": "火遮眼",
+      "overview": "Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosamente. Movidos por uma fúria vingativa, a dupla improvável enfrenta os sequestradores impiedosamente neste explosivo confronto de artes marciais.",
+      "popularity": 23.348,
+      "poster_path": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
+      "production_companies": [
+        {
+          "id": 10284,
+          "logo_path": "/u0FCdiR026xbEbuY4yqaKj9Lf2O.png",
+          "name": "Edko Films",
+          "origin_country": "HK"
+        },
+        {
+          "id": 12142,
+          "logo_path": "/rPnEeMwxjI6rYMGqkWqIWwIJXxi.png",
+          "name": "XYZ Films",
+          "origin_country": "US"
+        },
+        {
+          "id": 131092,
+          "logo_path": "/dtsMvAgTenOlDWnqaa4pEovx6d5.png",
+          "name": "Zhejiang Hengdian Film Production",
+          "origin_country": "CN"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "HK",
+          "name": "Hong Kong SAR China"
+        },
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        },
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2026-06-10",
+      "revenue": 39745080,
+      "runtime": 113,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        },
+        {
+          "english_name": "Chinese",
+          "iso_639_1": "zh",
+          "name": "汉语"
+        },
+        {
+          "english_name": "Tagalog",
+          "iso_639_1": "tl",
+          "name": ""
+        },
+        {
+          "english_name": "Thai",
+          "iso_639_1": "th",
+          "name": "ไทย"
+        },
+        {
+          "english_name": "Indonesian",
+          "iso_639_1": "id",
+          "name": "Bahasa Indonesia"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Para salvar seus entes queridos, eles lutarão contra todos.",
+      "title": "Fúria Incansável",
+      "video": false,
+      "vote_average": 8.18,
+      "vote_count": 929,
+      "trailer_url": "https://www.youtube.com/watch?v=fNHPBQ5181g"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
+      "belongs_to_collection": null,
+      "budget": 0,
+      "genres": [
+        {
+          "id": 28,
+          "name": "Ação"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "homepage": "",
+      "id": 1437511,
+      "imdb_id": "tt35866986",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "How to Rob a Bank",
+      "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
+      "popularity": 9.0604,
+      "poster_path": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+      "production_companies": [
+        {
+          "id": 121470,
+          "logo_path": "/zvJFu1C6gB80A98n6IGXBvMtgVl.png",
+          "name": "87North Productions",
+          "origin_country": "US"
+        },
+        {
+          "id": 23,
+          "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+          "name": "Imagine Entertainment",
+          "origin_country": "US"
+        },
+        {
+          "id": 210099,
+          "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+          "name": "Amazon MGM Studios",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        }
+      ],
+      "release_date": "2026-11-11",
+      "revenue": 0,
+      "runtime": 121,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Post Production",
+      "tagline": "",
+      "title": "Como Roubar um Banco",
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "trailer_url": "https://www.youtube.com/watch?v=pGVxbYtsxMQ"
     }
-  ],
-  "total_pages": 12,
-  "total_results": 221
+  ]
 }

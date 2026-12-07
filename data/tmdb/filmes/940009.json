@@ -1,0 +1,73 @@
+{
+  "adult": false,
+  "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+  "belongs_to_collection": null,
+  "budget": 150000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 9648,
+      "name": "Mistério"
+    }
+  ],
+  "homepage": null,
+  "id": 940009,
+  "imdb_id": "tt18270542",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Ray Gunn",
+  "overview": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+  "popularity": 49.9612,
+  "poster_path": "/ejpJF43BAWk1js1E2S4A2acs3oV.jpg",
+  "production_companies": [
+    {
+      "id": 115416,
+      "logo_path": "/eP0uhxcvAl91Xfw5SBSGuCY6GVU.png",
+      "name": "Skydance Animation",
+      "origin_country": "US"
+    },
+    {
+      "id": 171251,
+      "logo_path": "/AqUAfMC270bGGK09Nh3mycwT1hY.png",
+      "name": "Netflix Animation Studios",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 0,
+  "runtime": 120,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Ray Gunn",
+  "video": false,
+  "vote_average": 9.071,
+  "vote_count": 7,
+  "trailer_url": "https://www.youtube.com/watch?v=aRsxWnce4l4"
+}

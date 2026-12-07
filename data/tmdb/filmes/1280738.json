@@ -1,0 +1,104 @@
+{
+  "adult": false,
+  "backdrop_path": "/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+  "belongs_to_collection": null,
+  "budget": 20000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": null,
+  "id": 1280738,
+  "imdb_id": "tt33311069",
+  "origin_country": [
+    "CN",
+    "HK"
+  ],
+  "original_language": "zh",
+  "original_title": "火遮眼",
+  "overview": "Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosamente. Movidos por uma fúria vingativa, a dupla improvável enfrenta os sequestradores impiedosamente neste explosivo confronto de artes marciais.",
+  "popularity": 23.348,
+  "poster_path": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
+  "production_companies": [
+    {
+      "id": 10284,
+      "logo_path": "/u0FCdiR026xbEbuY4yqaKj9Lf2O.png",
+      "name": "Edko Films",
+      "origin_country": "HK"
+    },
+    {
+      "id": 12142,
+      "logo_path": "/rPnEeMwxjI6rYMGqkWqIWwIJXxi.png",
+      "name": "XYZ Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 131092,
+      "logo_path": "/dtsMvAgTenOlDWnqaa4pEovx6d5.png",
+      "name": "Zhejiang Hengdian Film Production",
+      "origin_country": "CN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "HK",
+      "name": "Hong Kong SAR China"
+    },
+    {
+      "iso_3166_1": "CN",
+      "name": "China"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-06-10",
+  "revenue": 39745080,
+  "runtime": 113,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Chinese",
+      "iso_639_1": "zh",
+      "name": "汉语"
+    },
+    {
+      "english_name": "Tagalog",
+      "iso_639_1": "tl",
+      "name": ""
+    },
+    {
+      "english_name": "Thai",
+      "iso_639_1": "th",
+      "name": "ไทย"
+    },
+    {
+      "english_name": "Indonesian",
+      "iso_639_1": "id",
+      "name": "Bahasa Indonesia"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Para salvar seus entes queridos, eles lutarão contra todos.",
+  "title": "Fúria Incansável",
+  "video": false,
+  "vote_average": 8.18,
+  "vote_count": 929,
+  "trailer_url": "https://www.youtube.com/watch?v=fNHPBQ5181g"
+}
