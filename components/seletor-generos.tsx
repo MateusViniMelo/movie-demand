@@ -10,9 +10,12 @@ type GeneroOpcao = { id: number; nome: string };
 export function SeletorGeneros({
   selecionados = [],
   solido = true,
+  variante = "barra",
 }: {
   selecionados?: number[];
   solido?: boolean;
+  /** No painel mobile, usa superfície distinta do fundo elev. */
+  variante?: "barra" | "menu";
 }) {
   const router = useRouter();
   const rotuloId = useId();
@@ -87,9 +90,11 @@ export function SeletorGeneros({
         : `${marcados.length} gêneros`;
 
   const botao =
-    solido
-      ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
-      : "bg-black/70 text-white hover:bg-black/85";
+    variante === "menu"
+      ? "bg-stage-ink text-stage hover:brightness-110"
+      : solido
+        ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
+        : "bg-black/70 text-white hover:bg-black/85";
 
   return (
     <div ref={raiz} className="relative min-w-0 w-full sm:w-auto">

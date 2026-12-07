@@ -55,14 +55,22 @@ function AcoesNavegacao({
   empilhado?: boolean;
   onNavegar?: () => void;
 }) {
-  const pill = empilhado ? `${classePillTopo(solido)} w-full justify-center` : classePillTopo(solido);
+  const variante = empilhado ? "menu" : "barra";
+  const pill = empilhado
+    ? `${classePillTopo(solido, "menu")} w-full justify-center`
+    : classePillTopo(solido);
   return (
     <>
-      <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
+      <SeletorGeneros selecionados={generosSelecionados} solido={solido} variante={variante} />
       <Link href="/descobrir" className={pill} onClick={onNavegar}>
         Descobrir
       </Link>
-      <ContaTopo solido={solido} className={empilhado ? "w-full justify-center" : undefined} onNavegar={onNavegar} />
+      <ContaTopo
+        solido={solido}
+        variante={variante}
+        className={empilhado ? "w-full justify-center" : undefined}
+        onNavegar={onNavegar}
+      />
     </>
   );
 }
@@ -190,11 +198,7 @@ export function Topo({
           ref={menuRef}
           id={menuId}
           data-topo-acoes="mobile"
-          className={`col-span-2 flex flex-col gap-2 rounded-xl p-3 sm:hidden ${
-            solido
-              ? "bg-stage-elev/95 text-stage-ink ring-1 ring-stage-ink/10 backdrop-blur-md"
-              : "bg-black/80 text-white ring-1 ring-white/15 backdrop-blur-md"
-          }`}
+          className="col-span-2 flex flex-col gap-2.5 rounded-xl bg-stage-elev p-3 text-stage-ink shadow-[0_16px_40px_-18px_rgba(0,0,0,0.55)] ring-1 ring-stage-ink/25 sm:hidden"
         >
           <AcoesNavegacao
             solido={solido}
