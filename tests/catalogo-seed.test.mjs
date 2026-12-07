@@ -555,6 +555,7 @@ test("CAT-36 cada gênero tem seus 10 mais populares no pool e no banco", async 
   assert.equal(Object.keys(top10).length, 19);
 
   const idsEsperados = new Set();
+  const vinculosEsperados = [];
   for (const genero of generos) {
     const ids = top10[String(genero.id)];
     assert.ok(Array.isArray(ids), `gênero ${genero.id} ausente de generos-top10.json`);
@@ -562,13 +563,17 @@ test("CAT-36 cada gênero tem seus 10 mais populares no pool e no banco", async 
     for (const id of ids) {
       assert.equal(typeof id, "number");
       idsEsperados.add(id);
-      assert.ok(
-        existsSync(path.join(raiz, "filmes", `${id}.json`)),
-        `filmes/${id}.json ausente (gênero ${genero.id})`,
-      );
+      vinculosEsperados.push({ filmeId: id, generoId: genero.id });
+      const fichaPath = path.join(raiz, "filmes", `${id}.json`);
+      assert.ok(existsSync(fichaPath), `filmes/${id}.json ausente (gênero ${genero.id})`);
       assert.ok(
         existsSync(path.join(raiz, "elenco", `${id}.json`)),
         `elenco/${id}.json ausente (gênero ${genero.id})`,
+      );
+      const ficha = JSON.parse(readFileSync(fichaPath, "utf8"));
+      assert.ok(
+        (ficha.genres ?? []).some((g) => Number(g.id) === genero.id),
+        `filme ${id} no top-10 de ${genero.name} (${genero.id}) sem esse gênero na ficha`,
       );
     }
   }
@@ -580,6 +585,15 @@ test("CAT-36 cada gênero tem seus 10 mais populares no pool e no banco", async 
     const noBanco = new Set(rows.rows.map((row) => row.id));
     for (const id of idsEsperados) {
       assert.equal(noBanco.has(id), true, `filme ${id} do top-10 por gênero ausente do banco`);
+    }
+    const vinculos = await client.query("SELECT filme_id, genero_id FROM filme_generos");
+    const chaves = new Set(vinculos.rows.map((row) => `${row.filme_id}:${row.genero_id}`));
+    for (const { filmeId, generoId } of vinculosEsperados) {
+      assert.equal(
+        chaves.has(`${filmeId}:${generoId}`),
+        true,
+        `filme_generos sem vínculo filme ${filmeId} ↔ gênero ${generoId}`,
+      );
     }
   });
 });

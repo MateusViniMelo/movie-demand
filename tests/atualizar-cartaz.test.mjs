@@ -4,7 +4,12 @@ import { mkdtemp, mkdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { aplicarCartaz, fichaDoDetalhe, trailerUrl } from "../lib/atualizar-cartaz.mjs";
+import {
+  aplicarCartaz,
+  fichaDoDetalhe,
+  garantirGenerosNaFicha,
+  trailerUrl,
+} from "../lib/atualizar-cartaz.mjs";
 
 function filme(id, titulo = `Filme ${id}`) {
   return {
@@ -89,7 +94,9 @@ test("CART-03 aplicarCartaz atualiza now_playing e mantém deslocados no pool", 
     const ids = Array.from({ length: 20 }, (_, i) => 1000 + i);
     const fichas = new Map(ids.map((id) => [id, filme(id)]));
     const elencos = new Map(ids.map((id) => [id, { id, cast: [] }]));
-    aplicarCartaz(dir, { ids, fichas, elencos });
+    const saida = aplicarCartaz(dir, { ids, fichas, elencos });
+    assert.equal(saida.totalCartaz, 20);
+    assert.equal("totalPool" in saida, false);
 
     const lista = JSON.parse(readFileSync(path.join(dir, "now_playing.json"), "utf8"));
     assert.equal(lista.results.length, 20);
@@ -100,4 +107,19 @@ test("CART-03 aplicarCartaz atualiza now_playing e mantém deslocados no pool", 
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+test("CART-04 garantirGenerosNaFicha mescla gênero ausente sem duplicar", () => {
+  const base = filme(9, "X");
+  const { ficha, mudou } = garantirGenerosNaFicha(base, [
+    { id: 28, name: "Ação" },
+    { id: 16, name: "Animação" },
+  ]);
+  assert.equal(mudou, true);
+  assert.deepEqual(
+    ficha.genres.map((g) => g.id),
+    [28, 16],
+  );
+  const deNovo = garantirGenerosNaFicha(ficha, [{ id: 16, name: "Animação" }]);
+  assert.equal(deNovo.mudou, false);
 });

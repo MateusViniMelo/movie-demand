@@ -21,7 +21,7 @@ function validarFilme(filme, generoIds, raiz) {
   }
   const elenco = JSON.parse(readFileSync(elencoPath, "utf8"));
   if (!Array.isArray(elenco.cast)) {
-    throw new Error(`elenco/${filme.id}.json ausente`);
+    throw new Error(`elenco/${filme.id}.json sem array cast`);
   }
   return elenco.cast;
 }
