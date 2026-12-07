@@ -1,11 +1,71 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { Moon, Sun } from "lucide-react";
+import { useEffect, useId, useRef, useState } from "react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { Busca } from "@/components/busca";
 import { ContaTopo, classePillTopo } from "@/components/conta-topo";
 import { SeletorGeneros } from "@/components/seletor-generos";
+
+function BotaoTema({ solido }: { solido: boolean }) {
+  const temaClasse = solido
+    ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
+    : "bg-black/70 text-white hover:bg-black/85";
+
+  function alternarTema() {
+    const proximoEscuro = !document.documentElement.classList.contains("dark");
+    document.documentElement.classList.toggle("dark", proximoEscuro);
+    localStorage.setItem("tema", proximoEscuro ? "escuro" : "claro");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", proximoEscuro ? "#0f1e22" : "#e7ecea");
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={alternarTema}
+      className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${temaClasse}`}
+    >
+      <span className="grid size-5 place-items-center">
+        <Moon
+          aria-hidden="true"
+          strokeWidth={1.75}
+          className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
+        />
+        <Sun
+          aria-hidden="true"
+          strokeWidth={1.75}
+          className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
+        />
+      </span>
+      <span className="sr-only dark:hidden">Tema escuro</span>
+      <span className="sr-only hidden dark:inline">Tema claro</span>
+    </button>
+  );
+}
+
+function AcoesNavegacao({
+  solido,
+  generosSelecionados,
+  empilhado = false,
+  onNavegar,
+}: {
+  solido: boolean;
+  generosSelecionados: number[];
+  empilhado?: boolean;
+  onNavegar?: () => void;
+}) {
+  const pill = empilhado ? `${classePillTopo(solido)} w-full justify-center` : classePillTopo(solido);
+  return (
+    <>
+      <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
+      <Link href="/descobrir" className={pill} onClick={onNavegar}>
+        Descobrir
+      </Link>
+      <ContaTopo solido={solido} className={empilhado ? "w-full justify-center" : undefined} onNavegar={onNavegar} />
+    </>
+  );
+}
 
 export function Topo({
   modo = "painel",
@@ -23,6 +83,10 @@ export function Topo({
 }) {
   const fixo = modo === "pagina" || solidoSempre;
   const [solido, setSolido] = useState(fixo);
+  const [menuAberto, setMenuAberto] = useState(false);
+  const menuId = useId();
+  const menuRef = useRef<HTMLDivElement | null>(null);
+  const gatilhoRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
     let quadro = 0;
@@ -41,15 +105,30 @@ export function Topo({
     };
   }, [fixo]);
 
-  function alternarTema() {
-    const proximoEscuro = !document.documentElement.classList.contains("dark");
-    document.documentElement.classList.toggle("dark", proximoEscuro);
-    localStorage.setItem("tema", proximoEscuro ? "escuro" : "claro");
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", proximoEscuro ? "#0f1e22" : "#e7ecea");
-  }
+  useEffect(() => {
+    if (!menuAberto) return;
+    const fechar = (evento: MouseEvent) => {
+      const alvo = evento.target as Node;
+      if (menuRef.current?.contains(alvo) || gatilhoRef.current?.contains(alvo)) return;
+      setMenuAberto(false);
+    };
+    const tecla = (evento: KeyboardEvent) => {
+      if (evento.key === "Escape") setMenuAberto(false);
+    };
+    document.addEventListener("mousedown", fechar);
+    document.addEventListener("keydown", tecla);
+    return () => {
+      document.removeEventListener("mousedown", fechar);
+      document.removeEventListener("keydown", tecla);
+    };
+  }, [menuAberto]);
 
-  const temaClasse = solido
+  useEffect(() => {
+    if (menuAberto) return;
+    gatilhoRef.current?.blur();
+  }, [menuAberto]);
+
+  const menuBotaoClasse = solido
     ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
     : "bg-black/70 text-white hover:bg-black/85";
 
@@ -63,48 +142,68 @@ export function Topo({
     >
       <Link
         href="/"
-        className={`legenda-larga inline-flex min-h-11 items-center gap-2 self-center justify-self-start text-sm leading-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-base ${
+        className={`legenda-larga inline-flex min-h-11 min-w-0 max-w-full items-center gap-2 self-center justify-self-start truncate text-sm leading-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-base ${
           solido ? "text-stage-ink" : "text-white"
         }`}
+        onClick={() => setMenuAberto(false)}
       >
         <span
           aria-hidden="true"
-          className="size-2 rounded-full bg-lampada shadow-[0_0_12px_2px_color-mix(in_oklch,var(--color-lampada)_70%,transparent)]"
+          className="size-2 shrink-0 rounded-full bg-lampada shadow-[0_0_12px_2px_color-mix(in_oklch,var(--color-lampada)_70%,transparent)]"
         />
-        Cineverso
+        <span className="truncate">Cineverso</span>
       </Link>
+
       {comBusca ? (
-        <div className="col-span-2 min-w-0 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:w-full sm:max-w-sm sm:justify-self-end">
+        <div className="col-span-2 min-w-0 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:w-full sm:max-w-xl sm:justify-self-end">
           <Busca modo={modo} textoInicial={textoInicial} />
         </div>
       ) : null}
+
       <div className="col-start-2 row-start-1 flex items-center gap-2 justify-self-end sm:col-start-3">
-        <SeletorGeneros selecionados={generosSelecionados} solido={solido} />
-        <Link href="/descobrir" className={classePillTopo(solido)}>
-          Descobrir
-        </Link>
-        <ContaTopo solido={solido} />
-        <button
-          type="button"
-          onClick={alternarTema}
-          className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${temaClasse}`}
+        <div
+          data-topo-acoes="desktop"
+          className="hidden items-center gap-2 sm:flex"
         >
-          <span className="grid size-5 place-items-center">
-            <Moon
-              aria-hidden="true"
-              strokeWidth={1.75}
-              className="col-start-1 row-start-1 size-5 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-0"
-            />
-            <Sun
-              aria-hidden="true"
-              strokeWidth={1.75}
-              className="col-start-1 row-start-1 size-5 opacity-0 motion-safe:transition-opacity motion-safe:duration-200 dark:opacity-100"
-            />
-          </span>
-          <span className="sr-only dark:hidden">Tema escuro</span>
-          <span className="sr-only hidden dark:inline">Tema claro</span>
+          <AcoesNavegacao solido={solido} generosSelecionados={generosSelecionados} />
+        </div>
+        <button
+          ref={gatilhoRef}
+          type="button"
+          className={`inline-flex size-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full motion-safe:transition-transform motion-safe:duration-150 motion-safe:active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:hidden ${menuBotaoClasse}`}
+          aria-expanded={menuAberto}
+          aria-controls={menuId}
+          aria-label={menuAberto ? "Fechar menu" : "Abrir menu"}
+          onClick={() => setMenuAberto((aberto) => !aberto)}
+        >
+          {menuAberto ? (
+            <X aria-hidden="true" strokeWidth={1.75} className="size-5" />
+          ) : (
+            <Menu aria-hidden="true" strokeWidth={1.75} className="size-5" />
+          )}
         </button>
+        <BotaoTema solido={solido} />
       </div>
+
+      {menuAberto ? (
+        <div
+          ref={menuRef}
+          id={menuId}
+          data-topo-acoes="mobile"
+          className={`col-span-2 flex flex-col gap-2 rounded-xl p-3 sm:hidden ${
+            solido
+              ? "bg-stage-elev/95 text-stage-ink ring-1 ring-stage-ink/10 backdrop-blur-md"
+              : "bg-black/80 text-white ring-1 ring-white/15 backdrop-blur-md"
+          }`}
+        >
+          <AcoesNavegacao
+            solido={solido}
+            generosSelecionados={generosSelecionados}
+            empilhado
+            onNavegar={() => setMenuAberto(false)}
+          />
+        </div>
+      ) : null}
     </header>
   );
 }

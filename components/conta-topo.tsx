@@ -13,7 +13,15 @@ export function classePillTopo(solido: boolean) {
   }`;
 }
 
-export function ContaTopo({ solido }: { solido: boolean }) {
+export function ContaTopo({
+  solido,
+  className = "",
+  onNavegar,
+}: {
+  solido: boolean;
+  className?: string;
+  onNavegar?: () => void;
+}) {
   const [conta, setConta] = useState<Conta>(undefined);
   const [caminho, setCaminho] = useState("");
 
@@ -29,19 +37,19 @@ export function ContaTopo({ solido }: { solido: boolean }) {
     return () => controle.abort();
   }, []);
 
-  const base = `${classePillTopo(solido)} gap-2 ${conta === undefined ? "invisible" : ""}`;
+  const base = `${classePillTopo(solido)} gap-2 ${className} ${conta === undefined ? "invisible" : ""}`.trim();
 
   if (conta) {
     const inicial = conta.nome.trim().charAt(0).toUpperCase();
     return (
-      <Link href="/perfil" className={`${base} pl-1.5`}>
+      <Link href="/perfil" className={`${base} pl-1.5`} onClick={onNavegar}>
         <span
           aria-hidden="true"
           className="grid size-8 place-items-center rounded-full bg-brand font-display text-sm text-brand-ink"
         >
           {inicial}
         </span>
-        <span className="max-w-[9rem] truncate max-sm:sr-only">{conta.nome}</span>
+        <span className="max-w-[9rem] truncate">{conta.nome}</span>
         <span className="sr-only"> — meu perfil</span>
       </Link>
     );
@@ -50,7 +58,12 @@ export function ContaTopo({ solido }: { solido: boolean }) {
   const volta =
     caminho && !caminho.startsWith("/entrar") && !caminho.startsWith("/cadastrar") ? caminho : "/perfil";
   return (
-    <Link href={`/entrar?volta=${encodeURIComponent(volta)}`} className={base} aria-hidden={conta === undefined}>
+    <Link
+      href={`/entrar?volta=${encodeURIComponent(volta)}`}
+      className={base}
+      aria-hidden={conta === undefined}
+      onClick={onNavegar}
+    >
       <UserRound aria-hidden="true" strokeWidth={1.75} className="size-4" />
       Entrar
     </Link>
