@@ -103,7 +103,7 @@ test("VIT-04 a posição 1 do recorte semeado", async () => {
     assert.equal(vitrine.fileiras[0].filmes[0].id, 969681);
     assert.equal(vitrine.fileiras[1].filmes[0].id, 1232569);
     assert.equal(vitrine.fileiras[2].filmes[0].id, 1560520);
-    assert.equal(vitrine.fileiras[3].filmes[0].id, 1058424);
+    assert.equal(vitrine.fileiras[3].filmes[0].id, 1300968);
   } finally {
     await client.end();
   }

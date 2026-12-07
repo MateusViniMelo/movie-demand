@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { cp, mkdtemp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -16,11 +16,11 @@ const databaseUrl = env
 
 const raiz = new URL("../data/tmdb/", import.meta.url).pathname;
 const ESPERADO = {
-  filmes: 72,
+  filmes: 83,
   generos: 19,
-  colecoes: 16,
-  pessoas: 2563,
-  elenco: 2680,
+  colecoes: 20,
+  pessoas: 3089,
+  elenco: 3250,
   listas: 4,
   lista_filmes: 80,
 };
@@ -229,7 +229,7 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       assert.deepEqual(
         rows.rows.map((row) => [row.lista_slug, row.filme_id]),
         [
-          ["now_playing", 1058424],
+          ["now_playing", 1300968],
           ["popular", 969681],
           ["top_rated", 1560520],
           ["upcoming", 1232569],
@@ -237,7 +237,7 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       );
     });
 
-    await t.test("CAT-28 cada lista vai de 1 a 20 e oito filmes se repetem", async () => {
+    await t.test("CAT-28 cada lista vai de 1 a 20 e onze filmes se repetem", async () => {
       const faixas = await client.query(
         `SELECT lista_slug, COUNT(*)::int AS total, MIN(posicao) AS minima, MAX(posicao) AS maxima
          FROM lista_filmes GROUP BY lista_slug ORDER BY lista_slug`,
@@ -256,14 +256,14 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
            SELECT filme_id FROM lista_filmes GROUP BY filme_id HAVING COUNT(*) > 1
          ) repetidos`,
       );
-      assert.equal(repetidos.rows[0].total, 8);
+      assert.equal(repetidos.rows[0].total, 11);
     });
 
-    await t.test("CAT-29 a segunda execução mantém 72, 2680 e 80", async () => {
+    await t.test("CAT-29 a segunda execução mantém 83, 3250 e 80", async () => {
       await semear(client, raiz);
       const totais = await contagens(client);
-      assert.equal(totais.filmes, 72);
-      assert.equal(totais.elenco, 2680);
+      assert.equal(totais.filmes, 83);
+      assert.equal(totais.elenco, 3250);
       assert.equal(totais.lista_filmes, 80);
     });
 
@@ -281,8 +281,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
             return true;
           });
           const totais = await contagens(client);
-          assert.equal(totais.filmes, 72);
-          assert.equal(totais.elenco, 2680);
+          assert.equal(totais.filmes, 83);
+          assert.equal(totais.elenco, 3250);
           assert.equal(totais.lista_filmes, 80);
         } finally {
           await rm(dir, { recursive: true, force: true });
@@ -307,8 +307,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
           return true;
         });
         const totais = await contagens(client);
-        assert.equal(totais.filmes, 72);
-        assert.equal(totais.elenco, 2680);
+        assert.equal(totais.filmes, 83);
+        assert.equal(totais.elenco, 3250);
         assert.equal(totais.lista_filmes, 80);
       } finally {
         await rm(dir, { recursive: true, force: true });
@@ -332,8 +332,8 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
           return true;
         });
         const totais = await contagens(client);
-        assert.equal(totais.filmes, 72);
-        assert.equal(totais.elenco, 2680);
+        assert.equal(totais.filmes, 83);
+        assert.equal(totais.elenco, 3250);
         assert.equal(totais.lista_filmes, 80);
       } finally {
         await rm(dir, { recursive: true, force: true });
@@ -516,14 +516,14 @@ test("TRL-06 o segundo seed mantém a URL do filme 969681", async () => {
   });
 });
 
-test("TRL-07 setenta e um filmes têm URL do YouTube", async () => {
+test("TRL-07 oitenta e dois filmes têm URL do YouTube", async () => {
   await comCliente(async (client) => {
     await limparCatalogo(client);
     await semear(client, raiz);
     const rows = await client.query(
       "SELECT COUNT(*)::int AS total FROM filmes WHERE starts_with(trailer_url, 'https://www.youtube.com/watch?v=')",
     );
-    assert.equal(rows.rows[0].total, 71);
+    assert.equal(rows.rows[0].total, 82);
     const gravados = await client.query("SELECT id, trailer_url FROM filmes");
     const esperado = urlsDoRecorte(raiz);
     assert.equal(gravados.rows.length, esperado.size);
@@ -539,5 +539,69 @@ test("TRL-08 um filme tem trailer nulo", async () => {
     await semear(client, raiz);
     const rows = await client.query("SELECT COUNT(*)::int AS total FROM filmes WHERE trailer_url IS NULL");
     assert.equal(rows.rows[0].total, 1);
+  });
+});
+
+test("CAT-40 Filmes em Cartaz usa o now_playing atual (20 posições)", async () => {
+  await comCliente(async (client) => {
+    await limparCatalogo(client);
+    await semear(client, raiz);
+    const rows = await client.query(
+      `SELECT filme_id FROM lista_filmes WHERE lista_slug = 'now_playing' ORDER BY posicao`,
+    );
+    assert.equal(rows.rows.length, 20);
+    assert.deepEqual(
+      rows.rows.map((row) => row.filme_id),
+      [
+        1300968, 969681, 1765072, 1538497, 693134, 438631, 1078446, 656908, 1400336, 940009, 1567605,
+        1381071, 791523, 1117898, 1286656, 1244523, 1452168, 891621, 1280738, 1437511,
+      ],
+    );
+    const outras = await client.query(
+      `SELECT lista_slug, filme_id FROM lista_filmes
+       WHERE lista_slug != 'now_playing' AND posicao = 1 ORDER BY lista_slug`,
+    );
+    assert.deepEqual(
+      outras.rows.map((row) => [row.lista_slug, row.filme_id]),
+      [
+        ["popular", 969681],
+        ["top_rated", 1560520],
+        ["upcoming", 1232569],
+      ],
+    );
+  });
+});
+
+test("CAT-41 filme deslocado de Filmes em Cartaz permanece no pool e no banco", async () => {
+  const deslocados = [
+    1058424, 1101412, 1400940, 1423191, 1153576, 1400837, 1187326, 1255833, 1375646, 1248832, 1284046,
+    1204680, 1263337, 299534, 1281331, 1503762, 1283515, 1465063, 1130948, 1380417,
+  ];
+  for (const id of deslocados) {
+    assert.equal(
+      existsSync(path.join(raiz, "filmes", `${id}.json`)),
+      true,
+      `pool filmes/${id}.json ausente`,
+    );
+    assert.equal(
+      existsSync(path.join(raiz, "elenco", `${id}.json`)),
+      true,
+      `elenco/${id}.json ausente`,
+    );
+  }
+  await comCliente(async (client) => {
+    await limparCatalogo(client);
+    await semear(client, raiz);
+    const rows = await client.query(
+      `SELECT id FROM filmes WHERE id = ANY($1::int[]) ORDER BY id`,
+      [deslocados],
+    );
+    assert.equal(rows.rows.length, deslocados.length);
+    const aindaEmCartaz = await client.query(
+      `SELECT COUNT(*)::int AS total FROM lista_filmes
+       WHERE lista_slug = 'now_playing' AND filme_id = ANY($1::int[])`,
+      [deslocados],
+    );
+    assert.equal(aindaEmCartaz.rows[0].total, 0);
   });
 });
