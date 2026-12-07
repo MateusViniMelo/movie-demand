@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+  "belongs_to_collection": {
+    "id": 726871,
+    "name": "Duna: Coleção",
+    "poster_path": "/wSvsy0TwSg6u47CHqEcax194AGk.jpg",
+    "backdrop_path": "/ygVSGv86R0BTOKJIb8RQ1sFxs4q.jpg"
+  },
+  "budget": 165000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": null,
+  "id": 438631,
+  "imdb_id": "tt1160419",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Dune",
+  "overview": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem cuja família toma o controle do planeta deserto Arrakis, também conhecido como Duna. A única fonte da especiaria Melange, a substância mais importante do cosmos, Arrakis se mostra ser um planeta nem um pouco fácil de governar.",
+  "popularity": 61.9578,
+  "poster_path": "/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg",
+  "production_companies": [
+    {
+      "id": 923,
+      "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name": "Legendary Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2021-09-15",
+  "revenue": 410668500,
+  "runtime": 155,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Além do medo, o destino aguarda.",
+  "title": "Duna",
+  "video": false,
+  "vote_average": 7.789,
+  "vote_count": 16149,
+  "trailer_url": "https://www.youtube.com/watch?v=vETzL4y5n-g"
+}

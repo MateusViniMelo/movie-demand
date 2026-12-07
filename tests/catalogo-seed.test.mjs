@@ -16,11 +16,11 @@ const databaseUrl = env
 
 const raiz = new URL("../data/tmdb/", import.meta.url).pathname;
 const ESPERADO = {
-  filmes: 170,
+  filmes: 173,
   generos: 19,
-  colecoes: 39,
-  pessoas: 6709,
-  elenco: 7283,
+  colecoes: 40,
+  pessoas: 6885,
+  elenco: 7477,
   listas: 4,
   lista_filmes: 80,
 };
@@ -229,7 +229,7 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       assert.deepEqual(
         rows.rows.map((row) => [row.lista_slug, row.filme_id]),
         [
-          ["now_playing", 1058424],
+          ["now_playing", 1300968],
           ["popular", 969681],
           ["top_rated", 1560520],
           ["upcoming", 1232569],
@@ -237,7 +237,7 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
       );
     });
 
-    await t.test("CAT-28 cada lista vai de 1 a 20 e oito filmes se repetem", async () => {
+    await t.test("CAT-28 cada lista vai de 1 a 20 e onze filmes se repetem", async () => {
       const faixas = await client.query(
         `SELECT lista_slug, COUNT(*)::int AS total, MIN(posicao) AS minima, MAX(posicao) AS maxima
          FROM lista_filmes GROUP BY lista_slug ORDER BY lista_slug`,
@@ -256,7 +256,7 @@ test("CAT o seed persiste o recorte de data/tmdb", async (t) => {
            SELECT filme_id FROM lista_filmes GROUP BY filme_id HAVING COUNT(*) > 1
          ) repetidos`,
       );
-      assert.equal(repetidos.rows[0].total, 8);
+      assert.equal(repetidos.rows[0].total, 11);
     });
 
     await t.test("CAT-29 a segunda execução mantém filmes, elenco e 80 lista_filmes", async () => {
@@ -581,5 +581,69 @@ test("CAT-36 cada gênero tem seus 10 mais populares no pool e no banco", async 
     for (const id of idsEsperados) {
       assert.equal(noBanco.has(id), true, `filme ${id} do top-10 por gênero ausente do banco`);
     }
+  });
+});
+
+test("CAT-40 Filmes em Cartaz usa o now_playing atual (20 posições)", async () => {
+  await comCliente(async (client) => {
+    await limparCatalogo(client);
+    await semear(client, raiz);
+    const rows = await client.query(
+      `SELECT filme_id FROM lista_filmes WHERE lista_slug = 'now_playing' ORDER BY posicao`,
+    );
+    assert.equal(rows.rows.length, 20);
+    assert.deepEqual(
+      rows.rows.map((row) => row.filme_id),
+      [
+        1300968, 969681, 1765072, 1538497, 693134, 438631, 1078446, 656908, 1400336, 940009, 1567605,
+        1381071, 791523, 1117898, 1286656, 1244523, 1452168, 891621, 1280738, 1437511,
+      ],
+    );
+    const outras = await client.query(
+      `SELECT lista_slug, filme_id FROM lista_filmes
+       WHERE lista_slug != 'now_playing' AND posicao = 1 ORDER BY lista_slug`,
+    );
+    assert.deepEqual(
+      outras.rows.map((row) => [row.lista_slug, row.filme_id]),
+      [
+        ["popular", 969681],
+        ["top_rated", 1560520],
+        ["upcoming", 1232569],
+      ],
+    );
+  });
+});
+
+test("CAT-41 filme deslocado de Filmes em Cartaz permanece no pool e no banco", async () => {
+  const deslocados = [
+    1058424, 1101412, 1400940, 1423191, 1153576, 1400837, 1187326, 1255833, 1375646, 1248832, 1284046,
+    1204680, 1263337, 299534, 1281331, 1503762, 1283515, 1465063, 1130948, 1380417,
+  ];
+  for (const id of deslocados) {
+    assert.equal(
+      existsSync(path.join(raiz, "filmes", `${id}.json`)),
+      true,
+      `pool filmes/${id}.json ausente`,
+    );
+    assert.equal(
+      existsSync(path.join(raiz, "elenco", `${id}.json`)),
+      true,
+      `elenco/${id}.json ausente`,
+    );
+  }
+  await comCliente(async (client) => {
+    await limparCatalogo(client);
+    await semear(client, raiz);
+    const rows = await client.query(
+      `SELECT id FROM filmes WHERE id = ANY($1::int[]) ORDER BY id`,
+      [deslocados],
+    );
+    assert.equal(rows.rows.length, deslocados.length);
+    const aindaEmCartaz = await client.query(
+      `SELECT COUNT(*)::int AS total FROM lista_filmes
+       WHERE lista_slug = 'now_playing' AND filme_id = ANY($1::int[])`,
+      [deslocados],
+    );
+    assert.equal(aindaEmCartaz.rows[0].total, 0);
   });
 });
