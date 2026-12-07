@@ -18,6 +18,21 @@ test("autenticação prefere o read token e cai na api key", () => {
   assert.equal(autenticacaoTmdb({}), null);
 });
 
+test("autenticação aceita aliases provisionados na Vercel", () => {
+  assert.deepEqual(autenticacaoTmdb({ READ_TOKEN_MOVIE: " tok-v ", API_KEY_MOVIE_DB: "k" }), {
+    tipo: "bearer",
+    valor: "tok-v",
+  });
+  assert.deepEqual(autenticacaoTmdb({ API_KEY_MOVIE_DB: "chave-v" }), {
+    tipo: "key",
+    valor: "chave-v",
+  });
+  assert.deepEqual(
+    autenticacaoTmdb({ "READ_TOKEN_MOVIE-DB": "canonico", READ_TOKEN_MOVIE: "alias" }),
+    { tipo: "bearer", valor: "canonico" },
+  );
+});
+
 test("mapearImagensTmdb prioriza backdrops, depois pôsteres, sem duplicar e com teto", () => {
   const imagens = mapearImagensTmdb(
     {
