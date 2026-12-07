@@ -128,7 +128,7 @@ export function CarrosselImagens({
             <SwiperSlide key={imagem.chave ?? imagem.src} tag="li" className="w-full!">
               <button
                 type="button"
-                className="group relative block w-full cursor-zoom-in overflow-hidden rounded-[4px] bg-[#14262b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                className="group relative block w-full cursor-zoom-in overflow-hidden rounded-[4px] bg-stage-elev ring-1 ring-stage-ink/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
                 aria-label={`Ampliar ${imagem.alt}`}
                 onClick={(evento) => abrirAmpliacao(i, evento.currentTarget)}
               >

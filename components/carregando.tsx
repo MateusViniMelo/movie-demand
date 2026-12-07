@@ -68,36 +68,41 @@ export function CarregandoFicha({ rotulo, children }: { rotulo: string; children
       <p className="sr-only" role="status">
         {rotulo}
       </p>
-      <section className="relative min-h-[78vh] overflow-hidden bg-[#0a1518]">
-        <div className="cena-tela cena-tela-still relative h-[min(52vh,32rem)] w-full overflow-hidden">
-          <Contagem />
-          <div
-            className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1518] to-transparent"
-            aria-hidden="true"
-          />
-        </div>
-        <div className="ficha-shell relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-16">
-          <div className="ficha-shell-centro w-full">
-            <div className="dark">{children}</div>
-            <div className="mt-6 flex flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
-              <span
-                aria-hidden="true"
-                className="cena-bloco cena-bloco-still mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 rounded-md sm:mx-0"
-              />
-              <div className="flex w-full max-w-3xl flex-col gap-3 pt-2 sm:w-[min(100%,48rem)]">
-                <span className="cena-bloco cena-bloco-still block h-12 w-[min(24rem,85%)] rounded-[3px] sm:h-14" />
-                <span className="cena-bloco cena-bloco-still block h-4 w-20 rounded-[3px]" />
-                <span className="cena-bloco cena-bloco-still block h-4 w-44 rounded-[3px]" />
-                <div className="flex gap-2 pt-1">
-                  <span className="cena-bloco cena-bloco-still block h-6 w-20 rounded-full" />
-                  <span className="cena-bloco cena-bloco-still block h-6 w-24 rounded-full" />
+      <section className="relative overflow-hidden bg-stage">
+        <div className="ficha-still-zona relative bg-[#0a1518]">
+          <div className="cena-tela cena-tela-still relative h-[min(52vh,32rem)] w-full overflow-hidden">
+            <Contagem />
+            <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-40" aria-hidden="true" />
+          </div>
+          <div className="ficha-shell relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10">
+            <div className="ficha-shell-centro w-full">
+              {children}
+              <div className="mt-6 flex flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
+                <span
+                  aria-hidden="true"
+                  className="cena-bloco cena-bloco-still mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 rounded-md sm:mx-0"
+                />
+                <div className="flex w-full max-w-3xl flex-col gap-3 pt-2 sm:w-[min(100%,48rem)]">
+                  <span className="cena-bloco cena-bloco-still block h-12 w-[min(24rem,85%)] rounded-[3px] sm:h-14" />
+                  <span className="cena-bloco cena-bloco-still block h-4 w-20 rounded-[3px]" />
+                  <span className="cena-bloco cena-bloco-still block h-4 w-44 rounded-[3px]" />
+                  <div className="flex gap-2 pt-1">
+                    <span className="cena-bloco cena-bloco-still block h-6 w-20 rounded-full" />
+                    <span className="cena-bloco cena-bloco-still block h-6 w-24 rounded-full" />
+                  </div>
                 </div>
-                <span className="cena-bloco cena-bloco-still mt-2 block h-4 w-full rounded-[3px]" />
-                <span className="cena-bloco cena-bloco-still block h-4 w-[92%] rounded-[3px]" />
-                <span className="cena-bloco cena-bloco-still block h-4 w-[70%] rounded-[3px]" />
               </div>
             </div>
           </div>
+          <div
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-stage to-transparent"
+            aria-hidden="true"
+          />
+        </div>
+        <div className="ficha-corpo relative z-10 mx-auto w-full max-w-6xl space-y-3 pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pt-8 pb-16">
+          <span className="cena-bloco block h-4 w-full max-w-3xl rounded-[3px]" />
+          <span className="cena-bloco block h-4 w-[92%] max-w-3xl rounded-[3px]" />
+          <span className="cena-bloco block h-4 w-[70%] max-w-3xl rounded-[3px]" />
         </div>
       </section>
     </div>
