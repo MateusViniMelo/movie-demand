@@ -1,0 +1,78 @@
+{
+  "adult": false,
+  "backdrop_path": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+  "belongs_to_collection": null,
+  "budget": 22000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    },
+    {
+      "id": 10752,
+      "name": "Guerra"
+    }
+  ],
+  "homepage": "https://www.universalpictures.com/movies/schindlers-list",
+  "id": 424,
+  "imdb_id": "tt0108052",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Schindler's List",
+  "overview": "O alemão Oskar Schindler viu na mão de obra judia uma solução barata e viável para lucrar com negócios durante a guerra. Com sua forte influência dentro do partido nazista, foi fácil conseguir as autorizações e abrir uma fábrica. O que poderia parecer uma atitude de um homem não muito bondoso, transformou-se em um dos maiores casos de amor à vida da História, pois este alemão abdicou de toda sua fortuna para salvar a vida de mais de mil judeus em plena luta contra o extermínio alemão.",
+  "popularity": 37.7033,
+  "poster_path": "/lfJAj9OGsiSsbFxouRkGKqibHxf.jpg",
+  "production_companies": [
+    {
+      "id": 56,
+      "logo_path": "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name": "Amblin Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "1993-12-15",
+  "revenue": 321365567,
+  "runtime": 195,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Polish",
+      "iso_639_1": "pl",
+      "name": "Polski"
+    },
+    {
+      "english_name": "Hebrew",
+      "iso_639_1": "he",
+      "name": "עִבְרִית"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A lista... é vida.",
+  "title": "A Lista de Schindler",
+  "video": false,
+  "vote_average": 8.57,
+  "vote_count": 18112,
+  "trailer_url": "https://www.youtube.com/watch?v=RQfPCRUz6lw"
+}

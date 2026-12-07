@@ -1,0 +1,95 @@
+{
+  "adult": false,
+  "backdrop_path": "/zrGI2Lm89fgR5ntysKLmEPgNrdV.jpg",
+  "belongs_to_collection": null,
+  "budget": 40000000,
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mistério"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://verityfilme.com.br/home/",
+  "id": 1283515,
+  "imdb_id": "tt32261958",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Verity",
+  "overview": "A escritora Lowen Ashleigh está à beira da falência quando aceita a oportunidade de sua vida: completar os livros restantes de uma série de sucesso que Verity Crawford, autora de thrillers best-sellers, não consegue terminar após um acidente misterioso. Ao chegar à luxuosa propriedade dos Crawford, Ashleigh percebe gradualmente que as coisas não são exatamente o que parecem.",
+  "popularity": 67.0629,
+  "poster_path": "/qVPzpR4cwO3SNvB4IF4MJRhDXZB.jpg",
+  "production_companies": [
+    {
+      "id": 121708,
+      "logo_path": "/vcryivUnATVk0rpr1TMYSulGt26.png",
+      "name": "Eat the Cat",
+      "origin_country": "US"
+    },
+    {
+      "id": 112037,
+      "logo_path": "/tEjXfABMQ01K1T6YQienJMe0QRH.png",
+      "name": "Semi-Formal Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 176196,
+      "logo_path": null,
+      "name": "Somewhere Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 168415,
+      "logo_path": "/e4qwqDDcRj93DdglUK1MbdEofqy.png",
+      "name": "Shiny Penny Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 241073,
+      "logo_path": null,
+      "name": "Heartbones Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 210099,
+      "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+      "name": "Amazon MGM Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 6831,
+      "logo_path": "/fWSI4EjIDEEzCNJC8OTPX9Pdbxv.png",
+      "name": "Big Indie Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-30",
+  "revenue": 161987040,
+  "runtime": 117,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Não há luz para onde estamos indo.",
+  "title": "Verity",
+  "video": false,
+  "vote_average": 6.4,
+  "vote_count": 263,
+  "trailer_url": "https://www.youtube.com/watch?v=NTiqVJ8vVQM"
+}

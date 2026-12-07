@@ -1,0 +1,99 @@
+{
+  "adult": false,
+  "backdrop_path": "/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    }
+  ],
+  "homepage": "https://www.paramountpictures.com.br/filmes/as-aventuras-de-tadeo-4",
+  "id": 1187326,
+  "imdb_id": "tt36164852",
+  "origin_country": [
+    "ES"
+  ],
+  "original_language": "es",
+  "original_title": "Tadeo Jones y La Lámpara Maravillosa",
+  "overview": "Tadeo, sua namorada Sara e seus amigos Múmia, Jeff e Belzoni embarcam em uma aventura depois que ele acidentalmente desencadeia um feitiço antigo.",
+  "popularity": 95.3924,
+  "poster_path": "/sczKkd1Sw7kXU7ZvEUA3C3nFuhE.jpg",
+  "production_companies": [
+    {
+      "id": 21632,
+      "logo_path": "/gEto1Q487D4JPriz2qVfkkvyqjy.png",
+      "name": "Mediaset España",
+      "origin_country": "ES"
+    },
+    {
+      "id": 2875,
+      "logo_path": "/3fNapBvM3EHlyL9TxdP5qEOUNeN.png",
+      "name": "Ikiru Films",
+      "origin_country": "ES"
+    },
+    {
+      "id": 152417,
+      "logo_path": null,
+      "name": "Anangu Grup",
+      "origin_country": "ES"
+    },
+    {
+      "id": 104632,
+      "logo_path": "/gxKYWKH1s5fYJogAorKdG1DZTvr.png",
+      "name": "Lightbox Animation Studios",
+      "origin_country": "ES"
+    },
+    {
+      "id": 2674,
+      "logo_path": "/bkgwJWvqqLuzsXV2Qv3Mg3wfcNZ.png",
+      "name": "Telecinco Cinema",
+      "origin_country": "ES"
+    },
+    {
+      "id": 302458,
+      "logo_path": null,
+      "name": "Tadeo Films",
+      "origin_country": "ES"
+    },
+    {
+      "id": 67412,
+      "logo_path": "/vgVqq5hunVs8GN5Je9d9rG7Q2NU.png",
+      "name": "Movistar Plus",
+      "origin_country": "ES"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    }
+  ],
+  "release_date": "2026-08-26",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "As Aventuras de Tadeo e a Lâmpada Mágica",
+  "video": false,
+  "vote_average": 8.1,
+  "vote_count": 70,
+  "trailer_url": "https://www.youtube.com/watch?v=X87R3e54M9w"
+}

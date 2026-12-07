@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "backdrop_path": "/75MLVCmQ4QougShkx3OlUbJbuSK.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 10752,
+      "name": "Guerra"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 1657630,
+  "imdb_id": "tt39120306",
+  "origin_country": [
+    "CO"
+  ],
+  "original_language": "es",
+  "original_title": "El despertar",
+  "overview": "",
+  "popularity": 128.2267,
+  "poster_path": "/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg",
+  "production_companies": [
+    {
+      "id": 118433,
+      "logo_path": "/c96O8pak5zMJMLcFuwAX7tVt0g2.png",
+      "name": "Rhayuela Films",
+      "origin_country": "CO"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "CO",
+      "name": "Colombia"
+    }
+  ],
+  "release_date": "2026-10-29",
+  "revenue": 0,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    },
+    {
+      "english_name": "Urdu",
+      "iso_639_1": "ur",
+      "name": "اردو"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "El despertar",
+  "video": false,
+  "vote_average": 7,
+  "vote_count": 5,
+  "trailer_url": "https://www.youtube.com/watch?v=hj6Cer6bJUI"
+}

@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "backdrop_path": "/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 1397485,
+  "imdb_id": "tt32432654",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Girls Like Girls",
+  "overview": "Coley, 17, da zona rural de Oregon, navega pela intimidade após a morte de sua mãe. Conhecer Sonya desperta novos sentimentos, mas a dúvida atrapalha a conexão deles. Sonya, não familiarizada com namoros com garotas, está incerta. Eles aprendem a abraçar as emoções.",
+  "popularity": 12.5309,
+  "poster_path": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
+  "production_companies": [
+    {
+      "id": 2527,
+      "logo_path": "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+      "name": "Marc Platt Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 125401,
+      "logo_path": "/dMEisJ0hVKRiwqfpPq7ALu1Cy9e.png",
+      "name": "BuzzFeed Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 139492,
+      "logo_path": "/h0mdxIapmlpreNlejW89hSoqXBE.png",
+      "name": "CR8IV DNA",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "2026-06-18",
+  "revenue": 1913765,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "O amor começa quando você deixa ele entrar.",
+  "title": "Girls Like Girls: Uma História de Amor Entre Garotas",
+  "video": false,
+  "vote_average": 7.399,
+  "vote_count": 84,
+  "trailer_url": "https://www.youtube.com/watch?v=u7QapNHaaUg"
+}

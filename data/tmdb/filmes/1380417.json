@@ -1,0 +1,159 @@
+{
+  "adult": false,
+  "backdrop_path": "/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+  "belongs_to_collection": null,
+  "budget": 30000000,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://www.diamondfilms.com.br/filmes/no-limite-da-justica",
+  "id": 1380417,
+  "imdb_id": "tt34379051",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "By Any Means",
+  "overview": "Um jovem agente negro do FBI é convocado para encontrar os culpados pela morte do ativista Vernon Dahmer. Para isso, ele precisa trabalhar ao lado de Gregory Scarpa, um dos assassinos mais notórios da máfia e acostumado a lidar com problemas usando violência e métodos questionáveis.",
+  "popularity": 52.7187,
+  "poster_path": "/3tQCQgJii07tbDDrd9DCEZRJEK2.jpg",
+  "production_companies": [
+    {
+      "id": 106754,
+      "logo_path": "/1H4YyGx74OTzPtPIcuF3iAEjzz6.png",
+      "name": "Hammerstone Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 3528,
+      "logo_path": "/cCzCClIzIh81Fa79hpW5nXoUsHK.png",
+      "name": "Thunder Road",
+      "origin_country": "US"
+    },
+    {
+      "id": 158453,
+      "logo_path": null,
+      "name": "Freedom Principle",
+      "origin_country": "US"
+    },
+    {
+      "id": 169668,
+      "logo_path": "/iGEtQO0W5H2PAgqjL0yubcbSgr4.png",
+      "name": "Municipal Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 220749,
+      "logo_path": null,
+      "name": "North.Five.Six.",
+      "origin_country": "US"
+    },
+    {
+      "id": 274643,
+      "logo_path": null,
+      "name": "Script 2 Screen",
+      "origin_country": "US"
+    },
+    {
+      "id": 125231,
+      "logo_path": "/snGfhwT46aqKWhP8izedkL48aZY.png",
+      "name": "Wonder Street",
+      "origin_country": "US"
+    },
+    {
+      "id": 96310,
+      "logo_path": "/tBxSNuzARadiaBpIJ3qmdPG5BCz.png",
+      "name": "LB Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 52738,
+      "logo_path": null,
+      "name": "Jeff Rice Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 307380,
+      "logo_path": "/5lGBronz7VwFDEZS7KPlavOOz9W.png",
+      "name": "Siena Film Foundation",
+      "origin_country": "US"
+    },
+    {
+      "id": 307381,
+      "logo_path": null,
+      "name": "Harbor Fund",
+      "origin_country": "US"
+    },
+    {
+      "id": 278364,
+      "logo_path": null,
+      "name": "Ballpoint Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 249889,
+      "logo_path": "/xnpCKW4QJnWMDEBo2c5mSoGhbjr.png",
+      "name": "Fieldhouse Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 209819,
+      "logo_path": "/lvqsgXsWHX4r5jBOuvbNCpZCnBf.png",
+      "name": "Bright White Light",
+      "origin_country": "GB"
+    },
+    {
+      "id": 309655,
+      "logo_path": "/9IYQkwgJlOzBiWANI6krDsE3QvR.png",
+      "name": "International Media Funds Management",
+      "origin_country": "AU"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-09-02",
+  "revenue": 16731497,
+  "runtime": 106,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "No Limite da Justiça",
+  "video": false,
+  "vote_average": 6.538,
+  "vote_count": 78,
+  "trailer_url": "https://www.youtube.com/watch?v=CWGz1HvXnnE"
+}

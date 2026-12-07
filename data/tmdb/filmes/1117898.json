@@ -1,0 +1,99 @@
+{
+  "adult": false,
+  "backdrop_path": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    }
+  ],
+  "homepage": "https://www.ogatoladacartolafilme.com.br/",
+  "id": 1117898,
+  "imdb_id": "tt2321555",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Cat in the Hat",
+  "overview": "Um gato tenta animar dois irmãos que estão com problemas para se adaptar à sua nova cidade.",
+  "popularity": 16.7328,
+  "poster_path": "/mUUH6eXzetHFEi5KD2s0RfEB7f1.jpg",
+  "production_companies": [
+    {
+      "id": 31922,
+      "logo_path": "/omWPoru2LNayUOBqjMBLP9KrFrP.png",
+      "name": "DNEG",
+      "origin_country": "GB"
+    },
+    {
+      "id": 180651,
+      "logo_path": "/qYmXnLachOZkLaVn6UTaMDUpHey.png",
+      "name": "Dr. Seuss Enterprises",
+      "origin_country": "US"
+    },
+    {
+      "id": 257419,
+      "logo_path": "/1zFocMJY511uHdoHgIIkdA0l5JN.png",
+      "name": "Warner Bros. Pictures Animation",
+      "origin_country": "US"
+    },
+    {
+      "id": 173279,
+      "logo_path": null,
+      "name": "A Stern Talking To",
+      "origin_country": "US"
+    },
+    {
+      "id": 216687,
+      "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name": "Domain Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-11-04",
+  "revenue": 0,
+  "runtime": 114,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "As coisas estão saindo de controle",
+  "title": "O Gatola da Cartola",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=ssLC_FSgUNA"
+}

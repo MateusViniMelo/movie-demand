@@ -1,0 +1,90 @@
+{
+  "adult": false,
+  "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://www.parisfilmes.com.br/boiuna-terror-no-amazonas/",
+  "id": 1244523,
+  "imdb_id": "tt10377864",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Beware Boiúna",
+  "overview": "Um grupo de jovens médicos embarca em missão humanitária na Amazônia, cada um com seus próprios interesses ocultos. No entanto, nem todos recebem bem a chegada do grupo, e a visita deles desperta um predador ancestral: a Boiúna. A criatura mítica retorna para defender seu território. Em meio à selva densa, trava-se uma luta pela sobrevivência, e as fronteiras entre caçador e presa, herói e vilão, tornam-se cada vez mais tênues.",
+  "popularity": 48.2111,
+  "poster_path": "/df3C1KlcsHX6wzFk6IuRT4LNiUQ.jpg",
+  "production_companies": [
+    {
+      "id": 47,
+      "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+      "name": "Constantin Film",
+      "origin_country": "DE"
+    },
+    {
+      "id": 124233,
+      "logo_path": null,
+      "name": "JB Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 128081,
+      "logo_path": "/c7e41WNx0l9UWKwTEHmFxVwNtCd.png",
+      "name": "Jaguar Bite",
+      "origin_country": "CO"
+    },
+    {
+      "id": 220749,
+      "logo_path": null,
+      "name": "North.Five.Six.",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "CO",
+      "name": "Colombia"
+    }
+  ],
+  "release_date": "2026-10-01",
+  "revenue": 0,
+  "runtime": 103,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Boiúna : Terror no Amazonas",
+  "video": false,
+  "vote_average": 6.3,
+  "vote_count": 11,
+  "trailer_url": "https://www.youtube.com/watch?v=4Wb9gDQON1w"
+}

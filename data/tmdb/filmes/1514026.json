@@ -1,0 +1,90 @@
+{
+  "adult": false,
+  "backdrop_path": "/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+  "belongs_to_collection": null,
+  "budget": 3000000,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "Https://www.mgm.com",
+  "id": 1514026,
+  "imdb_id": "tt37281055",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Buddy",
+  "overview": "Lembra de BUDDY, o unicórnio laranja vibrante e estrela daquele clássico programa de televisão infantil que levava alegria e lições de vida para a sala de estar? Dentro do mundo colorido de It's Buddy!, um grupo de crianças passa os dias cantando, dançando e ajudando Buddy a espalhar felicidade. Mas, quando uma das crianças se recusa a participar da brincadeira, Buddy não fica nada satisfeito, e rachaduras começam a surgir nesse mundo aparentemente perfeito.",
+  "popularity": 189.7429,
+  "poster_path": "/29QY0eScq4chCvZNBx3BIxNdbml.jpg",
+  "production_companies": [
+    {
+      "id": 18609,
+      "logo_path": "/pxtYCfl1DWzvizqZcYwE4NefOOF.png",
+      "name": "BoulderLight Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 28286,
+      "logo_path": "/m4zzuwJbTrqw5qZHoXpySkC87jE.png",
+      "name": "Low Spark Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 188458,
+      "logo_path": "/limNPrYGEOyKb4kjcZKdIk6K0Sh.png",
+      "name": "SIPUR",
+      "origin_country": "IL"
+    },
+    {
+      "id": 312527,
+      "logo_path": null,
+      "name": "Substance",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "IL",
+      "name": "Israel"
+    }
+  ],
+  "release_date": "2026-08-27",
+  "revenue": 26848371,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Buddy",
+  "video": false,
+  "vote_average": 7.036,
+  "vote_count": 192,
+  "trailer_url": "https://www.youtube.com/watch?v=Pc9MbCNYn3k"
+}

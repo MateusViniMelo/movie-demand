@@ -1,0 +1,69 @@
+{
+  "adult": false,
+  "backdrop_path": "/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": "https://tv.apple.com/br/movie/umc.cmc.31qa8j1tn2cnpyk3fx43w928d",
+  "id": 1148365,
+  "imdb_id": "tt28498219",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Matchbox the Movie",
+  "overview": "Quando um grupo de antigos amigos de infância se reencontra, o encontro toma um rumo inesperado ao se depararem com uma perigosa trama internacional e precisarem salvar o mundo.",
+  "popularity": 180.9037,
+  "poster_path": "/hgPJA0NTmXYpPA3cgh4ZrI1PubL.jpg",
+  "production_companies": [
+    {
+      "id": 168848,
+      "logo_path": "/omEguKifcJixMvKWq85sUp4lFdT.png",
+      "name": "Mattel Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 82819,
+      "logo_path": "/gXfFl9pRPaoaq14jybEn1pHeldr.png",
+      "name": "Skydance Media",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-05",
+  "revenue": 0,
+  "runtime": 127,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Salve o mundo, traga seus amigos.",
+  "title": "Matchbox - O Filme",
+  "video": false,
+  "vote_average": 7.705,
+  "vote_count": 525,
+  "trailer_url": "https://www.youtube.com/watch?v=ayRffYn4SQE"
+}

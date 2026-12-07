@@ -1,0 +1,87 @@
+{
+  "adult": false,
+  "backdrop_path": "/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+  "belongs_to_collection": null,
+  "budget": 15000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://diamondfilms.com.br/filmes/protocolo-de-exterminio",
+  "id": 1284046,
+  "imdb_id": "tt32268691",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Onslaught",
+  "overview": "Uma sniper precisa lutar sozinha contra um esquadrão de soldados geneticamente modificados no meio do deserto para salvar sua filha pequena.",
+  "popularity": 87.4191,
+  "poster_path": "/S8yJg9VlcDRB55CFIBAF7V2lZ3.jpg",
+  "production_companies": [
+    {
+      "id": 41077,
+      "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+      "name": "A24",
+      "origin_country": "US"
+    },
+    {
+      "id": 172841,
+      "logo_path": "/MKTZVUIIWMjwpF58tGtAx8UXFs.png",
+      "name": "Ryder Picture Company",
+      "origin_country": "US"
+    },
+    {
+      "id": 180839,
+      "logo_path": "/v2A9SsZdaWpmZdXPf3I7Ajxn1Pc.png",
+      "name": "Lyrical Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 227881,
+      "logo_path": null,
+      "name": "Breakaway Civilization",
+      "origin_country": "US"
+    },
+    {
+      "id": 178359,
+      "logo_path": "/8Vir3jz2OMrcLFdcpRAg6LQixJp.png",
+      "name": "828 Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-02",
+  "revenue": 3426239,
+  "runtime": 92,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Lenda do UFC e supersoldado nas telonas!",
+  "title": "Protocolo de Extermínio",
+  "video": false,
+  "vote_average": 5.588,
+  "vote_count": 131,
+  "trailer_url": "https://www.youtube.com/watch?v=yCrHVd7B4PA"
+}

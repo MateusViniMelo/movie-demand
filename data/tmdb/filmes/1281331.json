@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "backdrop_path": "/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
+  "belongs_to_collection": {
+    "id": 1504252,
+    "name": "The Social Network Collection",
+    "poster_path": "/lXC6IHqYrLSTFb4Qbe3Q0rbT4Oi.jpg",
+    "backdrop_path": "/g9e2jiYtwUoyQuF0bxsLJYu8Rww.jpg"
+  },
+  "budget": 30000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://thesocialreckoning.movie",
+  "id": 1281331,
+  "imdb_id": "tt37510326",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Social Reckoning",
+  "overview": "Frances Haugen, uma jovem engenheira do Facebook, conta com a ajuda de Jeff Horwitz, repórter do Wall Street Journal, para revelar os segredos mais bem guardados da rede social.",
+  "popularity": 70.9077,
+  "poster_path": "/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg",
+  "production_companies": [
+    {
+      "id": 5,
+      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name": "Columbia Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 1088,
+      "logo_path": "/9WOE5AQUXbOtLU6GTwfjS8OMF0v.png",
+      "name": "Alcon Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 22213,
+      "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+      "name": "TSG Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-07",
+  "revenue": 16871831,
+  "runtime": 113,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A fase de fazer amigos já passou.",
+  "title": "O Outro Lado das Redes",
+  "video": false,
+  "vote_average": 7,
+  "vote_count": 130,
+  "trailer_url": "https://www.youtube.com/watch?v=ndgIT_-shpg"
+}

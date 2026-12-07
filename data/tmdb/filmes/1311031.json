@@ -1,0 +1,80 @@
+{
+  "adult": false,
+  "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+  "belongs_to_collection": {
+    "id": 925155,
+    "name": "Demon Slayer: Coleção",
+    "poster_path": "/3exjjYTseefny9nYjSbkIblZZdK.jpg",
+    "backdrop_path": "/zOPOA1bKO4C8KmtJyNhsTSqyt1B.jpg"
+  },
+  "budget": 20000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "",
+  "id": 1311031,
+  "imdb_id": "tt32820897",
+  "origin_country": [
+    "JP"
+  ],
+  "original_language": "ja",
+  "original_title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+  "overview": "Enquanto os membros dos caçadores e os Hashira participavam de um rigoroso programa de fortalecimento coletivo, conhecido como Treinamento dos Hashira, em preparação para a batalha final contra os demônios, Muzan Kibutsuji aparece na Mansão Ubuyashiki. Com a vida do líder da organização em risco, Tanjiro e os Hashira correm até o quartel-general, mas acabam sendo lançados, pelas mãos de Muzan, em uma queda profunda rumo a um espaço misterioso para um confronto final, o Castelo Infinito.",
+  "popularity": 44.6699,
+  "poster_path": "/41XdjOXGQoH0HTDNqEfwKGvGgwm.jpg",
+  "production_companies": [
+    {
+      "id": 5887,
+      "logo_path": "/m6FEqz8rQECnmfjEwjNhNAlmhCJ.png",
+      "name": "ufotable",
+      "origin_country": "JP"
+    },
+    {
+      "id": 2883,
+      "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+      "name": "Aniplex",
+      "origin_country": "JP"
+    },
+    {
+      "id": 2918,
+      "logo_path": "/gyEWUBWwqrm3H5T2hkERD9LxpOq.png",
+      "name": "Shueisha",
+      "origin_country": "JP"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "JP",
+      "name": "Japan"
+    }
+  ],
+  "release_date": "2025-07-18",
+  "revenue": 793594078,
+  "runtime": 155,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Começa uma guerra em grande escala.",
+  "title": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
+  "video": false,
+  "vote_average": 8.8,
+  "vote_count": 2350,
+  "trailer_url": "https://www.youtube.com/watch?v=3UiP4GwWNv0"
+}

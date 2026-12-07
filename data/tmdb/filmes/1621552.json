@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "backdrop_path": "/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 1621552,
+  "imdb_id": "tt39390497",
+  "origin_country": [
+    "MX"
+  ],
+  "original_language": "es",
+  "original_title": "La captura",
+  "overview": "Dois policiais mexicanos precisam sobreviver às últimas horas de seu turno após cruzarem o caminho de um chefe de cartel implacável.",
+  "popularity": 34.3357,
+  "poster_path": "/z1BazG57E5JaNbxQ5kpXt8h8whv.jpg",
+  "production_companies": [
+    {
+      "id": 84651,
+      "logo_path": "/o7gUREdtNzQ3Alrck13tlvcNKvv.png",
+      "name": "Draco Films",
+      "origin_country": "MX"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "MX",
+      "name": "Mexico"
+    }
+  ],
+  "release_date": "2026-08-21",
+  "revenue": 0,
+  "runtime": 91,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "A Captura",
+  "video": false,
+  "vote_average": 8.79,
+  "vote_count": 967,
+  "trailer_url": "https://www.youtube.com/watch?v=AooER0ClYtM"
+}

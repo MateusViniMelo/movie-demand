@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "backdrop_path": "/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
+  "belongs_to_collection": null,
+  "budget": 500000,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 9648,
+      "name": "Mistério"
+    }
+  ],
+  "homepage": "https://a2filmes.com.br/details/2529",
+  "id": 1232569,
+  "imdb_id": "tt30887701",
+  "origin_country": [
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Pinocchio: Unstrung",
+  "overview": "O boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência original, sua jornada para se tornar um menino de verdade é marcada por violência e vingança. À medida que Pinóquio persegue brutalmente aqueles que cruzam seu caminho, antigos laços familiares são distorcidos em horrores impensáveis.",
+  "popularity": 163.7762,
+  "poster_path": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+  "production_companies": [
+    {
+      "id": 155744,
+      "logo_path": "/qwVw2UPwBOQZkhOb3LyHgID5xKQ.png",
+      "name": "Jagged Edge Productions",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-07-22",
+  "revenue": 822910,
+  "runtime": 81,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Ukrainian",
+      "iso_639_1": "uk",
+      "name": "Український"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Pinóquio: Maldição de Madeira",
+  "video": false,
+  "vote_average": 6.486,
+  "vote_count": 147,
+  "trailer_url": "https://www.youtube.com/watch?v=Xt3zQ8v2pzk"
+}

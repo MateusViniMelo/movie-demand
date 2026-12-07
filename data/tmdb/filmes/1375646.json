@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+  "belongs_to_collection": null,
+  "budget": 12000000,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    }
+  ],
+  "homepage": "https://www.parisfilmes.com.br/zona-zero/",
+  "id": 1375646,
+  "imdb_id": "tt34385135",
+  "origin_country": [
+    "KR"
+  ],
+  "original_language": "ko",
+  "original_title": "군체",
+  "overview": "De repente, um vírus que sofre mutações rápidas é liberado em uma conferência de biologia, forçando o isolamento imediato do local. A contaminação se espalha rapidamente, e os infectados não apenas atacam, eles evoluem de formas imprevisíveis e cada vez mais perigosas. Presos nesse confinamento, um grupo de sobreviventes precisa lutar pela própria vida enquanto, a cada minuto, as regras do jogo mudam.",
+  "popularity": 89.3123,
+  "poster_path": "/5tQ8kDNk00HPuVb43pZH1BmcNWQ.jpg",
+  "production_companies": [
+    {
+      "id": 218768,
+      "logo_path": "/elTqEtADDWEXpvwvpK6n0d3GiXo.png",
+      "name": "Wow Point",
+      "origin_country": "KR"
+    },
+    {
+      "id": 246330,
+      "logo_path": "/qpCXngTuN5OQmYV4JaWLmJA6sfA.png",
+      "name": "Smilegate Entertainment",
+      "origin_country": "KR"
+    },
+    {
+      "id": 243139,
+      "logo_path": null,
+      "name": "Midnight Studio",
+      "origin_country": "KR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "KR",
+      "name": "South Korea"
+    }
+  ],
+  "release_date": "2026-05-21",
+  "revenue": 53128238,
+  "runtime": 122,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Korean",
+      "iso_639_1": "ko",
+      "name": "한국어/조선말"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Testemunhe o nascimento de uma nova espécie.",
+  "title": "Zona Zero",
+  "video": false,
+  "vote_average": 8.201,
+  "vote_count": 1401,
+  "trailer_url": "https://www.youtube.com/watch?v=uL42Iro_7oc"
+}
