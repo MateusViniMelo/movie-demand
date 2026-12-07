@@ -45,6 +45,14 @@ npx prisma migrate dev
 npm run db:seed
 ```
 
+Conta autenticável só para testes locais (manual; fora do `db:seed` e do deploy):
+
+```bash
+npm run db:seed:usuario
+```
+
+E-mail `cine@test.com`, senha `cine12345` (ou `SENHA_DEBUG`). O script recusa Vercel e `NODE_ENV=production`. Para favoritos, Descobrir e matches de demonstração: `npm run db:seed:debug`.
+
 5. Inicie a aplicação:
 
 ```bash

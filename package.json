@@ -13,6 +13,7 @@
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
     "db:seed": "prisma db seed",
+    "db:seed:usuario": "node prisma/seed-usuario.mjs",
     "db:seed:pessoas": "node prisma/seed-pessoas.mjs",
     "db:seed:debug": "node prisma/seed-debug.mjs",
     "cache:limpar": "docker compose exec redis redis-cli FLUSHDB",
