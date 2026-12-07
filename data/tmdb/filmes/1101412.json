@@ -1,0 +1,83 @@
+{
+  "adult": false,
+  "backdrop_path": "/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+  "belongs_to_collection": {
+    "id": 1102372,
+    "name": "A Queda: Coleção",
+    "poster_path": "/jgccDcJCq963VhKUbzoV2Oxhirk.jpg",
+    "backdrop_path": "/irpXNMKEdYZLQAZDmKeicXdUHMG.jpg"
+  },
+  "budget": 3000000,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://www.parisfilmes.com.br/a-queda-2-no-limite/",
+  "id": 1101412,
+  "imdb_id": "tt31192372",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Fall 2: Deadpoint",
+  "overview": "De luto pela morte de sua irmã Shiloh, Jax Hunter cria um laço com Luce, a amiga corajosa de Shiloh. Juntas, elas enfrentam a perigosa passarela suspensa do Monte Kwan, na Tailândia. Quando um deslizamento de rochas as deixa presas em uma estreita prancha a mais de 3.000 metros de altitude, Jax precisa enfrentar seus medos para sobreviver.",
+  "popularity": 286.5341,
+  "poster_path": "/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg",
+  "production_companies": [
+    {
+      "id": 155758,
+      "logo_path": "/iZi0zd9ijrcWR9zlEUUthG8d600.png",
+      "name": "Tea Shop Productions",
+      "origin_country": "GB"
+    },
+    {
+      "id": 154063,
+      "logo_path": "/r4anaxYa8OL5KaUbU35VkrIe88L.png",
+      "name": "Capstone Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 61975,
+      "logo_path": null,
+      "name": "Flawless Production",
+      "origin_country": "GB"
+    },
+    {
+      "id": 303075,
+      "logo_path": null,
+      "name": "Cousin Jones",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-01",
+  "revenue": 9256541,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Não olhe para baixo.",
+  "title": "A Queda 2: No Limite",
+  "video": false,
+  "vote_average": 7.301,
+  "vote_count": 679,
+  "trailer_url": "https://www.youtube.com/watch?v=x_q2-lmkTio"
+}

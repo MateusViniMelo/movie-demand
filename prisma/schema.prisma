@@ -144,7 +144,7 @@ model Sessao {
   @@map("sessoes")
 }
 
-/// Sem chave estrangeira para filmes: o seed apaga e regrava o catálogo a cada deploy.
+/// Sem chave estrangeira para filmes: o seed é aditivo e não remove títulos do catálogo.
 model Favorito {
   usuarioId String   @map("usuario_id") @db.Uuid
   filmeId   Int      @map("filme_id")

@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "backdrop_path": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    }
+  ],
+  "homepage": null,
+  "id": 1594516,
+  "imdb_id": "tt39126701",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Holiday Ever After: A Disney World Wish Come True",
+  "overview": "Após um encontro às cegas desastroso, Lindsey e Philip acabam se encontrando inesperadamente no Walt Disney World Resort, onde um desejo de Natal os leva do \"jamais\" ao \"felizes para sempre\".",
+  "popularity": 23.3374,
+  "poster_path": "/82mJFoloEZ8XIx7ksx0IN4Fg8dx.jpg",
+  "production_companies": [
+    {
+      "id": 53015,
+      "logo_path": "/tWxubAjwO1QtLLWdnUR1bjS1vvf.png",
+      "name": "Hallmark Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 20193,
+      "logo_path": "/oz1p4QkoNONJZ3JT6BF6Jj4Nw2l.png",
+      "name": "The Walt Disney Company",
+      "origin_country": "US"
+    },
+    {
+      "id": 320988,
+      "logo_path": null,
+      "name": "EJB Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 52698,
+      "logo_path": null,
+      "name": "Revel Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-28",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Um Desejo de Natal em Walt Disney World",
+  "video": false,
+  "vote_average": 7.389,
+  "vote_count": 45,
+  "trailer_url": "https://www.youtube.com/watch?v=WZmH1-hTKM4"
+}

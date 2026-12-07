@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": null,
+  "id": 1741617,
+  "imdb_id": "tt41927454",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Hansel & Gretel's Halloween",
+  "overview": "",
+  "popularity": 117.2765,
+  "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+  "production_companies": [
+    {
+      "id": 122637,
+      "logo_path": null,
+      "name": "Devilworks",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2026-08-01",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Hansel & Gretel's Halloween",
+  "video": false,
+  "vote_average": 6.591,
+  "vote_count": 11,
+  "trailer_url": "https://www.youtube.com/watch?v=ix27wcPrFw4"
+}

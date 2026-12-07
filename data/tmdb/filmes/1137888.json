@@ -1,0 +1,73 @@
+{
+  "adult": false,
+  "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU",
+  "id": 1137888,
+  "imdb_id": "tt16995302",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Man with the Bag",
+  "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
+  "popularity": 187.8778,
+  "poster_path": "/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+  "production_companies": [
+    {
+      "id": 159314,
+      "logo_path": null,
+      "name": "Grey Matter Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 210099,
+      "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+      "name": "Amazon MGM Studios",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 0,
+  "runtime": 114,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Malcriado, esse é o bonzinho.",
+  "title": "Missão Resgate de Natal",
+  "video": false,
+  "vote_average": 6.525,
+  "vote_count": 198,
+  "trailer_url": "https://www.youtube.com/watch?v=ueMeGOgZUiU"
+}

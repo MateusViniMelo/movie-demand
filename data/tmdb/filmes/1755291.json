@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "backdrop_path": "/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+  "belongs_to_collection": null,
+  "budget": 750000,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    }
+  ],
+  "homepage": "https://www.vitrinefilmes.com.br/pt/movie/naza",
+  "id": 1755291,
+  "imdb_id": "tt44766123",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "NAZA",
+  "overview": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+  "popularity": 6.388,
+  "poster_path": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+  "production_companies": [
+    {
+      "id": 87763,
+      "logo_path": "/Ah77uoGeiXGkaUpghqcZWfdSejy.png",
+      "name": "The Guardian",
+      "origin_country": "GB"
+    },
+    {
+      "id": 27543,
+      "logo_path": "/viNRcZsB71muhHNSeBHR136nWMe.png",
+      "name": "JW Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 299502,
+      "logo_path": "/lxBCyR9ec2SEPs4Gdy3f2bMeBSa.png",
+      "name": "Placeholder Films",
+      "origin_country": "GB"
+    },
+    {
+      "id": 308503,
+      "logo_path": null,
+      "name": "Unseen Hand",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-09-25",
+  "revenue": 14966053,
+  "runtime": 117,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Hebrew",
+      "iso_639_1": "he",
+      "name": "עברית"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "NAZA",
+  "video": false,
+  "vote_average": 7.969,
+  "vote_count": 163,
+  "trailer_url": "https://www.youtube.com/watch?v=s0qw2ZVrpGg"
+}

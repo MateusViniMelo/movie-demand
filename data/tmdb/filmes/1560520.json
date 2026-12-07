@@ -1,0 +1,83 @@
+{
+  "adult": false,
+  "backdrop_path": "/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+  "belongs_to_collection": {
+    "id": 1560779,
+    "name": "Batman: A Queda do Morcego Coleção",
+    "poster_path": "/4Le8pklmaVkwiVkLkroazlAnrRl.jpg",
+    "backdrop_path": null
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 1560520,
+  "imdb_id": "tt32333324",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Batman: Knightfall Part 1: Knightfall",
+  "overview": "O Asilo Arkham foi destruído, e todos os seus detentos foram soltos em Gotham City. Enquanto corre contra o tempo para capturar alguns de seus maiores inimigos, Batman é levado ao limite de suas capacidades físicas e mentais, rumo a um confronto final contra uma nova ameaça: o homem chamado Bane!",
+  "popularity": 34.3434,
+  "poster_path": "/kOeLi6uIhAlWchS7ZkgDwWSavYT.jpg",
+  "production_companies": [
+    {
+      "id": 2785,
+      "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+      "name": "Warner Bros. Animation",
+      "origin_country": "US"
+    },
+    {
+      "id": 429,
+      "logo_path": "/4Y00XuSMuP1gimd0jP6JT57QbCI.png",
+      "name": "DC",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-06-23",
+  "revenue": 0,
+  "runtime": 79,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Batman: A Queda do Morcego - Parte 1",
+  "video": false,
+  "vote_average": 9.1,
+  "vote_count": 489,
+  "trailer_url": "https://www.youtube.com/watch?v=8jRvILFcx30"
+}

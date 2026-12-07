@@ -1,0 +1,91 @@
+{
+  "adult": false,
+  "backdrop_path": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+  "belongs_to_collection": null,
+  "budget": 23000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": null,
+  "id": 490132,
+  "imdb_id": "tt6966692",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Green Book",
+  "overview": "Quando Tony Lip, um segurança ítalo-americano, é contratado como motorista do Dr. Don Shirley, um pianista negro de classe alta, durante uma turnê pelo sul dos Estados Unidos, eles devem seguir o \"O Guia\" para leva-los aos poucos estabelecimentos que eram seguros para os afro-americanos. Confrontados com o racismo, o perigo, assim como pela humanidade e o humor inesperados, eles são forçados a deixar de lado as diferenças para sobreviver e prosperar nessa jornada.",
+  "popularity": 17.7423,
+  "poster_path": "/u9dldwRwQjTZGlIxKaAtAPLAjOv.jpg",
+  "production_companies": [
+    {
+      "id": 6735,
+      "logo_path": "/pAQW38WU8ychBvYU2aGPTEbynEN.png",
+      "name": "Participant",
+      "origin_country": "US"
+    },
+    {
+      "id": 7,
+      "logo_path": "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name": "DreamWorks Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 88582,
+      "logo_path": "/zf2Akd6JvRZlnd1OacHYaN5dj0k.png",
+      "name": "Cinetic Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 181849,
+      "logo_path": null,
+      "name": "Innisfree Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2018-11-16",
+  "revenue": 321752656,
+  "runtime": 131,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "русский"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Inspirado em uma amizade verdadeira",
+  "title": "Green Book: O Guia",
+  "video": false,
+  "vote_average": 8.224,
+  "vote_count": 13586,
+  "trailer_url": "https://www.youtube.com/watch?v=zvVUiA17a-g"
+}

@@ -77,7 +77,7 @@ export function CarrosselElenco({
         {pessoas.map((pessoa) => (
           <SwiperSlide key={pessoa.pessoaId} tag="li" className="w-[7.75rem]! sm:w-[9.5rem]!">
             <figure className="min-w-0">
-              <div className="relative aspect-[2/3] overflow-hidden rounded-[4px] bg-[#14262b]">
+              <div className="relative aspect-[2/3] overflow-hidden rounded-[4px] bg-stage-elev ring-1 ring-stage-ink/8">
                 {pessoa.foto ? (
                   <Image
                     src={pessoa.foto}

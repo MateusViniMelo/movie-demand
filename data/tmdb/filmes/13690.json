@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "backdrop_path": "/dnZdaGpQ36DlPkyr2bvaxPvc2OA.jpg",
+  "belongs_to_collection": {
+    "id": 66761,
+    "name": "O Bicho Vai Pegar: Coleção",
+    "poster_path": "/95YK2eM6IabzKdLoRnNeGSPJW1x.jpg",
+    "backdrop_path": "/cnaLzqjxlqGMIp7AGCizfVXUhSn.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    }
+  ],
+  "homepage": null,
+  "id": 13690,
+  "imdb_id": "tt1107365",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Open Season 2",
+  "overview": "Animais se juntam para salvar o Sr. Weenie, sequestrado por um grupo de bichos domesticados que quer devolvê-lo aos antigos donos.",
+  "popularity": 8.4019,
+  "poster_path": "/fd2GXaSUz53M9P11TfHLkK9rCsg.jpg",
+  "production_companies": [
+    {
+      "id": 2251,
+      "logo_path": "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+      "name": "Sony Pictures Animation",
+      "origin_country": "US"
+    },
+    {
+      "id": 2787,
+      "logo_path": "/uPqyNmCYnjBUXadIa7JmglQ59Y8.png",
+      "name": "Reel FX Creative Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 5388,
+      "logo_path": "/i6tbNeVEi7s1uN97s2o0LhEMuF0.png",
+      "name": "Sony Pictures Home Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2008-09-24",
+  "revenue": 8797168,
+  "runtime": 76,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "O Bicho Vai Pegar 2",
+  "video": false,
+  "vote_average": 5.878,
+  "vote_count": 1364,
+  "trailer_url": "https://www.youtube.com/watch?v=2t7_LxxM4dw"
+}

@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "backdrop_path": "/171wf8HVXZAIScPf9zJyrXpxgRB.jpg",
+  "belongs_to_collection": {
+    "id": 9888,
+    "name": "Esqueceram de Mim: Coleção",
+    "poster_path": "/oOR7BNzyYdkl3ugSAkcFYJXOID5.jpg",
+    "backdrop_path": "/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    }
+  ],
+  "homepage": null,
+  "id": 12536,
+  "imdb_id": "tt0329200",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Home Alone 4",
+  "overview": "Após a separação de seus pais, Kevin mora com a mãe. Ele decide passar o natal com o pai e viaja para a mansão da namorada dele, Natalie. Lá, se vê tendo que impedir que a casa seja assaltada por dois perigosos criminosos.",
+  "popularity": 10.7672,
+  "poster_path": "/7D1anhTEVsBjgAEihUEFHx5PbF7.jpg",
+  "production_companies": [
+    {
+      "id": 6529,
+      "logo_path": "/ms5EHg6czJmWli7cNh7zY6NTfWe.png",
+      "name": "Fox Television Studios",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2002-11-03",
+  "revenue": 0,
+  "runtime": 84,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "É duro ter nove anos...",
+  "title": "Esqueceram de Mim 4",
+  "video": false,
+  "vote_average": 4.481,
+  "vote_count": 1432,
+  "trailer_url": "https://www.youtube.com/watch?v=89W163wlc-A"
+}

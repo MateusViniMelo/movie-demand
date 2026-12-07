@@ -1,0 +1,161 @@
+{
+  "adult": false,
+  "backdrop_path": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+  "belongs_to_collection": null,
+  "budget": 11700000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": "https://imovision.com.br/a-terra-do-meu-pai",
+  "id": 1437696,
+  "imdb_id": "tt37304295",
+  "origin_country": [
+    "PL"
+  ],
+  "original_language": "pl",
+  "original_title": "Ojczyzna",
+  "overview": "No verão de 1949, no ápice da Guerra Fria, um vencedor do Prêmio Nobel de Literatura e sua filha atriz, escritora e pilota de rali embarcam em uma densa road trip pelas ruínas da Alemanha, partindo de Frankfurt, sob domínio estadunidense, até a Weimar sob controle soviético. De volta ao lar após 16 anos de exílio nos EUA, o autor é forçado a confrontar não apenas os destroços de uma nação dividida, mas também as feridas irremediáveis de sua própria família.",
+  "popularity": 12.1041,
+  "poster_path": "/iEAfQ7LwadmFkpJxAqWhVQHT6mC.jpg",
+  "production_companies": [
+    {
+      "id": 236895,
+      "logo_path": "/wkmGNKVjJawiqVSjKTC0VQB3Qd5.png",
+      "name": "Our Films",
+      "origin_country": "IT"
+    },
+    {
+      "id": 113962,
+      "logo_path": "/6AgubRvSBoz7hXbDc27okPhNbO0.png",
+      "name": "Extreme Emotions",
+      "origin_country": "PL"
+    },
+    {
+      "id": 227641,
+      "logo_path": "/oX3s6MJ8yJU9QUNYQhyXtjmGlZA.png",
+      "name": "Nine Hours",
+      "origin_country": "DE"
+    },
+    {
+      "id": 20339,
+      "logo_path": "/zPj4RPXztwznZcKDef583wqKERy.png",
+      "name": "Chapter 2",
+      "origin_country": "FR"
+    },
+    {
+      "id": 135022,
+      "logo_path": "/fjNz3pIgYuIZ3ab5nbiF8RVqIPa.png",
+      "name": "Wytwórnia Filmów Fabularnych we Wrocławiu",
+      "origin_country": "PL"
+    },
+    {
+      "id": 250,
+      "logo_path": "/evWKasiElVQywuKv2dI72P9twz8.png",
+      "name": "CANAL+ Polska",
+      "origin_country": "PL"
+    },
+    {
+      "id": 167232,
+      "logo_path": "/mnlIk81XfahQNdrCDUf3ieHJseb.png",
+      "name": "Dolnośląskie Centrum Filmowe",
+      "origin_country": "PL"
+    },
+    {
+      "id": 54245,
+      "logo_path": null,
+      "name": "Silesia Film",
+      "origin_country": "PL"
+    },
+    {
+      "id": 288180,
+      "logo_path": null,
+      "name": "Circle One",
+      "origin_country": "IT"
+    },
+    {
+      "id": 94,
+      "logo_path": "/huC7HqorvUThGIrENrbcHmQVUA0.png",
+      "name": "ARTE France Cinéma",
+      "origin_country": "FR"
+    },
+    {
+      "id": 7981,
+      "logo_path": "/6Yv1gIAuGkHS5Vis4UjnqHhCPWV.png",
+      "name": "Pathé",
+      "origin_country": "FR"
+    },
+    {
+      "id": 204957,
+      "logo_path": "/16gclYCHdh6QFQyBRNOo3DuaqDT.png",
+      "name": "MUBI",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "PL",
+      "name": "Poland"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-06-19",
+  "revenue": 5464534,
+  "runtime": 82,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "Pусский"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    },
+    {
+      "english_name": "Polish",
+      "iso_639_1": "pl",
+      "name": "Polski"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "A Terra do Meu Pai",
+  "video": false,
+  "vote_average": 7.295,
+  "vote_count": 56,
+  "trailer_url": "https://www.youtube.com/watch?v=e-q0xMQrjRw"
+}

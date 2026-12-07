@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "backdrop_path": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+  "belongs_to_collection": null,
+  "budget": 8000000,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 680,
+  "imdb_id": "tt0110912",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Pulp Fiction",
+  "overview": "Vincent Vega e Jules Winnfield são dois assassinos profissionais que trabalham fazendo cobranças para Marsellus Wallace, um poderosos gângster. Vega é forçado a sair com a garota do chefe, temendo passar dos limites. Enquanto isso, o pugilista Butch Coolidge se mete em apuros por ganhar uma luta que deveria perder.",
+  "popularity": 34.0236,
+  "poster_path": "/tptjnB2LDbuUWya9Cx5sQtv5hqb.jpg",
+  "production_companies": [
+    {
+      "id": 14,
+      "logo_path": "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+      "name": "Miramax",
+      "origin_country": "US"
+    },
+    {
+      "id": 59,
+      "logo_path": "/b1tj5EWcFQLYaQrw1D9V4s8kUgN.png",
+      "name": "A Band Apart",
+      "origin_country": "US"
+    },
+    {
+      "id": 216,
+      "logo_path": "/iKPzC6YxqNAk6fMoTtFhIF5p6yw.png",
+      "name": "Jersey Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1994-09-10",
+  "revenue": 213928762,
+  "runtime": 154,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Pulp Fiction: Tempo de Violência",
+  "video": false,
+  "vote_average": 8.48,
+  "vote_count": 31491,
+  "trailer_url": "https://www.youtube.com/watch?v=mLB0yWU2i90"
+}

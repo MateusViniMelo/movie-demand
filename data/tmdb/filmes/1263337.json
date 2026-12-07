@@ -1,0 +1,89 @@
+{
+  "adult": false,
+  "backdrop_path": "/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
+  "belongs_to_collection": null,
+  "budget": 82000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://www.paramountpictures.com.br/filmes/coracao-selvagem",
+  "id": 1263337,
+  "imdb_id": "tt7526136",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Heart of the Beast",
+  "overview": "Um ex-soldado ferido e seu cão de guerra aposentado lutam para sobreviver na região do Alasca e encontrar o caminho de volta para casa após um acidente aéreo na mata.",
+  "popularity": 80.4941,
+  "poster_path": "/n4PJa4xVo4SjIsBvTA0yGMKjTBh.jpg",
+  "production_companies": [
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 224269,
+      "logo_path": "/lyL2Lzk3A4l8pdCruqV5injP6iO.png",
+      "name": "Wild Chickens Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 12292,
+      "logo_path": "/5J93SHsuvIV32AE9oSbMi02pqw9.png",
+      "name": "Temple Hill Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 216687,
+      "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name": "Domain Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 20788,
+      "logo_path": "/7hBlD2RPUo6LHgSDSSnyYuXdigU.png",
+      "name": "GulfStream Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 301387,
+      "logo_path": null,
+      "name": "Kino World",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-19",
+  "revenue": 131361661,
+  "runtime": 101,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Para sobreviver eles precisam um do outro.",
+  "title": "Coração Selvagem",
+  "video": false,
+  "vote_average": 7.333,
+  "vote_count": 353,
+  "trailer_url": "https://www.youtube.com/watch?v=F0jWGqOyQ8g"
+}

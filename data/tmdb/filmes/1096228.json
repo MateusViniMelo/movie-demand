@@ -1,0 +1,95 @@
+{
+  "adult": false,
+  "backdrop_path": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+  "belongs_to_collection": null,
+  "budget": 10000000,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    }
+  ],
+  "homepage": null,
+  "id": 1096228,
+  "imdb_id": "tt27041231",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Musk",
+  "overview": "Um olhar incisivo por trás da lenda de Elon Musk, o \"inventor-empreendedor\" mais aclamado do mundo, que exerce enorme influência sobre o mundo em que todos vivemos.",
+  "popularity": 8.0622,
+  "poster_path": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+  "production_companies": [
+    {
+      "id": 2740,
+      "logo_path": "/gSiDWkmEOyOn9MsaCgnjd8Mohmx.png",
+      "name": "Jigsaw Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 185041,
+      "logo_path": "/7M5wbBecXNrhM7u0Mxg4kvj8wZv.png",
+      "name": "Closer Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 10039,
+      "logo_path": "/b8w4LldQolMKiLZw4FQJBcXSDGI.png",
+      "name": "Anonymous Content",
+      "origin_country": "US"
+    },
+    {
+      "id": 195117,
+      "logo_path": "/59Wv4g69VQzRNBUr8bGaPs4XIF3.png",
+      "name": "Double Agent",
+      "origin_country": "US"
+    },
+    {
+      "id": 176659,
+      "logo_path": null,
+      "name": "Ronan Production Group",
+      "origin_country": "US"
+    },
+    {
+      "id": 14914,
+      "logo_path": "/1RZBWz53SpHUTLpRcM8BGv2plIP.png",
+      "name": "HBO Documentary Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-10-09",
+  "revenue": 759658,
+  "runtime": 225,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Musk",
+  "video": false,
+  "vote_average": 6.673,
+  "vote_count": 52,
+  "trailer_url": "https://www.youtube.com/watch?v=eY_8SyndC10"
+}

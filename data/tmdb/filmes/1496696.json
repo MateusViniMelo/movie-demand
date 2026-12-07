@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "backdrop_path": "/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+  "belongs_to_collection": null,
+  "budget": 2000000,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": null,
+  "id": 1496696,
+  "imdb_id": "tt9213874",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Breeder",
+  "overview": "Neste inquietante thriller de terror, um estudante universitário que precisa de recursos para sua pesquisa recebe uma oferta tentadora de uma ex-criadora de cães. Mas o dinheiro vem com uma condição perturbadora.",
+  "popularity": 43.8352,
+  "poster_path": "/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg",
+  "production_companies": [
+    {
+      "id": 229487,
+      "logo_path": "/vF5HUjsJU0jFtlhpUdcodrECXBk.png",
+      "name": "Rabbits Black",
+      "origin_country": "US"
+    },
+    {
+      "id": 84308,
+      "logo_path": null,
+      "name": "Hadron Films",
+      "origin_country": "CA"
+    },
+    {
+      "id": 145463,
+      "logo_path": null,
+      "name": "Mitchell & Start Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 228504,
+      "logo_path": null,
+      "name": "Four J Films",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "2026-10-28",
+  "revenue": 808283,
+  "runtime": 98,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "O Criadouro",
+  "video": false,
+  "vote_average": 7.083,
+  "vote_count": 90,
+  "trailer_url": "https://www.youtube.com/watch?v=9MeILB0M274"
+}

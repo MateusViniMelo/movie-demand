@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "backdrop_path": "/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+  "belongs_to_collection": null,
+  "budget": 7,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/81749852",
+  "id": 1007757,
+  "imdb_id": "tt29552248",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Swapped",
+  "overview": "Uma pequena criatura da floresta e um pássaro majestoso trocam de corpo e precisam se unir para sobreviver à aventura mais incrível de suas vidas.",
+  "popularity": 38.8336,
+  "poster_path": "/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg",
+  "production_companies": [
+    {
+      "id": 115416,
+      "logo_path": "/eP0uhxcvAl91Xfw5SBSGuCY6GVU.png",
+      "name": "Skydance Animation",
+      "origin_country": "US"
+    },
+    {
+      "id": 179999,
+      "logo_path": "/eP0uhxcvAl91Xfw5SBSGuCY6GVU.png",
+      "name": "Skydance Animation",
+      "origin_country": "ES"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    }
+  ],
+  "release_date": "2026-05-01",
+  "revenue": 7,
+  "runtime": 102,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Transforme o seu destino.",
+  "title": "Como Mágica",
+  "video": false,
+  "vote_average": 8.849,
+  "vote_count": 2272,
+  "trailer_url": "https://www.youtube.com/watch?v=_juCljJ4rzU"
+}

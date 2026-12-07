@@ -1,0 +1,47 @@
+{
+  "id": 1774011,
+  "cast": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1233560,
+      "known_for_department": "Acting",
+      "name": "Trevor Donovan",
+      "original_name": "Trevor Donovan",
+      "popularity": 1.8816,
+      "profile_path": "/z3uSJrYfYZuCFYZsCz8OKa4JWmR.jpg",
+      "cast_id": 1,
+      "character": "Matt McGuire",
+      "credit_id": "6aadea086ee02e0ddca1d8ad",
+      "order": 0
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 1926630,
+      "known_for_department": "Acting",
+      "name": "Stephanie Bennett",
+      "original_name": "Stephanie Bennett",
+      "popularity": 1.7614,
+      "profile_path": "/qOrtOLOtkOyIJNmT7B5E8w4kPmU.jpg",
+      "cast_id": 2,
+      "character": "Emma Ross",
+      "credit_id": "6aadea22e82b8d58f6b6673b",
+      "order": 1
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 6431425,
+      "known_for_department": "Acting",
+      "name": "Scott Angus",
+      "original_name": "Scott Angus",
+      "popularity": 0.3382,
+      "profile_path": "/vO6ImmTF6QD1qStnU89yxetsvjI.jpg",
+      "cast_id": 4,
+      "character": "Sam Miller",
+      "credit_id": "6ac4e8995affa09a6b95ceb1",
+      "order": 2
+    }
+  ]
+}

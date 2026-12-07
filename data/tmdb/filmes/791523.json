@@ -1,0 +1,63 @@
+{
+  "adult": false,
+  "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+  "belongs_to_collection": null,
+  "budget": 100000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.imagemfilmes.com.br/filme/o-bosque-selvagem",
+  "id": 791523,
+  "imdb_id": "tt2056785",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Wildwood",
+  "overview": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão caçula é sequestrado por um bando de corvos. Acompanhada por seu colega de classe desajeitado, mas leal, Curtis Mehlberg, Prue navega por um mundo habitado por animais falantes, bandidos e figuras poderosas movidas pela dor e pela ambição. À medida que a dupla é arrastada para um conflito que ameaça o equilíbrio da própria floresta, Prue precisa descobrir uma força e uma crença que jamais soube que possuía.",
+  "popularity": 148.2322,
+  "poster_path": "/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+  "production_companies": [
+    {
+      "id": 11537,
+      "logo_path": "/AgCkAk8EpUG9fTmK6mWcaJA2Zwh.png",
+      "name": "LAIKA",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-19",
+  "revenue": 15173561,
+  "runtime": 130,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "O Bosque Selvagem",
+  "video": false,
+  "vote_average": 8.618,
+  "vote_count": 72,
+  "trailer_url": "https://www.youtube.com/watch?v=xD3LODkbIT4"
+}

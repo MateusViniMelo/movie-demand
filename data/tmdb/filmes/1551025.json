@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 1551025,
+  "imdb_id": "tt6611324",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Guarding Stars",
+  "overview": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
+  "popularity": 50.2975,
+  "poster_path": "/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
+  "production_companies": [
+    {
+      "id": 235046,
+      "logo_path": null,
+      "name": "Little Engine Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 320574,
+      "logo_path": null,
+      "name": "Living in the Asterisk",
+      "origin_country": ""
+    },
+    {
+      "id": 313096,
+      "logo_path": null,
+      "name": "Propeller Studios",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-18",
+  "revenue": 0,
+  "runtime": 109,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Urdu",
+      "iso_639_1": "ur",
+      "name": "اردو"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Protegendo Estrelas",
+  "video": false,
+  "vote_average": 6.67,
+  "vote_count": 229,
+  "trailer_url": "https://www.youtube.com/watch?v=cAq_Vie8uz4"
+}

@@ -64,7 +64,7 @@ export default function PaginaFilme(props: PageProps<"/filme/[id]">) {
         fallback={
           <ViewTransition exit="cena-sai" default="none">
             <CarregandoFicha rotulo="Carregando o filme…">
-              <Voltar />
+              <Voltar tom="ficha" />
             </CarregandoFicha>
           </ViewTransition>
         }
@@ -89,8 +89,8 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
 
   return (
     <>
-      <section aria-labelledby="conteudo" className="ficha-still relative min-h-[78vh] overflow-hidden bg-[#0a1518]">
-        <div className="ficha-still-banner relative h-[min(52vh,32rem)] w-full overflow-hidden">
+      <section aria-labelledby="conteudo" className="ficha-still relative overflow-hidden bg-stage text-stage-ink">
+        <div className="ficha-still-banner relative h-[min(48vh,28rem)] w-full overflow-hidden bg-stage-elev">
           {ficha.fundo ? (
             <Image
               src={ficha.fundo}
@@ -103,21 +103,18 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
           ) : null}
           <div className="ficha-still-scrim absolute inset-0" aria-hidden="true" />
           <div
-            className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/35 to-black/10"
+            className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent"
             aria-hidden="true"
           />
-          <div
-            className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1518] via-[#0a1518]/75 to-transparent"
-            aria-hidden="true"
-          />
+          <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-36" aria-hidden="true" />
         </div>
 
-        <div className="ficha-shell dark relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-[clamp(3rem,8vh,5rem)]">
+        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-[clamp(3rem,8vh,5rem)]">
           <div className="ficha-shell-centro">
-            <Voltar tom="still" />
-            <div className="ficha-placa-linha mt-6 flex min-w-0 flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
+            <Voltar tom="ficha" />
+            <div className="ficha-placa-linha mt-5 flex min-w-0 flex-col gap-6 sm:mt-7 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
               {ficha.poster ? (
-                <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-[#14262b] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)] ring-1 ring-white/15 sm:mx-0">
+                <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-stage-elev shadow-[0_24px_60px_-18px_rgba(0,0,0,0.45)] ring-1 ring-stage-ink/12 sm:mx-0 sm:-mt-8">
                   <Image
                     src={ficha.poster}
                     alt=""
@@ -131,7 +128,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 <h1
                   id="conteudo"
                   tabIndex={-1}
-                  className="ficha-titulo min-w-0 scroll-mt-28 font-display text-4xl leading-[0.95] tracking-tight break-words text-balance text-white drop-shadow-[0_2px_24px_rgba(0,0,0,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-5xl md:text-6xl"
+                  className="ficha-titulo min-w-0 scroll-mt-28 font-display text-4xl leading-[0.95] tracking-tight break-words text-balance text-stage-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-5xl md:text-6xl"
                 >
                   {ficha.titulo}
                 </h1>
@@ -141,7 +138,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 </Suspense>
 
                 {ficha.detalhe ? (
-                  <p className="ficha-meta mt-3 font-mono text-sm tracking-wide text-white/80 tabular-nums">
+                  <p className="ficha-meta mt-3 font-mono text-sm tracking-wide text-stage-muted tabular-nums">
                     {ficha.detalhe}
                   </p>
                 ) : null}
@@ -153,7 +150,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                         <Link
                           href={`/genero/${genero.id}`}
                           aria-label={`Filmes do gênero ${genero.nome}`}
-                          className="inline-flex max-w-full items-center whitespace-nowrap rounded-full border border-lampada/45 bg-lampada/10 px-3 py-1 text-xs font-semibold text-lampada focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                          className="inline-flex max-w-full items-center whitespace-nowrap rounded-full border border-brand/40 bg-brand/10 px-3 py-1 text-xs font-semibold text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
                         >
                           {genero.nome}
                         </Link>
@@ -165,7 +162,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 {ficha.sinopse ? (
                   <p
                     id="ficha-sinopse"
-                    className="mt-4 max-w-3xl text-base leading-relaxed break-words text-white/90"
+                    className="mt-4 max-w-3xl text-base leading-relaxed break-words text-stage-ink"
                   >
                     {ficha.sinopse}
                   </p>
@@ -175,7 +172,7 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                   {ficha.trailerEmbed ? (
                     <a
                       href="#trailer"
-                      className="ficha-cta inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-lampada px-5 text-sm font-semibold text-letreiro-ink shadow-[0_0_28px_-6px_var(--color-lampada)] motion-safe:transition-[transform,background-color,box-shadow] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:bg-[#ffc95c] hover:shadow-[0_0_36px_-4px_var(--color-lampada)] motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                      className="ficha-cta inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-brand px-5 text-sm font-semibold text-brand-ink shadow-[0_0_28px_-6px_color-mix(in_oklch,var(--color-brand)_55%,transparent)] motion-safe:transition-[transform,background-color,box-shadow] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:brightness-110 motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
                     >
                       <Play aria-hidden="true" className="size-4 fill-current" strokeWidth={0} />
                       Ver trailer
@@ -187,10 +184,10 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 </div>
 
                 {ficha.elenco.length > 0 ? (
-                  <section aria-labelledby="elenco" className="ficha-secao ficha-copy-secao mt-10">
+                  <section aria-labelledby="elenco" className="ficha-secao mt-10">
                     <h2
                       id="elenco"
-                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-white sm:text-3xl"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
                     >
                       Elenco
                     </h2>
@@ -201,10 +198,10 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 ) : null}
 
                 {imagens.length > 0 ? (
-                  <section aria-labelledby="imagens" className="ficha-secao ficha-copy-secao mt-10">
+                  <section aria-labelledby="imagens" className="ficha-secao mt-10">
                     <h2
                       id="imagens"
-                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-white sm:text-3xl"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
                     >
                       Imagens
                     </h2>
@@ -215,14 +212,14 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                 ) : null}
 
                 {ficha.trailerEmbed ? (
-                  <section aria-labelledby="trailer" className="ficha-secao ficha-copy-secao mt-10 pb-2">
+                  <section aria-labelledby="trailer" className="ficha-secao mt-10 pb-2">
                     <h2
                       id="trailer"
-                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-white sm:text-3xl"
+                      className="ficha-secao-titulo scroll-mt-28 font-display text-2xl leading-tight tracking-tight text-balance text-stage-ink sm:text-3xl"
                     >
                       Trailer
                     </h2>
-                    <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-[#14262b] ring-1 ring-white/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.55)]">
+                    <div className="ficha-trailer mt-5 aspect-video w-full overflow-hidden rounded-md bg-stage-elev ring-1 ring-stage-ink/10 shadow-[0_20px_50px_-28px_rgba(0,0,0,0.35)]">
                       <iframe
                         src={ficha.trailerEmbed}
                         title={`Trailer de ${ficha.titulo}`}
@@ -234,12 +231,12 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
                       />
                     </div>
                     {ficha.trailerUrl ? (
-                      <p className="mt-3 text-sm text-white/70">
+                      <p className="mt-3 text-sm text-stage-muted">
                         <a
                           href={ficha.trailerUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-lampada focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                          className="underline underline-offset-4 motion-safe:transition-colors motion-safe:duration-150 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
                         >
                           Abrir no YouTube
                         </a>
@@ -251,10 +248,6 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
             </div>
           </div>
         </div>
-        <div
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-stage to-transparent"
-          aria-hidden="true"
-        />
       </section>
 
       <div className="faixa-ficha relative z-10 mx-auto w-full max-w-6xl">

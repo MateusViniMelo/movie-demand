@@ -1,0 +1,49 @@
+{
+  "adult": false,
+  "backdrop_path": "/yKx5gYrYgakKZuUWAsuFDStBroy.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Terror"
+    }
+  ],
+  "homepage": "",
+  "id": 1712451,
+  "imdb_id": "tt43640339",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Resident Dead",
+  "overview": "",
+  "popularity": 132.3684,
+  "poster_path": "/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
+  "production_companies": [
+    {
+      "id": 1311,
+      "logo_path": "/ic2bTizdzRLDVzAvN7MXdUg3WQV.png",
+      "name": "The Asylum",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-04",
+  "revenue": 0,
+  "runtime": 89,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Resident Dead",
+  "video": false,
+  "vote_average": 5.5,
+  "vote_count": 64,
+  "trailer_url": "https://www.youtube.com/watch?v=M1vupS1Tzfg"
+}

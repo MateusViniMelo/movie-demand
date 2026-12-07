@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Hanken_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import Script from "next/script";
+import { Rodape } from "@/components/rodape";
 import { idiomaDoDocumento, metadadosDaHome, origemDoSite, templateDeTitulo } from "@/lib/seo.mjs";
 import "./globals.css";
 
@@ -79,7 +80,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Script id="tema" strategy="beforeInteractive">
           {scriptTema}
         </Script>
-        {children}
+        <div className="flex min-h-0 flex-1 flex-col">{children}</div>
+        <Rodape />
       </body>
     </html>
   );

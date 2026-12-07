@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "backdrop_path": "/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+  "belongs_to_collection": {
+    "id": 544670,
+    "name": "Sing: Coleção",
+    "poster_path": "/xFOCVD2s5sAI210cFzGap1Ke0bj.jpg",
+    "backdrop_path": "/z9ft5HYHzWcasR6SGcgeluxTznB.jpg"
+  },
+  "budget": 75000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    }
+  ],
+  "homepage": null,
+  "id": 335797,
+  "imdb_id": "tt3470600",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Sing",
+  "overview": "Um empolgado coala chamado Buster decide criar uma competição de canto para aumentar os rendimentos de seu antigo teatro. A disputa movimenta o mundo animal e promove a revelação de diversos talentos da cidade, todos de olho nos 15 minutos de fama e US$ 100 mil dólares de prêmio.",
+  "popularity": 21.2458,
+  "poster_path": "/rkPf3AH4DPJC1T26T8CwAjBHHvc.jpg",
+  "production_companies": [
+    {
+      "id": 6704,
+      "logo_path": "/fOG2oY4m1YuYTQh4bMqqZkmgOAI.png",
+      "name": "Illumination",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2016-11-23",
+  "revenue": 634151679,
+  "runtime": 108,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Que comecem as audições!",
+  "title": "Sing - Quem Canta Seus Males Espanta",
+  "video": false,
+  "vote_average": 7.124,
+  "vote_count": 8715,
+  "trailer_url": "https://www.youtube.com/watch?v=0aWXxTMkQDI"
+}

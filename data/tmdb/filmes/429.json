@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+  "belongs_to_collection": null,
+  "budget": 1200000,
+  "genres": [
+    {
+      "id": 37,
+      "name": "Faroeste"
+    }
+  ],
+  "homepage": null,
+  "id": 429,
+  "imdb_id": "tt0060196",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Il buono, il brutto, il cattivo",
+  "overview": "Durante o auge da Guerra Civil, um misterioso pistoleiro vaga pela fronteira do oeste. Ele não possui um lar, lealdade ou companhia... Até que encontra dois estrangeiros, que são tão brutos e desapegados quanto ele. Unidos pelo destino, os três homens juntam suas forças para tentar encontrar uma fortuna em ouro roubado. Mas trabalho em equipe não é uma coisa natural para voluntariosos pistoleiros, e eles logo descobrem que seu maior desafio é concentrar-se em sua perigosa missão — e em manterem-se vivos — atravessando um país arrasado pela guerra.",
+  "popularity": 22.2336,
+  "poster_path": "/16z08yn82sTmdSS7nsGvRNDIVnz.jpg",
+  "production_companies": [
+    {
+      "id": 60,
+      "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+      "name": "United Artists",
+      "origin_country": "US"
+    },
+    {
+      "id": 7508,
+      "logo_path": "/rAYoY5JGxRdY70YBs4hILLfeM3z.png",
+      "name": "PEA",
+      "origin_country": "IT"
+    },
+    {
+      "id": 42498,
+      "logo_path": null,
+      "name": "Arturo González PC",
+      "origin_country": "ES"
+    },
+    {
+      "id": 47,
+      "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+      "name": "Constantin Film",
+      "origin_country": "DE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    }
+  ],
+  "release_date": "1966-12-23",
+  "revenue": 38900000,
+  "runtime": 163,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Para três homens a Guerra Civil não foi um inferno. Era prática.",
+  "title": "Três Homens em Conflito",
+  "video": false,
+  "vote_average": 8.469,
+  "vote_count": 10214,
+  "trailer_url": "https://www.youtube.com/watch?v=WCnRSl24FPA"
+}

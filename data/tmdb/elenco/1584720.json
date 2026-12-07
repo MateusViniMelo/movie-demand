@@ -1,0 +1,33 @@
+{
+  "id": 1584720,
+  "cast": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 144191,
+      "known_for_department": "Acting",
+      "name": "Şahan Gökbakar",
+      "original_name": "Şahan Gökbakar",
+      "popularity": 1.2525,
+      "profile_path": "/gCNAAe0irKuZpbI1yfEbbWMJteE.jpg",
+      "cast_id": 1,
+      "character": "Recep İvedik",
+      "credit_id": "691fa0953273815494058f0d",
+      "order": 0
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2452161,
+      "known_for_department": "Acting",
+      "name": "Nurullah Çelebi",
+      "original_name": "Nurullah Çelebi",
+      "popularity": 0.479,
+      "profile_path": "/9q9wQnAuGfjTqOm80Sb68bE6c06.jpg",
+      "cast_id": 5,
+      "character": "Nurullah",
+      "credit_id": "6a8affc447068b81af3ea427",
+      "order": 1
+    }
+  ]
+}

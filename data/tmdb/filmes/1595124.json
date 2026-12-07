@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/81212809",
+  "id": 1595124,
+  "imdb_id": "tt14413964",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Steps",
+  "overview": "Nesta comédia de ação diferente e encantadora, Lilith, a meia-irmã \"malvada\" da Cinderela, rouba a varinha da Fada Madrinha e vira do avesso a clássica história.",
+  "popularity": 73.7408,
+  "poster_path": "/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg",
+  "production_companies": [
+    {
+      "id": 24022,
+      "logo_path": "/aIjT1pYb83Hluuq39idD41r71ze.png",
+      "name": "Paper Kite Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 171251,
+      "logo_path": "/AqUAfMC270bGGK09Nh3mycwT1hY.png",
+      "name": "Netflix Animation Studios",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-20",
+  "revenue": 0,
+  "runtime": 107,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Quando der meia-noite, a gente vaza.",
+  "title": "Tipo Irmãs",
+  "video": false,
+  "vote_average": 7.217,
+  "vote_count": 198,
+  "trailer_url": "https://www.youtube.com/watch?v=FNoxYz8PW8c"
+}

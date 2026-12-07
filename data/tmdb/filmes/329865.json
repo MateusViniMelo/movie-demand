@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "backdrop_path": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+  "belongs_to_collection": null,
+  "budget": 47000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 9648,
+      "name": "Mistério"
+    }
+  ],
+  "homepage": null,
+  "id": 329865,
+  "imdb_id": "tt2543164",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Arrival",
+  "overview": "Quando seres interplanetários deixam marcas na Terra, a Dra. Louise Banks, uma linguista especialista no assunto, é procurada por militares para traduzir os sinais e desvendar se os alienígenas representam uma ameaça. No entanto, a resposta para todas as perguntas e mistérios coloca em risco  a vida de Louise e a de toda a humanidade.",
+  "popularity": 25.4896,
+  "poster_path": "/3rDwbFpn6z5HJUgDjpfhEePx8VI.jpg",
+  "production_companies": [
+    {
+      "id": 7493,
+      "logo_path": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "name": "FilmNation Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 32300,
+      "logo_path": null,
+      "name": "Lava Bear Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 2575,
+      "logo_path": "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
+      "name": "21 Laps Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2016-11-10",
+  "revenue": 203388186,
+  "runtime": 116,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Chinese",
+      "iso_639_1": "zh",
+      "name": "汉语"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "русский"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Por que eles estão aqui?",
+  "title": "A Chegada",
+  "video": false,
+  "vote_average": 7.639,
+  "vote_count": 20318,
+  "trailer_url": "https://www.youtube.com/watch?v=isWwUJf4KEA"
+}

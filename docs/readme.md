@@ -40,7 +40,7 @@ Com isso, cada métrica do enunciado ganha um número medido no próprio app.
 | SEO | Sitemap, robots, canônica, Open Graph | `app/sitemap.ts`, `app/robots.ts`, `lib/seo.mjs` |
 | Testes | `node:test` sobre a lógica pura e contratos | `tests/` |
 
-**Recorte de dados:** quatro listas do TMDB com 20 filmes cada (`popular`, `top_rated`, `now_playing`, `upcoming`), cerca de 70 filmes únicos depois de tirar repetidos.
+**Recorte de dados:** quatro listas do TMDB com 20 filmes cada (`popular`, `top_rated`, `now_playing`, `upcoming`), mais o top 10 populares por gênero; o pool durável tem cerca de 173 fichas (inclui títulos que saíram de cartaz e os únicos do top por gênero).
 
 ### 2.1. Como a recomendação pontua hoje
 

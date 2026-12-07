@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "backdrop_path": "/u5IhDThM1SClL4pkCUp8hOmsDQJ.jpg",
+  "belongs_to_collection": null,
+  "budget": 5000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 37,
+      "name": "Faroeste"
+    }
+  ],
+  "homepage": null,
+  "id": 335,
+  "imdb_id": "tt0064116",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "C'era una volta il West",
+  "overview": "Enquanto os construtores ferroviários marcham imparavelmente através do deserto de Arizona a caminho do mar, Jill chega à pequena cidade de Flagstone com a intenção de começar uma nova vida.",
+  "popularity": 11.2959,
+  "poster_path": "/sBcaRQEZInpiQNSKKW5wjcEtXUS.jpg",
+  "production_companies": [
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 218,
+      "logo_path": null,
+      "name": "Rafran Cinematografica",
+      "origin_country": "IT"
+    },
+    {
+      "id": 25287,
+      "logo_path": null,
+      "name": "San Marco",
+      "origin_country": "IT"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1968-12-21",
+  "revenue": 5380118,
+  "runtime": 166,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Havia três homens em sua vida. Um para levá-la… Um para amá-la… E outro para matá-la.",
+  "title": "Era uma Vez no Oeste",
+  "video": false,
+  "vote_average": 8.258,
+  "vote_count": 5168,
+  "trailer_url": "https://www.youtube.com/watch?v=Yw-Av9BpC-w"
+}

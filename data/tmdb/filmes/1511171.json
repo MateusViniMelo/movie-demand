@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "backdrop_path": "/wtQXsHvBhlBTtytjEmopEmts78c.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://aviradaofilme.com.br/",
+  "id": 1511171,
+  "imdb_id": "tt42004484",
+  "origin_country": [
+    "BR"
+  ],
+  "original_language": "pt",
+  "original_title": "A Virada: Ignição da Alma",
+  "overview": "Noah Silva é um vendedor de carros usados carismático, cuja vida começa a desmoronar após sua postura “a qualquer custo” cobrar um preço alto em casa e no trabalho. Confrontado por uma série de alertas, ele embarca em uma jornada de reconciliação e transformação pessoal, na tentativa de recuperar sua integridade e reconstruir a relação com sua esposa e seu filho.",
+  "popularity": 35.8365,
+  "poster_path": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
+  "production_companies": [
+    {
+      "id": 228049,
+      "logo_path": "/8y9l5cgGZ6SLLN6E03cDQyYvL5B.png",
+      "name": "360 WayUp",
+      "origin_country": "BR"
+    },
+    {
+      "id": 10156,
+      "logo_path": "/bWjWWQfiyZh9AkGYCkx1NcVdSvn.png",
+      "name": "Affirm Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 69411,
+      "logo_path": "/jkkrsMgj9Gbb8g17NUnLqlfmnmv.png",
+      "name": "Kendrick Brothers",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "BR",
+      "name": "Brazil"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-16",
+  "revenue": 0,
+  "runtime": 123,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "A Virada: Ignição da Alma",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=AoQ-ZDrrMzQ"
+}

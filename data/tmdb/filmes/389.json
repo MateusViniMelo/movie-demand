@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "backdrop_path": "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+  "belongs_to_collection": null,
+  "budget": 397751,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 389,
+  "imdb_id": "tt0050083",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "12 Angry Men",
+  "overview": "Um jovem porto-riquenho é acusado do brutal crime de ter matado o próprio pai. Quando ele vai a julgamento, doze jurados se reúnem para decidir a sentença, levando em conta que o réu deve ser considerado inocente até que se prove o contrário. Onze dos jurados têm plena certeza de que ele é culpado, e votam pela condenação, mas um jurado acha que é melhor investigar mais para que a sentença seja correta. Para isso ele terá que enfrentar diferentes interpretações dos fatos, e a má vontade dos outros jurados, que só querem ir logo para suas casas.",
+  "popularity": 30.387,
+  "poster_path": "/aiHIhV8c45FzIlbqYlswrrNyQD6.jpg",
+  "production_companies": [
+    {
+      "id": 10212,
+      "logo_path": null,
+      "name": "Orion-Nova Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "1957-04-10",
+  "revenue": 4360000,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A vida está em suas mãos. A morte está em suas mentes!",
+  "title": "12 Homens e uma Sentença",
+  "video": false,
+  "vote_average": 8.576,
+  "vote_count": 10534,
+  "trailer_url": "https://www.youtube.com/watch?v=rTYBu6W-CtY"
+}

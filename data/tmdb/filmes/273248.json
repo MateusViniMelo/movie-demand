@@ -1,0 +1,80 @@
+{
+  "adult": false,
+  "backdrop_path": "/7gfDVfaw0VaIkUGiEH13o3TIC7A.jpg",
+  "belongs_to_collection": null,
+  "budget": 44000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 9648,
+      "name": "Mistério"
+    },
+    {
+      "id": 37,
+      "name": "Faroeste"
+    }
+  ],
+  "homepage": null,
+  "id": 273248,
+  "imdb_id": "tt3460252",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Hateful Eight",
+  "overview": "Durante uma nevasca, um carrasco, uma prisioneira, um caçador de recompensas e um homem que alega ser xerife buscam abrigo no Armazém da Minnie, onde quatro outros desconhecidos estão abrigados. Aos poucos, os oito viajantes no local começam a descobrir os segredos sangrentos uns dos outros, levando a um inevitável confronto entre eles.",
+  "popularity": 15.0844,
+  "poster_path": "/jfTo9U9OgOXODEEspNnYFuZdR1q.jpg",
+  "production_companies": [
+    {
+      "id": 308,
+      "logo_path": "/e8F3mQM7DkJ5SfYYDp8FYzPBOGX.png",
+      "name": "The Weinstein Company",
+      "origin_country": "US"
+    },
+    {
+      "id": 215,
+      "logo_path": "/tQyeqkCj24krhY2W8qeAztcOS37.png",
+      "name": "Double Feature Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 1811,
+      "logo_path": "/3yDJuCucOl41d9z3712l5gER0Md.png",
+      "name": "FilmColony",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2015-12-25",
+  "revenue": 155760117,
+  "runtime": 167,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Ninguém está aqui por acaso.",
+  "title": "Os Oito Odiados",
+  "video": false,
+  "vote_average": 7.758,
+  "vote_count": 15925,
+  "trailer_url": "https://www.youtube.com/watch?v=1Ojxt1gXykE"
+}

@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "backdrop_path": "/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+  "belongs_to_collection": null,
+  "budget": 60000000,
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "homepage": "https://www.warnerbros.com/movies/green-mile/",
+  "id": 497,
+  "imdb_id": "tt0120689",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Green Mile",
+  "overview": "Milagres acontecem em lugares inesperados, mesmo no bloco de celas para o corredor da morte na Penitenciária Cold Mountain. Lá, John Coffey, um gentil e gigante prisioneiro com poderes sobrenaturais, traz um senso de espírito e humanidade aos seus guardas e colegas de cela.",
+  "popularity": 33.5968,
+  "poster_path": "/etnQFCNnTbXAi1wWB6WCWWzetjL.jpg",
+  "production_companies": [
+    {
+      "id": 97,
+      "logo_path": "/smyTD67uNsdaySnnjVDmh0kyotp.png",
+      "name": "Castle Rock Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 3982,
+      "logo_path": "/bli7HkPOXOEWsDwDK0W7XXfeUU2.png",
+      "name": "Darkwoods Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "1999-12-10",
+  "revenue": 286801374,
+  "runtime": 189,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Paul Edgecomb não acreditava em milagres. Até o dia que conheceu um.",
+  "title": "À Espera de um Milagre",
+  "video": false,
+  "vote_average": 8.506,
+  "vote_count": 20043,
+  "trailer_url": "https://www.youtube.com/watch?v=Bg7epsq0OIQ"
+}

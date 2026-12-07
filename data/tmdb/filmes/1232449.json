@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "backdrop_path": "/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "https://www.polar-bear.tv/young-hearts/",
+  "id": 1232449,
+  "imdb_id": "tt15245268",
+  "origin_country": [
+    "BE",
+    "NL"
+  ],
+  "original_language": "nl",
+  "original_title": "Young Hearts",
+  "overview": "Elias desenvolve sentimentos por seu novo vizinho Alexander. Ele logo percebe que está se apaixonando pela primeira vez. As interações com seus amigos e familiares trazem mais perguntas do que respostas. Confuso com seus sentimentos, Elias tenta resolver seu caos interior para provar que merece o coração de Alexander.",
+  "popularity": 13.1,
+  "poster_path": "/o6HgnIbvKzitcwzmX3AmBjwxgMO.jpg",
+  "production_companies": [
+    {
+      "id": 87096,
+      "logo_path": "/sqt7ajp5cVUueF0UveIKvDjOiUd.png",
+      "name": "Polar Bear Films",
+      "origin_country": "BE"
+    },
+    {
+      "id": 26389,
+      "logo_path": "/eZG7nmYHpVpp6jsOytILEmITHNf.png",
+      "name": "Family Affair Films",
+      "origin_country": "NL"
+    },
+    {
+      "id": 104097,
+      "logo_path": "/tzhYtZqLNn0TFEQ27dmT8qFTEA1.png",
+      "name": "Kwassa Films",
+      "origin_country": "BE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "BE",
+      "name": "Belgium"
+    },
+    {
+      "iso_3166_1": "NL",
+      "name": "Netherlands"
+    }
+  ],
+  "release_date": "2024-10-26",
+  "revenue": 136344,
+  "runtime": 99,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    },
+    {
+      "english_name": "Dutch",
+      "iso_639_1": "nl",
+      "name": "Nederlands"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Corações Jovens",
+  "video": false,
+  "vote_average": 8.6,
+  "vote_count": 333,
+  "trailer_url": "https://www.youtube.com/watch?v=J3FnO48sNg4"
+}
