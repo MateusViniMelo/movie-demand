@@ -1,0 +1,82 @@
+{
+  "adult": false,
+  "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+  "belongs_to_collection": null,
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "https://movies.disney.com/hexed",
+  "id": 1538497,
+  "imdb_id": "tt38077943",
+  "origin_country": [
+    "US",
+    "CA"
+  ],
+  "original_language": "en",
+  "original_title": "Hexed",
+  "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+  "popularity": 77.7183,
+  "poster_path": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+  "production_companies": [
+    {
+      "id": 6125,
+      "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+      "name": "Walt Disney Animation Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 158526,
+      "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+      "name": "Walt Disney Animation Studios",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "2026-11-25",
+  "revenue": 85080579,
+  "runtime": 103,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Algo está acontecendo com Billie...",
+  "title": "Enfeitiçadas: Bem-vindos a Hexe",
+  "video": false,
+  "vote_average": 6.5,
+  "vote_count": 96,
+  "trailer_url": "https://www.youtube.com/watch?v=sAF5_P0PmoU"
+}

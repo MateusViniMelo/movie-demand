@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "backdrop_path": "/rPHvIqO4KuVPxlfwbsnROFbCzQB.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": null,
+  "id": 26817,
+  "imdb_id": "tt0058580",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Sex and the Single Girl",
+  "overview": "Bob Weston é o top repórter de uma revista tabloide, desprezível mas altamente rentável, que deve seu sucesso a histórias destacando sexo. Helen Gurley Brown é uma jovem psicóloga brilhante e bonita de 23 anos, que é a autora do best-seller \"Sex and the Single Girl\". Weston percebe que Brown não irá lhe dar uma entrevista, porque ela já foi objeto de um dos seus desprezíveis artigos sensacionalistas. Então ele se disfarça como seu amigo e vizinho Frank Broderick, um fabricante de meias que é totalmente dominado por uma esposa ciumenta. Depois de várias sessões de terapia como paciente da atrativa Dr. Brown, surgem complicações quando o jornalista mulherengo começa a se apaixonar pela linda psicóloga.",
+  "popularity": 57.4904,
+  "poster_path": "/pI12O5kfQonHy6svQIhc59oOVJt.jpg",
+  "production_companies": [
+    {
+      "id": 17406,
+      "logo_path": null,
+      "name": "Fernwood Productions Inc.",
+      "origin_country": ""
+    },
+    {
+      "id": 17407,
+      "logo_path": null,
+      "name": "Reynard",
+      "origin_country": ""
+    },
+    {
+      "id": 174,
+      "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name": "Warner Bros. Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1964-12-25",
+  "revenue": 0,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Ela escreveu o livro sobre o amor!",
+  "title": "Médica, Bonita e Solteira",
+  "video": false,
+  "vote_average": 6.6,
+  "vote_count": 90,
+  "trailer_url": "https://www.youtube.com/watch?v=qdNdZoRu8wA"
+}

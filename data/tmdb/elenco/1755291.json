@@ -1,0 +1,33 @@
+{
+  "id": 1755291,
+  "cast": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 4487239,
+      "known_for_department": "Directing",
+      "name": "Yuval Abraham",
+      "original_name": "יובל אברהם",
+      "popularity": 1.2669,
+      "profile_path": "/62uWfsiFDf0pmpmMtFcOlwAfdSj.jpg",
+      "cast_id": 6,
+      "character": "Self",
+      "credit_id": "6a91afd8fe2f8a35800df7a3",
+      "order": 0
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 125825,
+      "known_for_department": "Acting",
+      "name": "Benjamin Netanyahu",
+      "original_name": "בנימין נתניהו",
+      "popularity": 1.0323,
+      "profile_path": "/bmpbaBWPwvPE0Wp1KyNaj8nfVzL.jpg",
+      "cast_id": 27,
+      "character": "Self (archive footage) (uncredited)",
+      "credit_id": "6ad54d796fdfcfb62003358c",
+      "order": 1
+    }
+  ]
+}

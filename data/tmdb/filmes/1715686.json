@@ -1,0 +1,79 @@
+{
+  "adult": false,
+  "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "https://www.disneyplus.com/pt-br/browse/entity-f43cd3b1-6dff-42e3-b02b-ee9b720bf29c",
+  "id": 1715686,
+  "imdb_id": "tt43589736",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Mickey's Home Alone",
+  "overview": "Quando a turma acidentalmente deixa Mickey e Pluto sozinhos em casa no Natal, a dupla precisa proteger a ceia de ladrões peludos. Enquanto isso, Minnie e os amigos correm para casa.",
+  "popularity": 10.7381,
+  "poster_path": "/kP0b3TwI3sb4nuzIvwjbM5NuTgf.jpg",
+  "production_companies": [
+    {
+      "id": 241784,
+      "logo_path": "/sepE4Kn7ZJdpdahWsXW1fPXRkPI.png",
+      "name": "Disney Branded Television",
+      "origin_country": "US"
+    },
+    {
+      "id": 91138,
+      "logo_path": "/um4BQ5N9HK8QKZfNgKURH0uPr18.png",
+      "name": "Wild Canary",
+      "origin_country": "US"
+    },
+    {
+      "id": 79543,
+      "logo_path": "/xxQesITWRfZ0rETKHJ13WfD5AEn.png",
+      "name": "ICON Creative Studio",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-26",
+  "revenue": 0,
+  "runtime": 27,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Mickey: Esqueceram de Mim",
+  "video": false,
+  "vote_average": 7.731,
+  "vote_count": 13,
+  "trailer_url": "https://www.youtube.com/watch?v=EtAQ-tzZI4E"
+}

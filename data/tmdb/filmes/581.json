@@ -1,0 +1,79 @@
+{
+  "adult": false,
+  "backdrop_path": "/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+  "belongs_to_collection": null,
+  "budget": 22000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 37,
+      "name": "Faroeste"
+    }
+  ],
+  "homepage": null,
+  "id": 581,
+  "imdb_id": "tt0099348",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Dances with Wolves",
+  "overview": "Durante a Guerra Civil, um jovem soldado pratica uma ato ousado, é considerado herói e vai servir por sua escolha em um lugar com forte predominância do povo Sioux. Com o tempo, ele assimila os costumes dos nativos, acontecendo uma aculturação às avessas.",
+  "popularity": 10.6637,
+  "poster_path": "/uWsXlrzsHKCwI2fPrrpW0QFwjMZ.jpg",
+  "production_companies": [
+    {
+      "id": 335,
+      "logo_path": "/bMYVrBCfGvDDc3tCSjHbnIWCtbX.png",
+      "name": "Tig Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 2630,
+      "logo_path": "/pShvFIFfmFoGXPYFyAKaeK1jPUW.png",
+      "name": "Majestic Films International",
+      "origin_country": "GB"
+    },
+    {
+      "id": 1755,
+      "logo_path": "/ru4358gY4iA8DDmu3bsZLxOXbhi.png",
+      "name": "Allied Filmmakers",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1990-11-09",
+  "revenue": 424208848,
+  "runtime": 180,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Dentro de cada um há uma fronteira esperando para ser descoberta.",
+  "title": "Dança com Lobos",
+  "video": false,
+  "vote_average": 7.8,
+  "vote_count": 4949,
+  "trailer_url": "https://www.youtube.com/watch?v=8ZcT9OGsmFA"
+}

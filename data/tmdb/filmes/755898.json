@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+  "belongs_to_collection": null,
+  "budget": 10000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://www.primevideo.com/detail/0IB8U8AXJCFJ4WDD830GESW8A5",
+  "id": 755898,
+  "imdb_id": "tt13186306",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "War of the Worlds",
+  "overview": "Will Radford é um renomado analista de cibersegurança do Departamento de Segurança Interna dos Estados Unidos, encarregado de rastrear possíveis ameaças à segurança nacional por meio de um programa de vigilância em massa. No entanto, um ataque inesperado por uma entidade desconhecida o leva a suspeitar que o governo esteja escondendo algo dele… e do restante do mundo.",
+  "popularity": 82.4957,
+  "poster_path": "/yY5CbfXBxsPvYi0TzmaCP7uunnn.jpg",
+  "production_companies": [
+    {
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 109501,
+      "logo_path": "/4dtmZKPLHzIALpGbdeSNX6Rw1p3.png",
+      "name": "Bazelevs",
+      "origin_country": "US"
+    },
+    {
+      "id": 59827,
+      "logo_path": null,
+      "name": "Patrick Aiello Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2025-07-29",
+  "revenue": 0,
+  "runtime": 90,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "A Guerra dos Mundos",
+  "video": false,
+  "vote_average": 4,
+  "vote_count": 1237,
+  "trailer_url": "https://www.youtube.com/watch?v=d9erkpdh5o0"
+}

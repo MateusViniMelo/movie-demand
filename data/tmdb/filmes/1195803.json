@@ -1,0 +1,103 @@
+{
+  "adult": false,
+  "backdrop_path": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+  "belongs_to_collection": null,
+  "budget": 10000000,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 1195803,
+  "imdb_id": "tt29611136",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Wicker",
+  "overview": "Uma pescadora condenada ao ostracismo contrata o fabricante de cestos local de criar um marido para ela, mas quando sua criação de vime se mostra inesperadamente extraordinária, a presença dele desperta ciúmes e agitação que ameaçam sua pacata vila.",
+  "popularity": 44.9565,
+  "poster_path": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+  "production_companies": [
+    {
+      "id": 99366,
+      "logo_path": "/r5UIazzNzEOUSEbxOfwWzEOBe5F.png",
+      "name": "Topic Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 168181,
+      "logo_path": "/adHpT0fRW86W80jPtJRo96pqJE4.png",
+      "name": "Tango Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 167259,
+      "logo_path": "/bSwCootf79JLvjEKH9BC4pTOSUW.png",
+      "name": "South of the River Pictures",
+      "origin_country": "GB"
+    },
+    {
+      "id": 34455,
+      "logo_path": "/wTz9ZMSoxFBDnqrRZRwBLWpsQQO.png",
+      "name": "Votiv Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 124854,
+      "logo_path": null,
+      "name": "Yoki",
+      "origin_country": "US"
+    },
+    {
+      "id": 129195,
+      "logo_path": null,
+      "name": "Escape Plan",
+      "origin_country": "GB"
+    },
+    {
+      "id": 173376,
+      "logo_path": null,
+      "name": "Lobo Films",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-10-21",
+  "revenue": 40570361,
+  "runtime": 105,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "A Pescadora Solitária",
+  "video": false,
+  "vote_average": 7.566,
+  "vote_count": 136,
+  "trailer_url": "https://www.youtube.com/watch?v=kA9NfV4pM_Q"
+}

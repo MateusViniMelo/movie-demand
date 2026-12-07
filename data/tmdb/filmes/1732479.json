@@ -1,0 +1,59 @@
+{
+  "adult": false,
+  "backdrop_path": "/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/81908710",
+  "id": 1732479,
+  "imdb_id": "tt43682722",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "14TH",
+  "overview": "Com direção da indicada ao Oscar® Ava DuVernay, este documentário explora os princípios da 14ª Emenda e questiona: quem tem o direito de pertencer?",
+  "popularity": 11.054,
+  "poster_path": "/rpwl5DZBYKD4k0ihXhuUMPFPSb6.jpg",
+  "production_companies": [
+    {
+      "id": 138297,
+      "logo_path": "/pQYDFhK4SFg20XRiK86qitJt4i6.png",
+      "name": "ARRAY Filmworks",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-27",
+  "revenue": 0,
+  "runtime": 108,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "A 14ª Emenda",
+  "video": false,
+  "vote_average": 5.813,
+  "vote_count": 8,
+  "trailer_url": "https://www.youtube.com/watch?v=xO92LnyDxQg"
+}

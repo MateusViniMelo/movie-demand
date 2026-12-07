@@ -1,0 +1,102 @@
+{
+  "adult": false,
+  "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+  "belongs_to_collection": null,
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": null,
+  "id": 597,
+  "imdb_id": "tt0120338",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Titanic",
+  "overview": "Um artista pobre e uma jovem rica se conhecem e se apaixonam na fatídica jornada do Titanic, em 1912. Embora esteja noiva do arrogante herdeiro de uma siderúrgica, a jovem desafia sua família e amigos em busca do verdadeiro amor.",
+  "popularity": 35.8007,
+  "poster_path": "/As0zX43h3w6kD2NS4uVHu9HKdEh.jpg",
+  "production_companies": [
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 25,
+      "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+      "name": "20th Century Fox",
+      "origin_country": "US"
+    },
+    {
+      "id": 574,
+      "logo_path": "/8wdmrfGcDx3TJxYiiDksLzAW4pB.png",
+      "name": "Lightstorm Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 236642,
+      "logo_path": null,
+      "name": "Baja Studios",
+      "origin_country": "MX"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1997-12-18",
+  "revenue": 2264162353,
+  "runtime": 194,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Swedish",
+      "iso_639_1": "sv",
+      "name": "Svenska"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "русский"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Nada na Terra poderia estar entre eles.",
+  "title": "Titanic",
+  "video": false,
+  "vote_average": 7.9,
+  "vote_count": 28211,
+  "trailer_url": "https://www.youtube.com/watch?v=IH6_CA_ocqY"
+}

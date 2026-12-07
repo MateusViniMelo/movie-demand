@@ -1,0 +1,59 @@
+{
+  "adult": false,
+  "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+  "belongs_to_collection": null,
+  "budget": 36000000,
+  "genres": [
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": null,
+  "id": 1452168,
+  "imdb_id": "tt36415529",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Behemoth!",
+  "overview": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
+  "popularity": 23.7365,
+  "poster_path": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+  "production_companies": [
+    {
+      "id": 127929,
+      "logo_path": "/7DLKyL15ETI9645XSr9JcbMV79c.png",
+      "name": "Searchlight Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 0,
+  "runtime": 127,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Behemoth! Uma Vida Composta em Peças",
+  "video": false,
+  "vote_average": 7.15,
+  "vote_count": 20,
+  "trailer_url": "https://www.youtube.com/watch?v=dZjRk4XpPqg"
+}

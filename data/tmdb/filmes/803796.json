@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "backdrop_path": "/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+  "belongs_to_collection": {
+    "id": 1738564,
+    "name": "KPop Demon Hunters Collection",
+    "poster_path": "/ryduHzH1wxhy1SLo8CsZ3JgrsOr.jpg",
+    "backdrop_path": null
+  },
+  "budget": 100000000,
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 16,
+      "name": "Animação"
+    }
+  ],
+  "homepage": "https://www.netflix.com/br/title/81498621",
+  "id": 803796,
+  "imdb_id": "tt14205554",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "KPop Demon Hunters",
+  "overview": "Quando não estão lotando estádios, as estrelas do K-pop Rumi, Mira e Zoey usam seus poderes secretos para proteger os fãs contra ameaças sobrenaturais.",
+  "popularity": 21.428,
+  "poster_path": "/gbdMa7woiuF7IiEB5Spwv5od4oo.jpg",
+  "production_companies": [
+    {
+      "id": 2251,
+      "logo_path": "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+      "name": "Sony Pictures Animation",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2025-06-20",
+  "revenue": 24619953,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Korean",
+      "iso_639_1": "ko",
+      "name": "한국어"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Elas cantam. Elas dançam. Elas enfrentam demônios.",
+  "title": "Guerreiras do K-Pop",
+  "video": false,
+  "vote_average": 7.953,
+  "vote_count": 3416,
+  "trailer_url": "https://www.youtube.com/watch?v=pIb3zixhP3A"
+}

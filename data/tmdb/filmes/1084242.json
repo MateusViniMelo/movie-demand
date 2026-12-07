@@ -1,0 +1,86 @@
+{
+  "adult": false,
+  "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+  "belongs_to_collection": {
+    "id": 1084247,
+    "name": "Zootopia: Coleção",
+    "poster_path": "/aRncM2jhVFKxz7TDFAIdIpt2rst.jpg",
+    "backdrop_path": "/uYQHCOzdCZTK1Q99KIekQqf7ESM.jpg"
+  },
+  "budget": 150000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 9648,
+      "name": "Mistério"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    }
+  ],
+  "homepage": "https://tickets.disney.com.br/zootopia-2",
+  "id": 1084242,
+  "imdb_id": "tt26443597",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Zootopia 2",
+  "overview": "Os detetives Judy Hopps e Nick Wilde se encontram na trilha sinuosa de um réptil misterioso que chega a Zootopia e vira a metrópole dos mamíferos de cabeça para baixo.",
+  "popularity": 39.8059,
+  "poster_path": "/sOgzzmyHJ3uWjEU509AwrcXoE71.jpg",
+  "production_companies": [
+    {
+      "id": 6125,
+      "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+      "name": "Walt Disney Animation Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 158526,
+      "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+      "name": "Walt Disney Animation Studios",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "2025-11-26",
+  "revenue": 1868208796,
+  "runtime": 108,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Toda cidade precisa de bons policiais",
+  "title": "Zootopia 2",
+  "video": false,
+  "vote_average": 7.659,
+  "vote_count": 3760,
+  "trailer_url": "https://www.youtube.com/watch?v=z-C1VtXQr6o"
+}

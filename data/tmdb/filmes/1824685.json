@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentário"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "homepage": null,
+  "id": 1824685,
+  "imdb_id": "tt50819963",
+  "origin_country": [
+    "ES"
+  ],
+  "original_language": "es",
+  "original_title": "¿Quién mató a la viuda del banquero?",
+  "overview": "Este documentário investiga como um assassinato destruiu a imagem aparentemente perfeita de uma família espanhola multimilionária, expondo rivalidades internas.",
+  "popularity": 7.3666,
+  "poster_path": "/kAhx6q4HqqpBzg6k4yWTDLUoDRI.jpg",
+  "production_companies": [
+    {
+      "id": 123629,
+      "logo_path": "/3DfAZyUR1gapK9dmx43HFcyjfi4.png",
+      "name": "LACOproductora",
+      "origin_country": "ES"
+    },
+    {
+      "id": 145174,
+      "logo_path": null,
+      "name": "Netflix International Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    }
+  ],
+  "release_date": "2026-12-04",
+  "revenue": 0,
+  "runtime": 99,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Quem Matou a Viúva do Banqueiro?",
+  "video": false,
+  "vote_average": 5.9,
+  "vote_count": 6,
+  "trailer_url": "https://www.youtube.com/watch?v=9MbWp71P1Ao"
+}

@@ -1,0 +1,87 @@
+{
+  "adult": false,
+  "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+  "belongs_to_collection": null,
+  "budget": 27000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    }
+  ],
+  "homepage": "https://www.diamondfilms.com.br/filmes/eu-sou-o-rocky",
+  "id": 1286656,
+  "imdb_id": "tt11995650",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "I Play Rocky",
+  "overview": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
+  "popularity": 26.6496,
+  "poster_path": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
+  "production_companies": [
+    {
+      "id": 2273,
+      "logo_path": null,
+      "name": "Eden Rock Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 228329,
+      "logo_path": null,
+      "name": "Baha Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 252367,
+      "logo_path": null,
+      "name": "Fireside Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 7493,
+      "logo_path": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "name": "FilmNation Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 309655,
+      "logo_path": "/9IYQkwgJlOzBiWANI6krDsE3QvR.png",
+      "name": "International Media Funds Management",
+      "origin_country": "AU"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia"
+    }
+  ],
+  "release_date": "2026-11-06",
+  "revenue": 38255943,
+  "runtime": 128,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Não é sobre vencer. É sobre seguir em frente.",
+  "title": "Eu Sou o Rocky",
+  "video": false,
+  "vote_average": 8.2,
+  "vote_count": 124,
+  "trailer_url": "https://www.youtube.com/watch?v=t5rXdvZCGJU"
+}

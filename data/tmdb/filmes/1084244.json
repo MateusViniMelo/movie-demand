@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+  "belongs_to_collection": {
+    "id": 10194,
+    "name": "Toy Story: Coleção",
+    "poster_path": "/vgloOQGIDJJkIq1nTv9y3n2TokC.jpg",
+    "backdrop_path": "/hApclyB9NEZEQujAVajzi5iWE4a.jpg"
+  },
+  "budget": 250000000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 10751,
+      "name": "Família"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": "https://tickets.disney.com.br/toy-story-5",
+  "id": 1084244,
+  "imdb_id": "tt29355505",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Toy Story 5",
+  "overview": "O trabalho de Buzz, Woody, Jessie e do resto da gangue fica exponencialmente mais difícil quando eles enfrentam uma nova ameaça à diversão: a tecnologia.",
+  "popularity": 38.8988,
+  "poster_path": "/jTN1hdfP88Km63waezqIN1uUqT3.jpg",
+  "production_companies": [
+    {
+      "id": 3,
+      "logo_path": "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name": "Pixar",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-06-17",
+  "revenue": 1148032461,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Os tempos mudam, mas os amigos são para sempre.",
+  "title": "Toy Story 5",
+  "video": false,
+  "vote_average": 8.225,
+  "vote_count": 2968,
+  "trailer_url": "https://www.youtube.com/watch?v=-YbiBclEEgo"
+}

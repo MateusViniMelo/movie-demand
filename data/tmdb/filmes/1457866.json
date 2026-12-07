@@ -1,0 +1,80 @@
+{
+  "adult": false,
+  "backdrop_path": "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+  "belongs_to_collection": {
+    "id": 1458846,
+    "name": "Era  Uma Vez... Em Hollywood Coleção",
+    "poster_path": "/zSFTSrkFR3LXaendVM76fzfGtTE.jpg",
+    "backdrop_path": "/sc8y1hXYMiOf0qtc7LnmYh54LBM.jpg"
+  },
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 1457866,
+  "imdb_id": "tt36408401",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+  "overview": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
+  "popularity": 45.062,
+  "poster_path": "/60KWghhG3I3bKNEPT2i7ak7GiVg.jpg",
+  "production_companies": [
+    {
+      "id": 178464,
+      "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+      "name": "Netflix",
+      "origin_country": "US"
+    },
+    {
+      "id": 81,
+      "logo_path": "/8wOfUhA7vwU2gbPjQy7Vv3EiF0o.png",
+      "name": "Plan B Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 5,
+      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name": "Columbia Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-25",
+  "revenue": 0,
+  "runtime": 141,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "As Novas Desventuras de Cliff Booth",
+  "video": false,
+  "vote_average": 7.8,
+  "vote_count": 44,
+  "trailer_url": "https://www.youtube.com/watch?v=FSffvoEZZNE"
+}

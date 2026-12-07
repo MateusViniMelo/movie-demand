@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "backdrop_path": "/vDR2h5uQNgWyx3fsEVnEOcNFibZ.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 10770,
+      "name": "Cinema TV"
+    }
+  ],
+  "homepage": null,
+  "id": 801335,
+  "imdb_id": "tt13269536",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Girl in the Basement",
+  "overview": "Sarah Cody é uma adolescente que não vê a hora de completar 18 anos, assim ela pode fugir das garras de seu pai controlador. No entanto, Don Cody tem planos perturbadores para a festa e, antes de apagar suas velinhas, ela é presa no sótão de sua casa, onde viveu mais de 20 anos, sequestrada por seu próprio pai.",
+  "popularity": 6.9035,
+  "poster_path": "/ctoPyY37P0jlaEaA7Vd5VhwiI1k.jpg",
+  "production_companies": [
+    {
+      "id": 144749,
+      "logo_path": "/bgWcgeRcolj3c3k4fboqAmAxeAt.png",
+      "name": "Big Dreams Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 6728,
+      "logo_path": "/2HMc1LNp5BoVSJtM2vHh5UuLXfw.png",
+      "name": "Swirl Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 3431,
+      "logo_path": "/bVTF0p5xlPfQhQIuBLr9BFtrKip.png",
+      "name": "Lifetime",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2021-02-27",
+  "revenue": 0,
+  "runtime": 88,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Torturada Pelo Próprio Pai",
+  "video": false,
+  "vote_average": 7.6,
+  "vote_count": 916,
+  "trailer_url": "https://www.youtube.com/watch?v=a7VGn_0Vsx8"
+}

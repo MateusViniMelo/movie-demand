@@ -1,0 +1,91 @@
+{
+  "adult": false,
+  "backdrop_path": "/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
+  "belongs_to_collection": null,
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": null,
+  "id": 466420,
+  "imdb_id": "tt5537002",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Killers of the Flower Moon",
+  "overview": "Na década de 1920, em Oklahoma, o povo da tribo Osage começa a ser assassinado após petróleo ser descoberto sob suas terras. O mistério começa a ser investigado por uma organização que ficaria conhecida como FBI.",
+  "popularity": 19.9146,
+  "poster_path": "/kBLMPD5BCmcrHKIhjZ86uWHZG5K.jpg",
+  "production_companies": [
+    {
+      "id": 194232,
+      "logo_path": "/oE7H93u8sy5vvW5EH3fpCp68vvB.png",
+      "name": "Apple Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 81121,
+      "logo_path": "/1z9ocv9A1qlXhH1ehq2hFqIl0J5.png",
+      "name": "Imperative Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 23243,
+      "logo_path": "/cBPyrhXhGKzxUdL4Fkg801HZ4W.png",
+      "name": "Sikelia Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 562,
+      "logo_path": "/azANEzu3H3Kztzt63sdjvlzxhuB.png",
+      "name": "Appian Way",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2023-10-18",
+  "revenue": 158722599,
+  "runtime": 208,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Latin",
+      "iso_639_1": "la",
+      "name": "Latin"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A ganância é um animal com sede de sangue.",
+  "title": "Assassinos da Lua das Flores",
+  "video": false,
+  "vote_average": 7.393,
+  "vote_count": 4536,
+  "trailer_url": "https://www.youtube.com/watch?v=LQ7hKRn6MJo"
+}

@@ -1,0 +1,60 @@
+{
+  "adult": false,
+  "backdrop_path": "/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
+  "belongs_to_collection": {
+    "id": 131989,
+    "name": "Recep İvedik Koleksiyonu",
+    "poster_path": "/4182jAAQNkxfqW6JHwfLp6zQ1tz.jpg",
+    "backdrop_path": "/eqax0ICsE63vw7J1PnqTdHYTZaR.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": null,
+  "id": 1584720,
+  "imdb_id": "tt38950598",
+  "origin_country": [
+    "TR"
+  ],
+  "original_language": "tr",
+  "original_title": "Recep İvedik 8: Veresiye",
+  "overview": "",
+  "popularity": 44.9726,
+  "poster_path": "/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
+  "production_companies": [
+    {
+      "id": 23745,
+      "logo_path": "/tbvDqeTTb9EKm4vli5l2UoFxkqh.png",
+      "name": "Çamaşırhane Film",
+      "origin_country": "TR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "TR",
+      "name": "Turkey"
+    }
+  ],
+  "release_date": "2026-12-11",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Turkish",
+      "iso_639_1": "tr",
+      "name": "Türkçe"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": null,
+  "title": "Recep İvedik 8: Veresiye",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": null
+}

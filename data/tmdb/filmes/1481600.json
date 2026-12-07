@@ -1,0 +1,90 @@
+{
+  "adult": false,
+  "backdrop_path": "/os4TX2ue0YpIcPFmA7z0gsQI7Mq.jpg",
+  "belongs_to_collection": null,
+  "budget": 8000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 36,
+      "name": "História"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10752,
+      "name": "Guerra"
+    }
+  ],
+  "homepage": null,
+  "id": 1481600,
+  "imdb_id": "tt34375721",
+  "origin_country": [
+    "HU"
+  ],
+  "original_language": "hu",
+  "original_title": "Sárkányok Kabul felett",
+  "overview": "",
+  "popularity": 120.1053,
+  "poster_path": "/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
+  "production_companies": [
+    {
+      "id": 72054,
+      "logo_path": "/q1deT9iOLOz4sHz8vMso2ow3pFR.png",
+      "name": "Szupermodern Stúdió",
+      "origin_country": "HU"
+    },
+    {
+      "id": 58974,
+      "logo_path": "/rRZEkPtbwVqBUjSQxaq1FtXSHoe.png",
+      "name": "MTVA",
+      "origin_country": "HU"
+    },
+    {
+      "id": 212419,
+      "logo_path": "/sGDW6vNH6rgUU8QRyL2Kw1GCG0p.png",
+      "name": "National Film Institute Hungary",
+      "origin_country": "HU"
+    },
+    {
+      "id": 262403,
+      "logo_path": "/vtr97C4HSz6TaQTKZcMW6cWmUmD.png",
+      "name": "Hungarian Defence Forces",
+      "origin_country": "HU"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "HU",
+      "name": "Hungary"
+    }
+  ],
+  "release_date": "2025-11-20",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Hungarian",
+      "iso_639_1": "hu",
+      "name": "magyar"
+    }
+  ],
+  "status": "Released",
+  "tagline": null,
+  "title": "Sárkányok Kabul felett",
+  "video": false,
+  "vote_average": 6.071,
+  "vote_count": 7,
+  "trailer_url": "https://www.youtube.com/watch?v=N7Gu6GUfazA"
+}

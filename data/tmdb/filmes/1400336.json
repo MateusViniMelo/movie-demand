@@ -1,0 +1,94 @@
+{
+  "adult": false,
+  "backdrop_path": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+  "belongs_to_collection": {
+    "id": 51509,
+    "name": "Entrando Numa Fria: Coleção",
+    "poster_path": "/mz68RB0Ca3bcqveqFkUoOfrBGLw.jpg",
+    "backdrop_path": "/9mNfoET5NlXDVqW2UhJAJp6DR7k.jpg"
+  },
+  "budget": 90000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comédia"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "https://www.paramountpictures.com.br/filmes/entrando-numa-grande-fria",
+  "id": 1400336,
+  "imdb_id": "tt34966140",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Focker In-Law",
+  "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+  "popularity": 51.3636,
+  "poster_path": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+  "production_companies": [
+    {
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 11391,
+      "logo_path": "/t6m0uRTzaFHCsvEpikENE0PWJGb.png",
+      "name": "Tribeca Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 2932,
+      "logo_path": "/4uLKLjGivVg2YnAIhAn8k7ZuVFj.png",
+      "name": "Red Hour",
+      "origin_country": "US"
+    },
+    {
+      "id": 189290,
+      "logo_path": "/1gF9HPrh9vy3LCMOjqF2b0RrdSe.png",
+      "name": "Delirious Media",
+      "origin_country": "US"
+    },
+    {
+      "id": 160027,
+      "logo_path": null,
+      "name": "Particular Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2026-11-21",
+  "revenue": 75233000,
+  "runtime": 105,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "O círculo de confiança acaba de ficar maior.",
+  "title": "Entrando Numa Grande Fria",
+  "video": false,
+  "vote_average": 7.026,
+  "vote_count": 114,
+  "trailer_url": "https://www.youtube.com/watch?v=5AJ3rJH-3gI"
+}
