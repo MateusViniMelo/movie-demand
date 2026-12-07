@@ -10,9 +10,12 @@ type GeneroOpcao = { id: number; nome: string };
 export function SeletorGeneros({
   selecionados = [],
   solido = true,
+  variante = "barra",
 }: {
   selecionados?: number[];
   solido?: boolean;
+  /** No painel mobile, usa superfície distinta do fundo elev. */
+  variante?: "barra" | "menu";
 }) {
   const router = useRouter();
   const rotuloId = useId();
@@ -87,12 +90,14 @@ export function SeletorGeneros({
         : `${marcados.length} gêneros`;
 
   const botao =
-    solido
-      ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
-      : "bg-black/70 text-white hover:bg-black/85";
+    variante === "menu"
+      ? "bg-stage-ink text-stage hover:brightness-110"
+      : solido
+        ? "bg-stage-elev text-stage-ink hover:bg-stage-ink/10"
+        : "bg-black/70 text-white hover:bg-black/85";
 
   return (
-    <div ref={raiz} className="relative min-w-0">
+    <div ref={raiz} className="relative min-w-0 w-full sm:w-auto">
       <button
         type="button"
         id={rotuloId}
@@ -100,7 +105,7 @@ export function SeletorGeneros({
         aria-expanded={aberto}
         aria-controls={painelId}
         onClick={alternarAberto}
-        className={`inline-flex h-11 max-w-full items-center gap-2 rounded-full px-3 text-sm font-medium motion-safe:transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${botao}`}
+        className={`inline-flex h-11 w-full max-w-full cursor-pointer touch-manipulation items-center justify-between gap-2 rounded-full px-4 text-sm font-medium motion-safe:transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:w-auto sm:justify-center ${botao}`}
       >
         <span className="truncate">{resumo}</span>
         <ChevronDown aria-hidden="true" className="size-4 shrink-0 opacity-80" />
