@@ -64,7 +64,7 @@ export default function PaginaFilme(props: PageProps<"/filme/[id]">) {
         fallback={
           <ViewTransition exit="cena-sai" default="none">
             <CarregandoFicha rotulo="Carregando o filme…">
-              <Voltar />
+              <Voltar tom="ficha" />
             </CarregandoFicha>
           </ViewTransition>
         }
@@ -93,98 +93,92 @@ async function Ficha({ params }: { params: PageProps<"/filme/[id]">["params"] })
   return (
     <>
       <section aria-labelledby="conteudo" className="ficha-still relative overflow-hidden bg-stage text-stage-ink">
-        <div className="ficha-still-zona relative bg-[#0a1518] text-white">
-          <div className="ficha-still-banner relative h-[min(52vh,32rem)] w-full overflow-hidden">
-            {ficha.fundo ? (
-              <Image
-                src={ficha.fundo}
-                alt=""
-                fill
-                sizes="100vw"
-                preload
-                className="ficha-still-foto object-cover object-[center_18%] scale-[1.02]"
-              />
-            ) : null}
-            <div className="ficha-still-scrim absolute inset-0" aria-hidden="true" />
-            <div
-              className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/35 to-black/10"
-              aria-hidden="true"
+        <div className="ficha-still-banner relative h-[min(48vh,28rem)] w-full overflow-hidden bg-stage-elev">
+          {ficha.fundo ? (
+            <Image
+              src={ficha.fundo}
+              alt=""
+              fill
+              sizes="100vw"
+              preload
+              className="ficha-still-foto object-cover object-[center_18%] scale-[1.02]"
             />
-            <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-40" aria-hidden="true" />
-          </div>
+          ) : null}
+          <div className="ficha-still-scrim absolute inset-0" aria-hidden="true" />
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent"
+            aria-hidden="true"
+          />
+          <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-36" aria-hidden="true" />
+        </div>
 
-          <div className="ficha-shell relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10 sm:pb-12">
-            <div className="ficha-shell-centro">
-              <Voltar tom="still" />
-              <div className="ficha-placa-linha mt-6 flex min-w-0 flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
-                {ficha.poster ? (
-                  <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-[#14262b] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)] ring-1 ring-white/15 sm:mx-0">
-                    <Image
-                      src={ficha.poster}
-                      alt=""
-                      fill
-                      sizes="(max-width: 640px) 168px, 288px"
-                      className="object-cover"
-                    />
-                  </div>
+        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex min-w-0 flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10 sm:pb-12">
+          <div className="ficha-shell-centro">
+            <Voltar tom="ficha" />
+            <div className="ficha-placa-linha mt-5 flex min-w-0 flex-col gap-6 sm:mt-7 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
+              {ficha.poster ? (
+                <div className="ficha-placa relative mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 overflow-hidden rounded-md bg-stage-elev shadow-[0_24px_60px_-18px_rgba(0,0,0,0.45)] ring-1 ring-stage-ink/12 sm:mx-0 sm:-mt-8">
+                  <Image
+                    src={ficha.poster}
+                    alt=""
+                    fill
+                    sizes="(max-width: 640px) 168px, 288px"
+                    className="object-cover"
+                  />
+                </div>
+              ) : null}
+              <div className="ficha-copy min-w-0 w-full max-w-3xl pt-1 sm:w-[min(100%,48rem)] sm:pt-2">
+                <h1
+                  id="conteudo"
+                  tabIndex={-1}
+                  className="ficha-titulo min-w-0 scroll-mt-28 font-display text-4xl leading-[0.95] tracking-tight break-words text-balance text-stage-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:text-5xl md:text-6xl"
+                >
+                  {ficha.titulo}
+                </h1>
+
+                <Suspense fallback={<div className="mt-4 h-11" aria-hidden="true" />}>
+                  <Avaliar filmeId={filmeId} titulo={ficha.titulo} />
+                </Suspense>
+
+                {ficha.detalhe ? (
+                  <p className="ficha-meta mt-3 font-mono text-sm tracking-wide text-stage-muted tabular-nums">
+                    {ficha.detalhe}
+                  </p>
                 ) : null}
-                <div className="ficha-copy min-w-0 w-full max-w-3xl pt-1 sm:w-[min(100%,48rem)] sm:pt-2">
-                  <h1
-                    id="conteudo"
-                    tabIndex={-1}
-                    className="ficha-titulo min-w-0 scroll-mt-28 font-display text-4xl leading-[0.95] tracking-tight break-words text-balance text-white drop-shadow-[0_2px_24px_rgba(0,0,0,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-5xl md:text-6xl"
-                  >
-                    {ficha.titulo}
-                  </h1>
 
-                  <Suspense fallback={<div className="mt-4 h-11" aria-hidden="true" />}>
-                    <Avaliar filmeId={filmeId} titulo={ficha.titulo} />
+                {ficha.generos.length > 0 ? (
+                  <ul className="ficha-generos mt-4 flex flex-wrap gap-2" aria-label="Gêneros">
+                    {ficha.generos.map((genero) => (
+                      <li key={genero.id}>
+                        <Link
+                          href={`/genero/${genero.id}`}
+                          aria-label={`Filmes do gênero ${genero.nome}`}
+                          className="inline-flex max-w-full items-center whitespace-nowrap rounded-full border border-brand/40 bg-brand/10 px-3 py-1 text-xs font-semibold text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                        >
+                          {genero.nome}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+
+                <div className="mt-5 flex flex-wrap items-center gap-3">
+                  {ficha.trailerEmbed ? (
+                    <a
+                      href="#trailer"
+                      className="ficha-cta inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-brand px-5 text-sm font-semibold text-brand-ink shadow-[0_0_28px_-6px_color-mix(in_oklch,var(--color-brand)_55%,transparent)] motion-safe:transition-[transform,background-color,box-shadow] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:brightness-110 motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+                    >
+                      <Play aria-hidden="true" className="size-4 fill-current" strokeWidth={0} />
+                      Ver trailer
+                    </a>
+                  ) : null}
+                  <Suspense fallback={<span className="h-11 w-36" aria-hidden="true" />}>
+                    <Favoritar filmeId={filmeId} titulo={ficha.titulo} />
                   </Suspense>
-
-                  {ficha.detalhe ? (
-                    <p className="ficha-meta mt-3 font-mono text-sm tracking-wide text-white/80 tabular-nums">
-                      {ficha.detalhe}
-                    </p>
-                  ) : null}
-
-                  {ficha.generos.length > 0 ? (
-                    <ul className="ficha-generos mt-4 flex flex-wrap gap-2" aria-label="Gêneros">
-                      {ficha.generos.map((genero) => (
-                        <li key={genero.id}>
-                          <Link
-                            href={`/genero/${genero.id}`}
-                            aria-label={`Filmes do gênero ${genero.nome}`}
-                            className="inline-flex max-w-full items-center whitespace-nowrap rounded-full border border-lampada/45 bg-lampada/10 px-3 py-1 text-xs font-semibold text-lampada focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                          >
-                            {genero.nome}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-
-                  <div className="mt-5 flex flex-wrap items-center gap-3">
-                    {ficha.trailerEmbed ? (
-                      <a
-                        href="#trailer"
-                        className="ficha-cta inline-flex h-11 cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-lampada px-5 text-sm font-semibold text-letreiro-ink shadow-[0_0_28px_-6px_var(--color-lampada)] motion-safe:transition-[transform,background-color,box-shadow] motion-safe:duration-200 motion-safe:[transition-timing-function:cubic-bezier(0.16,1,0.3,1)] hover:bg-[#ffc95c] hover:shadow-[0_0_36px_-4px_var(--color-lampada)] motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-                      >
-                        <Play aria-hidden="true" className="size-4 fill-current" strokeWidth={0} />
-                        Ver trailer
-                      </a>
-                    ) : null}
-                    <Suspense fallback={<span className="h-11 w-36" aria-hidden="true" />}>
-                      <Favoritar filmeId={filmeId} titulo={ficha.titulo} />
-                    </Suspense>
-                  </div>
                 </div>
               </div>
             </div>
           </div>
-          <div
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-stage to-transparent"
-            aria-hidden="true"
-          />
         </div>
 
         {temCorpo ? (

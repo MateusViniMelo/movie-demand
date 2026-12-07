@@ -311,8 +311,9 @@
   .ficha-still-fade {
     background: linear-gradient(
       to top,
-      #0a1518 0%,
-      color-mix(in oklch, #0a1518 75%, transparent) 55%,
+      var(--stage) 0%,
+      color-mix(in oklch, var(--stage) 88%, transparent) 42%,
+      color-mix(in oklch, var(--stage) 45%, transparent) 72%,
       transparent 100%
     );
   }

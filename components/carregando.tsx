@@ -69,35 +69,33 @@ export function CarregandoFicha({ rotulo, children }: { rotulo: string; children
         {rotulo}
       </p>
       <section className="relative overflow-hidden bg-stage">
-        <div className="ficha-still-zona relative bg-[#0a1518]">
-          <div className="cena-tela cena-tela-still relative h-[min(52vh,32rem)] w-full overflow-hidden">
-            <Contagem />
-            <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-40" aria-hidden="true" />
-          </div>
-          <div className="ficha-shell relative z-10 -mt-[clamp(5rem,18vh,9rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10">
-            <div className="ficha-shell-centro w-full">
-              {children}
-              <div className="mt-6 flex flex-col gap-6 sm:mt-8 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
-                <span
-                  aria-hidden="true"
-                  className="cena-bloco cena-bloco-still mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 rounded-md sm:mx-0"
-                />
-                <div className="flex w-full max-w-3xl flex-col gap-3 pt-2 sm:w-[min(100%,48rem)]">
-                  <span className="cena-bloco cena-bloco-still block h-12 w-[min(24rem,85%)] rounded-[3px] sm:h-14" />
-                  <span className="cena-bloco cena-bloco-still block h-4 w-20 rounded-[3px]" />
-                  <span className="cena-bloco cena-bloco-still block h-4 w-44 rounded-[3px]" />
-                  <div className="flex gap-2 pt-1">
-                    <span className="cena-bloco cena-bloco-still block h-6 w-20 rounded-full" />
-                    <span className="cena-bloco cena-bloco-still block h-6 w-24 rounded-full" />
-                  </div>
+        <div className="cena-tela cena-tela-still relative h-[min(48vh,28rem)] w-full overflow-hidden bg-stage-elev">
+          <Contagem />
+          <div className="ficha-still-fade absolute inset-x-0 bottom-0 h-36" aria-hidden="true" />
+        </div>
+        <div className="ficha-shell relative z-10 -mt-[clamp(1.5rem,5vh,2.75rem)] flex flex-col pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pb-10">
+          <div className="ficha-shell-centro w-full">
+            {children}
+            <div className="mt-5 flex flex-col gap-6 sm:mt-7 sm:flex-row sm:items-start sm:justify-center sm:gap-x-[clamp(1.25rem,3.5vw,2.75rem)]">
+              <span
+                aria-hidden="true"
+                className="cena-bloco mx-auto aspect-[2/3] w-[clamp(10.5rem,34vw,18rem)] shrink-0 rounded-md sm:mx-0 sm:-mt-8"
+              />
+              <div className="flex w-full max-w-3xl flex-col gap-3 pt-2 sm:w-[min(100%,48rem)]">
+                <span className="cena-bloco block h-12 w-[min(24rem,85%)] rounded-[3px] sm:h-14" />
+                <span className="cena-bloco block h-4 w-20 rounded-[3px]" />
+                <span className="cena-bloco block h-4 w-44 rounded-[3px]" />
+                <div className="flex gap-2 pt-1">
+                  <span className="cena-bloco block h-6 w-20 rounded-full" />
+                  <span className="cena-bloco block h-6 w-24 rounded-full" />
+                </div>
+                <div className="flex gap-2 pt-2">
+                  <span className="cena-bloco block h-11 w-32 rounded-full" />
+                  <span className="cena-bloco block h-11 w-40 rounded-full" />
                 </div>
               </div>
             </div>
           </div>
-          <div
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-stage to-transparent"
-            aria-hidden="true"
-          />
         </div>
         <div className="ficha-corpo relative z-10 mx-auto w-full max-w-6xl space-y-3 pl-(--ficha-recuo) pr-(--ficha-recuo-dir) pt-8 pb-16">
           <span className="cena-bloco block h-4 w-full max-w-3xl rounded-[3px]" />

@@ -39,10 +39,10 @@ function MediaDaComunidade({ media }: { media: MediaNumerica | null }) {
   const texto = formatarMedia(media.media);
   if (!texto) return null;
   return (
-    <p className="ficha-nota flex flex-wrap items-center gap-2 text-sm text-white/90">
-      <Star aria-hidden="true" className="size-4 fill-lampada text-lampada" strokeWidth={0} />
+    <p className="ficha-nota flex flex-wrap items-center gap-2 text-sm text-stage-ink">
+      <Star aria-hidden="true" className="size-4 fill-brand text-brand" strokeWidth={0} />
       <span className="font-mono tabular-nums">{texto}</span>
-      <span className="text-white/60">
+      <span className="text-stage-muted">
         {media.quantidade === 1 ? "1 avaliação" : `${media.quantidade} avaliações`}
       </span>
     </p>
@@ -82,7 +82,7 @@ export function ControleAvaliacao({
         <MediaDaComunidade media={otimista.media} />
         <Link
           href={`/entrar?volta=${encodeURIComponent(`/filme/${filmeId}`)}`}
-          className="inline-flex h-11 w-fit cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-white/10 px-5 text-sm font-semibold text-white ring-1 ring-white/30 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="inline-flex h-11 w-fit cursor-pointer touch-manipulation items-center gap-2 rounded-full bg-stage-ink/8 px-5 text-sm font-semibold text-stage-ink ring-1 ring-stage-ink/20 hover:bg-stage-ink/14 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
         >
           <Star aria-hidden="true" className="size-4" />
           Entrar para avaliar
@@ -113,7 +113,7 @@ export function ControleAvaliacao({
     <div className="mt-4 flex flex-col gap-3">
       <MediaDaComunidade media={otimista.media} />
       {otimista.nota === null ? (
-        <p className="text-sm text-white/75">Avalie este filme</p>
+        <p className="text-sm text-stage-muted">Avalie este filme</p>
       ) : null}
       <div className="flex flex-wrap items-center gap-2" role="group" aria-label={`Avaliar ${titulo}`}>
         {notas.map((nota) => {
@@ -131,12 +131,12 @@ export function ControleAvaliacao({
               onClick={() => escolher(nota)}
               aria-pressed={otimista.nota === nota}
               aria-label={rotulo}
-              className="inline-flex size-10 cursor-pointer touch-manipulation items-center justify-center rounded-full text-sm font-semibold ring-1 ring-white/30 motion-safe:transition-[transform,background-color,color] motion-safe:duration-200 motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white hover:bg-white/15"
+              className="inline-flex size-10 cursor-pointer touch-manipulation items-center justify-center rounded-full text-sm font-semibold ring-1 ring-stage-ink/20 motion-safe:transition-[transform,background-color,color] motion-safe:duration-200 motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand hover:bg-stage-ink/10"
             >
               <Star
                 aria-hidden="true"
                 className={`size-5 ${
-                  marcada ? "fill-lampada text-lampada" : "text-white/55"
+                  marcada ? "fill-brand text-brand" : "text-stage-muted"
                 }`}
                 strokeWidth={marcada ? 0 : 1.5}
               />
@@ -149,14 +149,14 @@ export function ControleAvaliacao({
             type="button"
             onClick={() => escolher(null)}
             aria-label={`Remover nota de ${titulo}`}
-            className="inline-flex h-10 cursor-pointer touch-manipulation items-center rounded-full bg-white/10 px-3 text-xs font-semibold text-white/85 ring-1 ring-white/30 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            className="inline-flex h-10 cursor-pointer touch-manipulation items-center rounded-full bg-stage-ink/8 px-3 text-xs font-semibold text-stage-ink ring-1 ring-stage-ink/20 hover:bg-stage-ink/14 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
           >
             Remover nota
           </button>
         ) : null}
       </div>
       {erro ? (
-        <p role="alert" className="text-sm text-red-300">
+        <p role="alert" className="text-sm text-red-600 dark:text-red-400">
           {erro}
         </p>
       ) : null}
