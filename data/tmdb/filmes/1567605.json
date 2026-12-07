@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "backdrop_path": "/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg",
+  "belongs_to_collection": null,
+  "budget": 38000000,
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "",
+  "id": 1567605,
+  "imdb_id": "tt38773219",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Ebenezer",
+  "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+  "popularity": 16.4825,
+  "poster_path": "/4QRXz0NWkMAoqiqVynjYJZQwa7k.jpg",
+  "production_companies": [
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 216687,
+      "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name": "Domain Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 305807,
+      "logo_path": null,
+      "name": "Wattsco",
+      "origin_country": "US"
+    },
+    {
+      "id": 206197,
+      "logo_path": "/80yb8dKVx9sCS1n682COjvnJLmZ.png",
+      "name": "IN.2 FILM",
+      "origin_country": "GB"
+    },
+    {
+      "id": 33681,
+      "logo_path": "/dHx2nsV9AC7IBlKN2dk1FDImvOz.png",
+      "name": "Black Label Media",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-11-11",
+  "revenue": 0,
+  "runtime": 115,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+  "title": "Ebenezer e os Fantasmas do Natal",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=jouBFFKteGY"
+}

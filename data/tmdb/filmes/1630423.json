@@ -1,0 +1,63 @@
+{
+  "adult": false,
+  "backdrop_path": "/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 1630423,
+  "imdb_id": "tt39749979",
+  "origin_country": [
+    "TH"
+  ],
+  "original_language": "th",
+  "original_title": "เลือดรักนักฆ่า",
+  "overview": "Perseguida por ter um tipo sanguíneo raro, uma jovem encontra proteção nos braços de um assassino perigoso. Juntos, eles lutam para sobreviver.",
+  "popularity": 14.6928,
+  "poster_path": "/9ZfPvLEx1xcuTkfAtrVyIbA5Vaw.jpg",
+  "production_companies": [
+    {
+      "id": 289025,
+      "logo_path": null,
+      "name": "Sunwrite Moonact",
+      "origin_country": "TH"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "TH",
+      "name": "Thailand"
+    }
+  ],
+  "release_date": "2026-05-06",
+  "revenue": 0,
+  "runtime": 128,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Thai",
+      "iso_639_1": "th",
+      "name": "ภาษาไทย"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Meu Querido Assassino",
+  "video": false,
+  "vote_average": 8.6,
+  "vote_count": 314,
+  "trailer_url": "https://www.youtube.com/watch?v=m5y0byjiyLs"
+}

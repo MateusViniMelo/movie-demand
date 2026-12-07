@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "backdrop_path": "/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 1561726,
+  "imdb_id": "tt38672588",
+  "origin_country": [
+    "FR",
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Masterplan",
+  "overview": "Quando um ladrão lendário decide roubar a Mona Lisa, ele recruta dois jovens para ajudá-lo: Chiara, especialista italiana em crimes cibernéticos, e Jay, especialista francês em explosivos. Eles só não sabem que ele é pai dos dois. Em meio a um reencontro caótico, a nova família terá que aprender a trabalhar em equipe – e tentar não se matar - se quiser ter chances de realizar o roubo do século.",
+  "popularity": 162.2543,
+  "poster_path": "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
+  "production_companies": [
+    {
+      "id": 210099,
+      "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+      "name": "Amazon MGM Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 9,
+      "logo_path": "/h4zSRszvKHr1tjqEp8voJVahuza.png",
+      "name": "Gaumont",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-16",
+  "revenue": 0,
+  "runtime": 109,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Masterplan",
+  "video": false,
+  "vote_average": 7.014,
+  "vote_count": 178,
+  "trailer_url": "https://www.youtube.com/watch?v=gc0t8AfMP6k"
+}

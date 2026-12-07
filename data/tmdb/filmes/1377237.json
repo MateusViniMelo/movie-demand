@@ -1,0 +1,109 @@
+{
+  "adult": false,
+  "backdrop_path": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "https://diamondfilms.com.br/filmes/tres-horas-para-viver",
+  "id": 1377237,
+  "imdb_id": "tt31349844",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Runner",
+  "overview": "Um transportador de elite embarca em uma missão urgente: entregar um órgão vital para salvar a vida de uma garotinha de sete anos. O que parecia ser uma tarefa objetiva logo se transforma em uma corrida frenética contra o tempo quando uma perigosa organização criminosa entra em cena para impedir o sucesso da entrega.",
+  "popularity": 98.6873,
+  "poster_path": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
+  "production_companies": [
+    {
+      "id": 8000,
+      "logo_path": "/f8NwLg72BByt3eav7lX1lcJfe60.png",
+      "name": "Broken Road Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 72954,
+      "logo_path": null,
+      "name": "AllyCat Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 110723,
+      "logo_path": "/27Od860h9Xc7gDS3Pph6yRlUyBI.png",
+      "name": "Nickel City Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 221397,
+      "logo_path": "/aj3EiCWM5jKxDJGZh34KV6L9HcE.png",
+      "name": "A Higher Standard",
+      "origin_country": "US"
+    },
+    {
+      "id": 219277,
+      "logo_path": null,
+      "name": "G2 Dispatch",
+      "origin_country": "AU"
+    },
+    {
+      "id": 309655,
+      "logo_path": "/9IYQkwgJlOzBiWANI6krDsE3QvR.png",
+      "name": "International Media Funds Management",
+      "origin_country": "AU"
+    },
+    {
+      "id": 209819,
+      "logo_path": "/lvqsgXsWHX4r5jBOuvbNCpZCnBf.png",
+      "name": "Bright White Light",
+      "origin_country": "GB"
+    },
+    {
+      "id": 223271,
+      "logo_path": "/2Rc6Dvg3tpIfDzgQE6ycWxNj0kT.png",
+      "name": "2521 Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-09-07",
+  "revenue": 18094381,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Três Horas Para Viver",
+  "video": false,
+  "vote_average": 8.3,
+  "vote_count": 737,
+  "trailer_url": "https://www.youtube.com/watch?v=JSpFn10SC-s"
+}

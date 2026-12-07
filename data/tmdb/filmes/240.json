@@ -1,0 +1,91 @@
+{
+  "adult": false,
+  "backdrop_path": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+  "belongs_to_collection": {
+    "id": 230,
+    "name": "O Poderoso Chefão: Coleção",
+    "poster_path": "/n3Wvwp62AzmfjrNmpRkGaC4L2xa.jpg",
+    "backdrop_path": "/28eqCQ51SuLfkbzhQE7jCmTfYfy.jpg"
+  },
+  "budget": 13000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "homepage": "",
+  "id": 240,
+  "imdb_id": "tt0071562",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Godfather Part II",
+  "overview": "Após a máfia matar sua família, o jovem Vito foge da sua cidade na Sicília e vai para a América. Vito luta para manter sua família. Ele mata Black Hand Fanucci, que exigia dos comerciantes uma parte dos seus ganhos. Com a morte de Fanucci, o poderio de Vito cresce, mas sua família é o que mais importa para ele. Agora baseado no Lago Tahoe, Michael planeja fazer incursões em Las Vegas e Havana instalando negócios ligados ao lazer, mas descobre que aliados como Hyman Roth estão tentando matá-lo.",
+  "popularity": 33.5176,
+  "poster_path": "/3ViYPhSAPwH2avQjdMl49F8PklB.jpg",
+  "production_companies": [
+    {
+      "id": 4,
+      "logo_path": "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name": "Paramount Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 536,
+      "logo_path": null,
+      "name": "The Coppola Company",
+      "origin_country": "US"
+    },
+    {
+      "id": 70,
+      "logo_path": "/ueaENQkPcy8rlr5fGZVBXKOhlBh.png",
+      "name": "American Zoetrope",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "1974-12-20",
+  "revenue": 102600000,
+  "runtime": 202,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "Latin",
+      "iso_639_1": "la",
+      "name": "Latin"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Esse é o negócio que escolhemos.",
+  "title": "O Poderoso Chefão: Parte II",
+  "video": false,
+  "vote_average": 8.572,
+  "vote_count": 14527,
+  "trailer_url": "https://www.youtube.com/watch?v=9O1Iy9od7-A"
+}

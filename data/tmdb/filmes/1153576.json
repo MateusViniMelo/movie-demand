@@ -1,0 +1,70 @@
+{
+  "adult": false,
+  "backdrop_path": "/qRN8eqYwG6HPSy0i3fKzuLrUOhp.jpg",
+  "belongs_to_collection": null,
+  "budget": 82000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://www.paramountpictures.com.br/filmes/street-fighter",
+  "id": 1153576,
+  "imdb_id": "tt27419420",
+  "origin_country": [
+    "US",
+    "JP"
+  ],
+  "original_language": "en",
+  "original_title": "Street Fighter",
+  "overview": "Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!",
+  "popularity": 151.1143,
+  "poster_path": "/6gWmrC2GyDbUM1ET5EBg9lxBi7S.jpg",
+  "production_companies": [
+    {
+      "id": 7220,
+      "logo_path": "/dD0x5awPmtx4sAr2pNvkmxkCODh.png",
+      "name": "Capcom",
+      "origin_country": "JP"
+    },
+    {
+      "id": 923,
+      "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name": "Legendary Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "JP",
+      "name": "Japan"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-13",
+  "revenue": 79625821,
+  "runtime": 119,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Preparar. Apontar. Lutar.",
+  "title": "Street Fighter",
+  "video": false,
+  "vote_average": 6.416,
+  "vote_count": 185,
+  "trailer_url": "https://www.youtube.com/watch?v=kcjEOsxg1FY"
+}

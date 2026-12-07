@@ -1,0 +1,98 @@
+{
+  "adult": false,
+  "backdrop_path": "/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+  "belongs_to_collection": {
+    "id": 1354706,
+    "name": "Da Magia à Sedução: Coleção",
+    "poster_path": "/1cB3iP3RtNTRRfCKfDQ1JB2AiZL.jpg",
+    "backdrop_path": "/mD4o5wLIE51FmCBuMUSIqFoBp4L.jpg"
+  },
+  "budget": 75000000,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    },
+    {
+      "id": 35,
+      "name": "Comédia"
+    }
+  ],
+  "homepage": "https://www.damagiaaseducao2.com.br/",
+  "id": 1302904,
+  "imdb_id": "tt32588798",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Practical Magic 2",
+  "overview": "O tempo passou, mas Sally e Gillian ainda são assombradas pela maldição do clã Owen, que todos que amam acabam morrendo. Agora, as duas devem confrontar poderes que ameaçam acabar com sua família de uma vez por todas.",
+  "popularity": 129.7996,
+  "poster_path": "/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg",
+  "production_companies": [
+    {
+      "id": 813,
+      "logo_path": "/xz25F3NFQOQJCH47VscbrcI10Om.png",
+      "name": "Di Novi Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 174,
+      "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name": "Warner Bros. Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 32537,
+      "logo_path": "/7fUmRWUJgO4grf61sPMmc4kVYVR.png",
+      "name": "Blossom Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 4258,
+      "logo_path": "/2AAcFwLxc1yble95qTSi6QfxKRa.png",
+      "name": "Fortis Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 216687,
+      "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name": "Domain Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 1088,
+      "logo_path": "/9WOE5AQUXbOtLU6GTwfjS8OMF0v.png",
+      "name": "Alcon Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-09",
+  "revenue": 103500917,
+  "runtime": 130,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Da Magia à Sedução: Feitiço de Amor",
+  "video": false,
+  "vote_average": 7.12,
+  "vote_count": 317,
+  "trailer_url": "https://www.youtube.com/watch?v=NWg58fi7w20"
+}

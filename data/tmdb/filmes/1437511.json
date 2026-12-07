@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "backdrop_path": "/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 1437511,
+  "imdb_id": "tt35866986",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "How to Rob a Bank",
+  "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
+  "popularity": 9.0604,
+  "poster_path": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+  "production_companies": [
+    {
+      "id": 121470,
+      "logo_path": "/zvJFu1C6gB80A98n6IGXBvMtgVl.png",
+      "name": "87North Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 23,
+      "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+      "name": "Imagine Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 210099,
+      "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+      "name": "Amazon MGM Studios",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-11-11",
+  "revenue": 0,
+  "runtime": 121,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": "",
+  "title": "Como Roubar um Banco",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=pGVxbYtsxMQ"
+}

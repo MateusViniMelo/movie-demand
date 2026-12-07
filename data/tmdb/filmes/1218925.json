@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "backdrop_path": "/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+  "belongs_to_collection": {
+    "id": 1544712,
+    "name": "Chainsaw Man - A Compilação: Coleção",
+    "poster_path": "/7no7pAorfhiZ7bYXoSGFb2oCH2B.jpg",
+    "backdrop_path": "/yGlfZ3RmfmosFsaofrt1TraMPw0.jpg"
+  },
+  "budget": 4100000,
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animação"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "homepage": "https://chainsawmanfilme.com.br/home/",
+  "id": 1218925,
+  "imdb_id": "tt30472557",
+  "origin_country": [
+    "JP"
+  ],
+  "original_language": "ja",
+  "original_title": "劇場版 チェンソーマン レゼ篇",
+  "overview": "Denji trabalhava como Caçador de Demônios para a yakuza, tentando pagar a dívida que herdou de seus pais, até que um dia, ele é traído e morre. Em seus últimos momentos de consciência, ele forma um pacto com Pochita e essa fusão cria o Homem-Motosserra. Agora, em uma guerra brutal contra demônios, caçadores e inimigos secretos, uma garota misteriosa chamada Reze entrou em seu universo e Denji precisa enfrentar sua batalha mais perigosa até hoje, movido pelo amor em um mundo onde a sobrevivência não conhece regras.",
+  "popularity": 29.9041,
+  "poster_path": "/tj1XhCQ2Rw2sT2o7lIdqPIYvjsx.jpg",
+  "production_companies": [
+    {
+      "id": 21444,
+      "logo_path": "/wSejGn3lAZdQ5muByxvzigwyDY6.png",
+      "name": "MAPPA",
+      "origin_country": "JP"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "JP",
+      "name": "Japan"
+    }
+  ],
+  "release_date": "2025-09-19",
+  "revenue": 191400000,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Todo mundo quer meu coração de motosserra! E o coração do Denji?!?",
+  "title": "Chainsaw Man – O Filme: Arco da Reze",
+  "video": false,
+  "vote_average": 8.545,
+  "vote_count": 1264,
+  "trailer_url": "https://www.youtube.com/watch?v=5sanmPLKf5c"
+}

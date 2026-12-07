@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "backdrop_path": "/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+  "belongs_to_collection": null,
+  "budget": 60000000,
+  "genres": [
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "https://tickets.disney.com.br/dentro-da-baleia",
+  "id": 1255833,
+  "imdb_id": "tt28535715",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Whalefall",
+  "overview": "Um jovem mergulhador resolveu buscar os restos mortais do seu pai em alto mar, mas no meio dessa triste aventura é capturado por uma baleia cachalote de 25 metros e 60 toneladas. Restando apenas uma hora de oxigênio, ele terá que fazer de tudo para encontrar uma forma de ir embora e seguir a sua vida, mas para isso terá que enfrentar uma grande jornada física e emocional para que ele consiga redescobrir a sua vontade de viver após a vivência do luto.",
+  "popularity": 94.2277,
+  "poster_path": "/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg",
+  "production_companies": [
+    {
+      "id": 23,
+      "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+      "name": "Imagine Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 127928,
+      "logo_path": "/h0rjX5vjW5r8yEnUBStFarjcLT4.png",
+      "name": "20th Century Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 118800,
+      "logo_path": null,
+      "name": "Jurassic Party",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-14",
+  "revenue": 31216415,
+  "runtime": 106,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Prenda a respiração",
+  "title": "Dentro da Baleia",
+  "video": false,
+  "vote_average": 6.635,
+  "vote_count": 122,
+  "trailer_url": "https://www.youtube.com/watch?v=wMXc-OYZ_FA"
+}

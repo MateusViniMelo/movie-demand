@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "backdrop_path": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+  "belongs_to_collection": null,
+  "budget": 25000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "https://www.universalpics.com.br/micro/sense-and-sensibility",
+  "id": 1503762,
+  "imdb_id": "tt13609648",
+  "origin_country": [
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Sense and Sensibility",
+  "overview": "Uma nova e irresistível releitura do icônico romance “Razão e Sensibilidade”, de Jane Austen: uma história encantadora, espirituosa e com a qual é fácil se identificar, sobre amor e irmandade.",
+  "popularity": 70.8132,
+  "poster_path": "/kuSSXcjitZy1LLGGoB9XqLBPCYl.jpg",
+  "production_companies": [
+    {
+      "id": 10146,
+      "logo_path": "/xnFIOeq5cKw09kCWqV7foWDe4AA.png",
+      "name": "Focus Features",
+      "origin_country": "US"
+    },
+    {
+      "id": 10163,
+      "logo_path": "/16KWBMmfPX0aJzDExDrPxSLj0Pg.png",
+      "name": "Working Title",
+      "origin_country": "GB"
+    },
+    {
+      "id": 266297,
+      "logo_path": null,
+      "name": "November Pictures",
+      "origin_country": "GB"
+    },
+    {
+      "id": 280768,
+      "logo_path": null,
+      "name": "Kiddo Films",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-09-23",
+  "revenue": 29385453,
+  "runtime": 125,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Ser agradável nunca fez bem a nenhuma mulher.",
+  "title": "Razão e Sensibilidade",
+  "video": false,
+  "vote_average": 7.3,
+  "vote_count": 76,
+  "trailer_url": "https://www.youtube.com/watch?v=GRk4QPveYBY"
+}

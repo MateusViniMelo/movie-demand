@@ -1,0 +1,80 @@
+{
+  "adult": false,
+  "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+  "belongs_to_collection": {
+    "id": 86311,
+    "name": "Vingadores: Coleção",
+    "poster_path": "/e0b4aKia9WnnUmPwH1vxseuDFXW.jpg",
+    "backdrop_path": "/2UNUv4NJdC36E5myDHACBJ99EwL.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": "https://tickets.disney.com.br/vingadores-doutor-destino",
+  "id": 1003596,
+  "imdb_id": "tt21357150",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Avengers: Doomsday",
+  "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+  "popularity": 145.9151,
+  "poster_path": "/80YsuR3EcR1Sn8ea2f1zhrrnZEe.jpg",
+  "production_companies": [
+    {
+      "id": 420,
+      "logo_path": "/hUzeosd33nzE5MCNsZxCGEKTXaQ.png",
+      "name": "Marvel Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 176762,
+      "logo_path": null,
+      "name": "Kevin Feige Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 106544,
+      "logo_path": "/psd84iF7PTGrKf4yFOStKj8JbAh.png",
+      "name": "AGBO",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-12-16",
+  "revenue": 0,
+  "runtime": 165,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": "",
+  "title": "Vingadores: Doutor Destino",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=ntOtyJwxcsM"
+}

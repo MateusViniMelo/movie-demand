@@ -1,0 +1,94 @@
+{
+  "adult": false,
+  "backdrop_path": "/s4E7NDJCOG3wqc5psv2RLr9QfUm.jpg",
+  "belongs_to_collection": null,
+  "budget": 20000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 858035,
+  "imdb_id": "tt14371256",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "Klara and the Sun",
+  "overview": "Klara é uma Amiga Artificial que deseja apenas encontrar o lar perfeito. Quando conhece Josie, ambas imediatamente percebem uma espécie de alma gêmea uma na outra. Josie tem uma relação conturbada com a mãe e ambas sofreram grandes perdas, mas a inocência e a lealdade inabalável de Klara começam a curar a família e a trazer luz ao mundo complicado de Josie.",
+  "popularity": 66.9966,
+  "poster_path": "/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
+  "production_companies": [
+    {
+      "id": 130405,
+      "logo_path": "/wKwqaDavAHG8irFwawW9BThM1KD.png",
+      "name": "3000 Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 437,
+      "logo_path": "/nu20mtwbEIhUNnQ5NXVhHsNknZj.png",
+      "name": "Heyday Films",
+      "origin_country": "GB"
+    },
+    {
+      "id": 22213,
+      "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+      "name": "TSG Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 143790,
+      "logo_path": "/vjN8hZQ03y1RGj9PUuGlak69UGY.png",
+      "name": "Spyglass Media Group",
+      "origin_country": "US"
+    },
+    {
+      "id": 219854,
+      "logo_path": null,
+      "name": "Garrett Basch Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 137357,
+      "logo_path": "/pQBSNVXY2cXSrPfNgPvCXCXGXNB.png",
+      "name": "HarperCollins Publishers",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2026-10-21",
+  "revenue": 1369660,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Conheça o futuro da amizade.",
+  "title": "Klara e o Sol",
+  "video": false,
+  "vote_average": 5.7,
+  "vote_count": 19,
+  "trailer_url": "https://www.youtube.com/watch?v=KeeH5hwNLe8"
+}

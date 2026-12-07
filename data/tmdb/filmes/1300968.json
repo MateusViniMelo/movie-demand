@@ -1,0 +1,90 @@
+{
+  "adult": false,
+  "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+  "belongs_to_collection": {
+    "id": 1701563,
+    "name": "Jogos Vorazes: Coleção da Nova Trilogia",
+    "poster_path": "/iHFrXG6nmZk04Gl96IWpRi8iME8.jpg",
+    "backdrop_path": null
+  },
+  "budget": 200000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Ficção científica"
+    },
+    {
+      "id": 28,
+      "name": "Ação"
+    },
+    {
+      "id": 12,
+      "name": "Aventura"
+    }
+  ],
+  "homepage": "https://www.parisfilmes.com.br/jogos-vorazes-amanhecer-na-colheita/",
+  "id": 1300968,
+  "imdb_id": "tt32558705",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Hunger Games: Sunrise on the Reaping",
+  "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+  "popularity": 20.5202,
+  "poster_path": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+  "production_companies": [
+    {
+      "id": 1632,
+      "logo_path": "/cisLn1YAUuptXVBa0xjq7ST9cH0.png",
+      "name": "Lionsgate",
+      "origin_country": "US"
+    },
+    {
+      "id": 5420,
+      "logo_path": "/dlW4Kh5dNieKNURnymsu57y6fMf.png",
+      "name": "Color Force",
+      "origin_country": "US"
+    },
+    {
+      "id": 161357,
+      "logo_path": "/kQlxsHQKQsDOXmKPZVqEyL827NJ.png",
+      "name": "about:blank",
+      "origin_country": "US"
+    },
+    {
+      "id": 264,
+      "logo_path": "/fA90qwUKgPhMONqtwY60GaHRyrW.png",
+      "name": "Studio Babelsberg",
+      "origin_country": "DE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    }
+  ],
+  "release_date": "2026-11-18",
+  "revenue": 0,
+  "runtime": 158,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": "Os jogos serão diferentes.",
+  "title": "Jogos Vorazes: Amanhecer na Colheita",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=JQOMS5YXg0Y"
+}

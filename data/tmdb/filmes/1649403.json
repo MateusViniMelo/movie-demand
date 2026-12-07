@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "backdrop_path": "/srq06Q5iFZrgNUuFwvGS5vqwHAh.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10402,
+      "name": "Música"
+    },
+    {
+      "id": 99,
+      "name": "Documentário"
+    }
+  ],
+  "homepage": "",
+  "id": 1649403,
+  "imdb_id": "tt40564737",
+  "origin_country": [
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "George Michael: The Faith Tour",
+  "overview": "Registro das duas apresentações de George Michael na Faith Tour de 1988 no Palais Omnisports de Paris-Bercy, filmado em 35 mm.",
+  "popularity": 5.1368,
+  "poster_path": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
+  "production_companies": [
+    {
+      "id": 152305,
+      "logo_path": "/aWXC584uLR18zZQZHsuqJnodwSg.png",
+      "name": "Mercury Studios",
+      "origin_country": "GB"
+    },
+    {
+      "id": 291746,
+      "logo_path": null,
+      "name": "George Michael Entertainment",
+      "origin_country": ""
+    },
+    {
+      "id": 174897,
+      "logo_path": null,
+      "name": "Universal Pictures Content Group",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-11-05",
+  "revenue": 0,
+  "runtime": 113,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Planned",
+  "tagline": "",
+  "title": "George Michael: The Faith Tour",
+  "video": false,
+  "vote_average": 0,
+  "vote_count": 0,
+  "trailer_url": "https://www.youtube.com/watch?v=H_NwyHRY9yk"
+}
